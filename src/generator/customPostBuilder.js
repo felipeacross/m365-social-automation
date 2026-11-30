@@ -88,7 +88,7 @@ const inauguralPost = {
       type: 'content',
       heading: 'Colar contratos em IAs gratuitas',
       body: 'Quando a equipe cola planilhas financeiras ou dados de clientes em chats gratuitos de IA, a empresa corre risco real de vazamento e infração à LGPD.',
-      takeaway: 'Com IA corporativa no seu tenant, seus dados ficam protegidos e não treinam modelos públicos.',
+      takeaway: 'Com o Copilot corporativo, seus dados ficam protegidos no seu tenant.',
     },
     {
       type: 'cta',
