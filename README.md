@@ -1,6 +1,6 @@
 # M365 Empresas — Automação Gratuita de Redes Sociais (R$ 0)
 
-Automação ultraleve em **Node.js + APIs Oficiais + GitHub Actions + Servidor MCP próprio** (sem Docker, sem mensalidades) para alimentar **LinkedIn, Facebook, Instagram e TikTok** diretamente a partir de [microsoft365empresas.com.br](https://microsoft365empresas.com.br/).
+Automação ultraleve em **Node.js + APIs Oficiais + GitHub Actions + Servidor MCP próprio** (sem Docker, sem mensalidades) para alimentar **LinkedIn, Facebook e Instagram** diretamente a partir de [microsoft365empresas.com.br](https://microsoft365empresas.com.br/).
 
 ## Documentação Inicial
 👉 Leia primeiro o passo a passo completo em [docs/GUIA_CONTAS_E_APIS.md](docs/GUIA_CONTAS_E_APIS.md).

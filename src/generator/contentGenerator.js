@@ -138,18 +138,7 @@ function buildPlatformCopies(article, slides) {
     hashtags.join(' '),
   ].join('\n');
 
-  // TikTok: Title MUST be <= 90 chars per TikTok Photo API rules
-  const tiktokTitle = shorten(article.title, 88);
-  const tiktokDescription = [
-    `${shorten(article.description || article.lead, 200)}`,
-    '',
-    'Deslize as imagens 👉 Salve para mostrar na empresa!',
-    `Mais guias em microsoft365empresas.com.br (${BRAND.partnerLabel})`,
-    '',
-    hashtags.slice(0, 6).join(' '),
-  ].join('\n');
-
-  // 30-second vertical video script (for Reels / TikTok Video optional boost)
+  // 30-second vertical video script (for Instagram Reels / Facebook Reels optional boost)
   const videoScript = {
     durationSeconds: 30,
     hook0to3s: `Se sua empresa usa Microsoft 365, para tudo: ${shorten(article.title, 95)}`,
@@ -165,7 +154,6 @@ function buildPlatformCopies(article, slides) {
     linkedin: { text: linkedinText, firstComment: linkedinFirstComment },
     facebook: { text: facebookText, firstComment: linkedinFirstComment },
     instagram: { caption: instagramCaption },
-    tiktok: { title: tiktokTitle, description: tiktokDescription },
     videoScript,
   };
 }

@@ -45,7 +45,7 @@ server.tool(
 
 server.tool(
   'generate_posts',
-  'Gera pacotes completos de posts (LinkedIn, Facebook, Instagram, TikTok + roteiro de vídeo + carrosséis JPEG 1080x1350) a partir dos artigos extraídos.',
+  'Gera pacotes completos de posts (LinkedIn, Facebook, Instagram + roteiro de Reels + carrosséis JPEG 1080x1350) a partir dos artigos extraídos.',
   {
     count: z.number().int().min(1).max(30).default(5).describe('Quantidade de dias/posts para gerar'),
     startDate: z.string().optional().describe('Data inicial YYYY-MM-DD (padrão: amanhã)'),
@@ -107,7 +107,7 @@ server.tool(
 
 server.tool(
   'publish_due_posts',
-  'Publica os posts agendados até a data informada (ou um post específico) no Facebook, Instagram, LinkedIn e TikTok.',
+  'Publica os posts agendados até a data informada (ou um post específico) no Facebook, Instagram e LinkedIn.',
   {
     postId: z.string().optional().describe('ID ou slug de um post específico'),
     targetDate: z.string().optional().describe('Data limite YYYY-MM-DD (padrão: hoje)'),
@@ -131,7 +131,7 @@ server.tool(
 
 server.tool(
   'check_auth_status',
-  'Verifica quais redes sociais (Facebook, Instagram, LinkedIn, TikTok) já estão configuradas e prontas.',
+  'Verifica quais redes sociais (Facebook, Instagram, LinkedIn) já estão configuradas e prontas.',
   {},
   async () => {
     return { content: [{ type: 'text', text: JSON.stringify(getAuthStatus(), null, 2) }] };

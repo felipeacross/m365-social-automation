@@ -2,7 +2,6 @@ import fs from 'node:fs/promises';
 import { ENV, QUEUE_FILE } from '../config.js';
 import { publishToFacebook, publishToInstagram } from './metaPublisher.js';
 import { publishToLinkedIn } from './linkedinPublisher.js';
-import { publishToTikTok } from './tiktokPublisher.js';
 
 export async function publishDuePosts({ targetDate = null, postId = null, dryRun = ENV.dryRun } = {}) {
   const queue = JSON.parse(await fs.readFile(QUEUE_FILE, 'utf8'));
@@ -31,7 +30,6 @@ export async function publishDuePosts({ targetDate = null, postId = null, dryRun
       ['facebook', () => publishToFacebook(post, { dryRun })],
       ['instagram', () => publishToInstagram(post, { dryRun })],
       ['linkedin', () => publishToLinkedIn(post, { dryRun })],
-      ['tiktok', () => publishToTikTok(post, { dryRun })],
     ];
 
     for (const [name, fn] of runners) {

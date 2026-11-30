@@ -14,9 +14,9 @@ export const REPORTS_DIR = path.join(ROOT_DIR, 'reports');
 
 export const BRAND = {
   siteBaseUrl: (process.env.SITE_BASE_URL || 'https://microsoft365empresas.com.br').replace(/\/$/, ''),
-  name: process.env.BRAND_NAME || 'M365 Empresas | Imperium I.T.',
+  name: process.env.BRAND_NAME || 'M365 Empresas',
   shortName: 'M365 Empresas',
-  partnerLabel: 'Parceiro Autorizado Microsoft • por Imperium I.T.',
+  partnerLabel: 'Parceiro Autorizado Microsoft • microsoft365empresas.com.br',
   handle: process.env.BRAND_HANDLE || '@m365empresas',
   publicMediaBaseUrl: (process.env.PUBLIC_MEDIA_BASE_URL || '').replace(/\/$/, ''),
   colors: {
@@ -48,14 +48,5 @@ export const ENV = {
     accessToken: process.env.LINKEDIN_ACCESS_TOKEN || '',
     refreshToken: process.env.LINKEDIN_REFRESH_TOKEN || '',
     redirectUri: process.env.LINKEDIN_REDIRECT_URI || 'http://localhost:3456/callback/linkedin',
-  },
-  tiktok: {
-    clientKey: process.env.TIKTOK_CLIENT_KEY || '',
-    clientSecret: process.env.TIKTOK_CLIENT_SECRET || '',
-    accessToken: process.env.TIKTOK_ACCESS_TOKEN || '',
-    refreshToken: process.env.TIKTOK_REFRESH_TOKEN || '',
-    redirectUri: process.env.TIKTOK_REDIRECT_URI || 'http://localhost:3456/callback/tiktok',
-    postMode: (process.env.TIKTOK_POST_MODE || 'MEDIA_UPLOAD').toUpperCase(),
-    privacyLevel: (process.env.TIKTOK_PRIVACY_LEVEL || 'PUBLIC_TO_EVERYONE').toUpperCase(),
   },
 };

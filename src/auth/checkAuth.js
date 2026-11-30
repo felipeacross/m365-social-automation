@@ -26,14 +26,6 @@ export function getAuthStatus() {
         !ENV.linkedin.organizationId && 'LINKEDIN_ORGANIZATION_ID',
       ].filter(Boolean),
     },
-    tiktok: {
-      ready: Boolean(ENV.tiktok.accessToken && BRAND.publicMediaBaseUrl),
-      postMode: ENV.tiktok.postMode,
-      missing: [
-        !ENV.tiktok.accessToken && 'TIKTOK_ACCESS_TOKEN',
-        !BRAND.publicMediaBaseUrl && 'PUBLIC_MEDIA_BASE_URL',
-      ].filter(Boolean),
-    },
   };
 }
 
@@ -86,7 +78,7 @@ const isDirectRun = process.argv[1] && import.meta.url.endsWith(process.argv[1].
 if (isDirectRun) {
   const status = getAuthStatus();
   console.log('=== Status das Integrações Oficiais (Custo R$ 0) ===');
-  for (const net of ['facebook', 'instagram', 'linkedin', 'tiktok']) {
+  for (const net of ['facebook', 'instagram', 'linkedin']) {
     const item = status[net];
     const icon = item.ready ? '✅' : '⏳';
     const extra = item.missing.length ? `Faltando: ${item.missing.join(', ')}` : 'Pronto para publicar!';

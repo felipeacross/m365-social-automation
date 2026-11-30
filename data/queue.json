@@ -3,7 +3,7 @@
     "id": "post-a-microsoft-faz-backup-dos-seus-",
     "slug": "a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
     "scheduledDate": "2026-12-01",
-    "status": "draft",
+    "status": "scheduled",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
     "title": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo",
     "category": "Segurança & Risco",
@@ -50,37 +50,37 @@
         "fileName": "slide-01.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-01.jpg",
         "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-01.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-01.jpg"
       },
       {
         "fileName": "slide-02.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-02.jpg",
         "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-02.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-02.jpg"
       },
       {
         "fileName": "slide-03.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-03.jpg",
         "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-03.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-03.jpg"
       },
       {
         "fileName": "slide-04.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-04.jpg",
         "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-04.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-04.jpg"
       },
       {
         "fileName": "slide-05.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-05.jpg",
         "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-05.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-05.jpg"
       },
       {
         "fileName": "slide-06.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-06.jpg",
         "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-06.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-06.jpg"
       }
     ],
     "platforms": {
@@ -95,10 +95,6 @@
       "instagram": {
         "caption": "⚠️ ALERTA PARA GESTORES E TI: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nDeslize o carrossel 👉 e veja o passo a passo direto ao ponto:\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no Microsoft 365?\n\n📌 SALVE este post para revisar com o responsável de TI ou financeiro da sua empresa.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
       },
-      "tiktok": {
-        "title": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez…",
-        "description": "Estar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos da lixeira e como configurar retenção e proteção contra exclusão maliciosa.\n\nDeslize as imagens 👉 Salve para mostrar na empresa!\nMais guias em microsoft365empresas.com.br (Parceiro Autorizado Microsoft • por Imperium I.T.)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca"
-      },
       "videoScript": {
         "durationSeconds": 30,
         "hook0to3s": "Se sua empresa usa Microsoft 365, para tudo: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas…",
@@ -107,13 +103,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T17:46:21.619Z"
+    "createdAt": "2026-11-30T22:52:53.467Z"
   },
   {
     "id": "post-aposentar-servidor-de-arquivos-l",
     "slug": "aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
     "scheduledDate": "2026-12-02",
-    "status": "draft",
+    "status": "scheduled",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
     "title": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?",
     "category": "Segurança & Risco",
@@ -160,37 +156,37 @@
         "fileName": "slide-01.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-01.jpg",
         "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-01.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-01.jpg"
       },
       {
         "fileName": "slide-02.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-02.jpg",
         "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-02.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-02.jpg"
       },
       {
         "fileName": "slide-03.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-03.jpg",
         "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-03.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-03.jpg"
       },
       {
         "fileName": "slide-04.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-04.jpg",
         "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-04.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-04.jpg"
       },
       {
         "fileName": "slide-05.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-05.jpg",
         "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-05.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-05.jpg"
       },
       {
         "fileName": "slide-06.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-06.jpg",
         "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-06.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-06.jpg"
       }
     ],
     "platforms": {
@@ -205,10 +201,6 @@
       "instagram": {
         "caption": "⚠️ ALERTA PARA GESTORES E TI: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nDeslize o carrossel 👉 e veja o passo a passo direto ao ponto:\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n📌 SALVE este post para revisar com o responsável de TI ou financeiro da sua empresa.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
       },
-      "tiktok": {
-        "title": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para…",
-        "description": "Manutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão substituindo o servidor físico pela nuvem já inclusa no Microsoft 365.\n\nDeslize as imagens 👉 Salve para mostrar na empresa!\nMais guias em microsoft365empresas.com.br (Parceiro Autorizado Microsoft • por Imperium I.T.)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca"
-      },
       "videoScript": {
         "durationSeconds": 30,
         "hook0to3s": "Se sua empresa usa Microsoft 365, para tudo: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o…",
@@ -217,13 +209,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T17:46:22.611Z"
+    "createdAt": "2026-11-30T22:52:54.583Z"
   },
   {
     "id": "post-cancelei-minha-licenca-microsoft",
     "slug": "cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce",
     "scheduledDate": "2026-12-03",
-    "status": "draft",
+    "status": "scheduled",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce",
     "title": "Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE",
     "category": "Segurança & Risco",
@@ -270,37 +262,37 @@
         "fileName": "slide-01.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-01.jpg",
         "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-01.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-01.jpg"
       },
       {
         "fileName": "slide-02.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-02.jpg",
         "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-02.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-02.jpg"
       },
       {
         "fileName": "slide-03.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-03.jpg",
         "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-03.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-03.jpg"
       },
       {
         "fileName": "slide-04.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-04.jpg",
         "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-04.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-04.jpg"
       },
       {
         "fileName": "slide-05.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-05.jpg",
         "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-05.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-05.jpg"
       },
       {
         "fileName": "slide-06.jpg",
         "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-06.jpg",
         "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-06.jpg",
-        "publicUrl": null
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-06.jpg"
       }
     ],
     "platforms": {
@@ -315,10 +307,6 @@
       "instagram": {
         "caption": "⚠️ ALERTA PARA GESTORES E TI: Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE\n\nDeslize o carrossel 👉 e veja o passo a passo direto ao ponto:\n▸ A confusão entre \"Frequência de Pagamento\" e \"Prazo de Fidelidade\"\n▸ Como funciona a Janela de Cancelamento da Microsoft no NCE?\n▸ O segredo das empresas inteligentes: O Contrato Híbrido\n▸ Checklist: 4 perguntas para fazer ANTES de assinar ou renovar\n\n📌 SALVE este post para revisar com o responsável de TI ou financeiro da sua empresa.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
       },
-      "tiktok": {
-        "title": "Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona…",
-        "description": "Entenda por que o contrato anual com pagamento mensal da Microsoft não pode ser cancelado no meio do caminho, como funciona a janela oficial de cancelamento e o que checar antes de assinar.\n\nDeslize as imagens 👉 Salve para mostrar na empresa!\nMais guias em microsoft365empresas.com.br (Parceiro Autorizado Microsoft • por Imperium I.T.)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca"
-      },
       "videoScript": {
         "durationSeconds": 30,
         "hook0to3s": "Se sua empresa usa Microsoft 365, para tudo: Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE",
@@ -327,6 +315,6 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T17:46:23.545Z"
+    "createdAt": "2026-11-30T22:52:55.678Z"
   }
 ]

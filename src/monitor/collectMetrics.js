@@ -93,28 +93,6 @@ async function collectLinkedInMetrics() {
   };
 }
 
-async function collectTikTokMetrics() {
-  if (!ENV.tiktok.accessToken) {
-    return { configured: false };
-  }
-  const res = await fetch(
-    'https://open.tiktokapis.com/v2/user/info/?fields=display_name,follower_count,likes_count,video_count',
-    { headers: { Authorization: `Bearer ${ENV.tiktok.accessToken}` } }
-  );
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok || (data?.error?.code && data.error.code !== 'ok')) {
-    throw new Error(JSON.stringify(data));
-  }
-  const u = data?.data?.user || {};
-  return {
-    configured: true,
-    name: u.display_name || 'TikTok',
-    followers: u.follower_count ?? 0,
-    likes: u.likes_count ?? 0,
-    videos: u.video_count ?? 0,
-  };
-}
-
 function buildMarkdownReport(dateStr, snapshot) {
   const lines = [
     `# Relatório Diário de Redes Sociais — ${dateStr}`,
@@ -152,7 +130,6 @@ function buildMarkdownReport(dateStr, snapshot) {
   renderSection('Facebook Page', snapshot.facebook);
   renderSection('Instagram Business', snapshot.instagram);
   renderSection('LinkedIn Company Page', snapshot.linkedin);
-  renderSection('TikTok', snapshot.tiktok);
 
   return lines.join('\n');
 }
@@ -175,7 +152,6 @@ export async function collectDailyMetrics() {
     facebook: await safeRun(collectFacebookMetrics),
     instagram: await safeRun(collectInstagramMetrics),
     linkedin: await safeRun(collectLinkedInMetrics),
-    tiktok: await safeRun(collectTikTokMetrics),
   };
 
   const md = buildMarkdownReport(dateStr, snapshot);
