@@ -1,0 +1,43 @@
+name: Monitoramento Diário (M365 Empresas)
+
+on:
+  schedule:
+    # Todos os dias às 19:00 horário de Brasília (22:00 UTC)
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Coletar métricas e comentários do dia
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_FACEBOOK_PAGE_ID: ${{ secrets.META_FACEBOOK_PAGE_ID }}
+          META_INSTAGRAM_ACCOUNT_ID: ${{ secrets.META_INSTAGRAM_ACCOUNT_ID }}
+          LINKEDIN_ORGANIZATION_ID: ${{ secrets.LINKEDIN_ORGANIZATION_ID }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+        run: npm run monitor
+
+      - name: Salvar relatório diário
+        run: |
+          git config user.name "M365 Social Bot"
+          git config user.email "bot@microsoft365empresas.com.br"
+          git add reports/
+          git diff --staged --quiet || (git commit -m "chore(monitor): relatório diário de redes sociais" && git push)

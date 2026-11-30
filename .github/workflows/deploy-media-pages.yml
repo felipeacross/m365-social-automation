@@ -1,0 +1,40 @@
+name: Publicar Mídia no GitHub Pages (HTTPS Grátis)
+
+on:
+  push:
+    branches: ['main']
+    paths:
+      - 'data/media/**'
+      - '.github/workflows/deploy-media-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'pages'
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Empacotar pasta data/media (carrosséis JPEG)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: 'data/media'
+
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

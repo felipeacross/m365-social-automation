@@ -1,0 +1,332 @@
+[
+  {
+    "id": "post-a-microsoft-faz-backup-dos-seus-",
+    "slug": "a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
+    "scheduledDate": "2026-12-01",
+    "status": "scheduled",
+    "sourceUrl": "https://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
+    "title": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "slides": [
+      {
+        "type": "cover",
+        "heading": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas…",
+        "body": "Estar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos…"
+      },
+      {
+        "type": "content",
+        "heading": "O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?",
+        "body": "Nos termos oficiais de serviço de qualquer nuvem (Microsoft, AWS ou Google), as responsabilidades são divididas em duas partes:",
+        "takeaway": "Garantir que os datacenters nunca parem, replicar dados entre servidores físicos…"
+      },
+      {
+        "type": "content",
+        "heading": "Por quanto tempo a Microsoft guarda um item apagado por padrão?",
+        "body": "Se nenhuma política adicional for configurada no seu Tenant pelo seu time de suporte, estes são os prazos padrões antes da exclusão definitiva e irreversível:",
+        "takeaway": "Dica prática para proteger e economizar na sua operação."
+      },
+      {
+        "type": "content",
+        "heading": "Como blindar sua empresa sem gastar fortunas?",
+        "body": "2Processo correto de desligamento: Nunca exclua o usuário de quem saiu; converta em Caixa Compartilhada e mova os arquivos do OneDrive para o gestor.",
+        "takeaway": "3Microsoft 365 Backup / Soluções de Backup Dedicado: Para empresas que exigem…"
+      },
+      {
+        "type": "content",
+        "heading": "Sua empresa já está com as Políticas de Retenção ativadas no Microsoft 365?",
+        "body": "Fale com nossos especialistas para revisar a segurança do seu Tenant e evitar que dados críticos sejam apagados.",
+        "takeaway": "Dica prática para proteger e economizar na sua operação."
+      },
+      {
+        "type": "cta",
+        "heading": "Sua empresa já está protegida contra esse risco?",
+        "body": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo"
+      }
+    ],
+    "media": [
+      {
+        "fileName": "slide-01.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-01.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-01.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-02.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-02.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-02.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-03.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-03.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-03.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-04.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-04.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-04.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-05.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-05.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-05.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-06.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-06.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-06.jpg",
+        "publicUrl": null
+      }
+    ],
+    "platforms": {
+      "linkedin": {
+        "text": "⚠️ ALERTA PARA GESTORES E TI: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nEstar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos da lixeira e como configurar retenção e proteção contra exclusão maliciosa.\n\nNo carrossel de hoje, resumimos os pontos essenciais:\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no Microsoft 365?\n\n👇 Na sua empresa, esse tema já está resolvido ou ainda gera dor de cabeça? Comente abaixo!\n\n🔗 Link do guia completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
+        "firstComment": "📖 Leia o artigo completo em nosso portal (com checklist e detalhes técnicos):\nhttps://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem"
+      },
+      "facebook": {
+        "text": "⚠️ ALERTA PARA GESTORES E TI:\nA Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nSe você perguntar a dez empresários se a empresa deles possui backup dos e-mails e documentos, nove responderão com tranquilidade: \"Não preciso me preocupar com isso, está tudo na nuvem da Microsoft\". Essa meia-verdade é uma das maiores armadilhas de…\n\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no Microsoft 365?\n\n💬 Sua equipe já passou por isso? Conta pra gente nos comentários! (Artigo completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
+        "firstComment": "📖 Leia o artigo completo em nosso portal (com checklist e detalhes técnicos):\nhttps://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem"
+      },
+      "instagram": {
+        "caption": "⚠️ ALERTA PARA GESTORES E TI: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nDeslize o carrossel 👉 e veja o passo a passo direto ao ponto:\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no Microsoft 365?\n\n📌 SALVE este post para revisar com o responsável de TI ou financeiro da sua empresa.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
+      },
+      "tiktok": {
+        "title": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez…",
+        "description": "Estar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos da lixeira e como configurar retenção e proteção contra exclusão maliciosa.\n\nDeslize as imagens 👉 Salve para mostrar na empresa!\nMais guias em microsoft365empresas.com.br (Parceiro Autorizado Microsoft • por Imperium I.T.)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca"
+      },
+      "videoScript": {
+        "durationSeconds": 30,
+        "hook0to3s": "Se sua empresa usa Microsoft 365, para tudo: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas…",
+        "body3to24s": "Passo 1: O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?. Nos termos oficiais de serviço de qualquer nuvem (Microsoft, AWS ou Google), as responsabilidades são… Passo 2: Por quanto tempo a Microsoft guarda um item apagado por padrão?. Se nenhuma política adicional for configurada no seu Tenant pelo seu time de suporte, estes são os prazos… Passo 3: Como blindar sua empresa sem gastar fortunas?. 2Processo correto de desligamento: Nunca exclua o usuário de quem saiu; converta em Caixa Compartilhada e…",
+        "cta24to30s": "Salva esse vídeo, manda pro seu time de TI e acessa o guia completo no link da bio da M365 Empresas!"
+      }
+    },
+    "publishedResults": {},
+    "createdAt": "2026-11-30T17:46:21.619Z"
+  },
+  {
+    "id": "post-aposentar-servidor-de-arquivos-l",
+    "slug": "aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
+    "scheduledDate": "2026-12-02",
+    "status": "scheduled",
+    "sourceUrl": "https://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
+    "title": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "slides": [
+      {
+        "type": "cover",
+        "heading": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o…",
+        "body": "Manutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão…"
+      },
+      {
+        "type": "content",
+        "heading": "Os 4 custos invisíveis de manter um Servidor de Arquivos Físico",
+        "body": "Servidores físicos exigem troca de HDs, nobreaks, licenças de Windows Server/CALs, refrigeração contínua e manutenção preventiva cara.",
+        "takeaway": "Para um diretor ou vendedor abrir uma planilha fora da empresa, ele depende de uma VPN…"
+      },
+      {
+        "type": "content",
+        "heading": "Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?",
+        "body": "Muita gente confunde os dois, mas a divisão correta dentro da empresa é muito simples:",
+        "takeaway": "1OneDrive for Business (Arquivos Individuais — 1 TB por usuário): Substitui a pasta…"
+      },
+      {
+        "type": "content",
+        "heading": "Histórico de 500 versões contra exclusão e ataques",
+        "body": "Segurança nativa: No SharePoint e OneDrive, se alguém apagar uma cláusula de contrato por engano ou se um vírus tentar alterar os arquivos, o administrador restaura a versão exata de minutos, dias ou semanas atrás em…",
+        "takeaway": "Dica prática para proteger e economizar na sua operação."
+      },
+      {
+        "type": "content",
+        "heading": "Quer migrar seu servidor de arquivos local para o SharePoint com…",
+        "body": "Ajudamos sua empresa a licenciar o Microsoft 365 e estruturar suas bibliotecas departamentais na nuvem com total segurança.",
+        "takeaway": "Dica prática para proteger e economizar na sua operação."
+      },
+      {
+        "type": "cta",
+        "heading": "Sua empresa já está protegida contra esse risco?",
+        "body": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?"
+      }
+    ],
+    "media": [
+      {
+        "fileName": "slide-01.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-01.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-01.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-02.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-02.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-02.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-03.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-03.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-03.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-04.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-04.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-04.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-05.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-05.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-05.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-06.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-06.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-06.jpg",
+        "publicUrl": null
+      }
+    ],
+    "platforms": {
+      "linkedin": {
+        "text": "⚠️ ALERTA PARA GESTORES E TI: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nManutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão substituindo o servidor físico pela nuvem já inclusa no Microsoft 365.\n\nNo carrossel de hoje, resumimos os pontos essenciais:\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n👇 Na sua empresa, esse tema já está resolvido ou ainda gera dor de cabeça? Comente abaixo!\n\n🔗 Link do guia completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
+        "firstComment": "📖 Leia o artigo completo em nosso portal (com checklist e detalhes técnicos):\nhttps://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive"
+      },
+      "facebook": {
+        "text": "⚠️ ALERTA PARA GESTORES E TI:\nVale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nToda empresa tradicional conhece o famoso \"Mapeamento de Rede (Unidade Z: ou M:)\" rodando em um servidor físico trancado em uma sala com ar-condicionado ligado 24 horas por dia. O curioso é que milhares dessas empresas já pagam pelo Microsoft 365 para usar…\n\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n💬 Sua equipe já passou por isso? Conta pra gente nos comentários! (Artigo completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
+        "firstComment": "📖 Leia o artigo completo em nosso portal (com checklist e detalhes técnicos):\nhttps://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive"
+      },
+      "instagram": {
+        "caption": "⚠️ ALERTA PARA GESTORES E TI: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nDeslize o carrossel 👉 e veja o passo a passo direto ao ponto:\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n📌 SALVE este post para revisar com o responsável de TI ou financeiro da sua empresa.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
+      },
+      "tiktok": {
+        "title": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para…",
+        "description": "Manutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão substituindo o servidor físico pela nuvem já inclusa no Microsoft 365.\n\nDeslize as imagens 👉 Salve para mostrar na empresa!\nMais guias em microsoft365empresas.com.br (Parceiro Autorizado Microsoft • por Imperium I.T.)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca"
+      },
+      "videoScript": {
+        "durationSeconds": 30,
+        "hook0to3s": "Se sua empresa usa Microsoft 365, para tudo: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o…",
+        "body3to24s": "Passo 1: Os 4 custos invisíveis de manter um Servidor de Arquivos Físico. Servidores físicos exigem troca de HDs, nobreaks, licenças de Windows Server/CALs, refrigeração contínua e… Passo 2: Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?. Muita gente confunde os dois, mas a divisão correta dentro da empresa é muito simples: Passo 3: Histórico de 500 versões contra exclusão e ataques. Segurança nativa: No SharePoint e OneDrive, se alguém apagar uma cláusula de contrato por engano ou se um…",
+        "cta24to30s": "Salva esse vídeo, manda pro seu time de TI e acessa o guia completo no link da bio da M365 Empresas!"
+      }
+    },
+    "publishedResults": {},
+    "createdAt": "2026-11-30T17:46:22.611Z"
+  },
+  {
+    "id": "post-cancelei-minha-licenca-microsoft",
+    "slug": "cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce",
+    "scheduledDate": "2026-12-03",
+    "status": "scheduled",
+    "sourceUrl": "https://microsoft365empresas.com.br/blog/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce",
+    "title": "Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "slides": [
+      {
+        "type": "cover",
+        "heading": "Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE",
+        "body": "Entenda por que o contrato anual com pagamento mensal da Microsoft não pode ser cancelado no meio do caminho, como funciona…"
+      },
+      {
+        "type": "content",
+        "heading": "A confusão entre \"Frequência de Pagamento\" e \"Prazo de Fidelidade\"",
+        "body": "Quando a Microsoft lançou o modelo NCE, ela separou o prazo do compromisso contratual da forma de cobrança. É aí que mora a armadilha para quem contrata sem consultoria:",
+        "takeaway": "Contrato de 12 meses pago em parcela única anual. Possui o menor custo total, mas a…"
+      },
+      {
+        "type": "content",
+        "heading": "Como funciona a Janela de Cancelamento da Microsoft no NCE?",
+        "body": "Após a ativação ou renovação de uma assinatura NCE, a Microsoft concede uma janela técnica curtíssima (de apenas 7 dias / 168 horas corridas no sistema global CSP) para cancelamento ou redução de assentos com estorno…",
+        "takeaway": "Passou dos 7 dias? O sistema da própria Microsoft bloqueia tecnicamente o botão de…"
+      },
+      {
+        "type": "content",
+        "heading": "O segredo das empresas inteligentes: O Contrato Híbrido",
+        "body": "Você não precisa escolher \"tudo anual\" ou \"tudo mensal\". Como o Microsoft 365 permite combinar assinaturas do mesmo produto no mesmo Tenant, a estratégia recomendada pela nossa consultoria FinOps é:",
+        "takeaway": "✓Coloque 80% da sua equipe estável (diretoria, administrativo fixo, operação…"
+      },
+      {
+        "type": "content",
+        "heading": "Checklist: 4 perguntas para fazer ANTES de assinar ou renovar",
+        "body": "Em nosso catálogo, todos os produtos exibem claramente na etiqueta azul se o plano é Anual com pagamento único, Mensal com vigência de 1 ano ou Mensal sem fidelidade.",
+        "takeaway": "Sim! No plano anual você não pode cancelar o assento no meio do ano, mas pode…"
+      },
+      {
+        "type": "cta",
+        "heading": "Sua empresa já está protegida contra esse risco?",
+        "body": "Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE"
+      }
+    ],
+    "media": [
+      {
+        "fileName": "slide-01.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-01.jpg",
+        "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-01.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-02.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-02.jpg",
+        "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-02.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-03.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-03.jpg",
+        "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-03.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-04.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-04.jpg",
+        "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-04.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-05.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-05.jpg",
+        "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-05.jpg",
+        "publicUrl": null
+      },
+      {
+        "fileName": "slide-06.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\slide-06.jpg",
+        "relativePath": "media/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/slide-06.jpg",
+        "publicUrl": null
+      }
+    ],
+    "platforms": {
+      "linkedin": {
+        "text": "⚠️ ALERTA PARA GESTORES E TI: Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE\n\nEntenda por que o contrato anual com pagamento mensal da Microsoft não pode ser cancelado no meio do caminho, como funciona a janela oficial de cancelamento e o que checar antes de assinar.\n\nNo carrossel de hoje, resumimos os pontos essenciais:\n▸ A confusão entre \"Frequência de Pagamento\" e \"Prazo de Fidelidade\"\n▸ Como funciona a Janela de Cancelamento da Microsoft no NCE?\n▸ O segredo das empresas inteligentes: O Contrato Híbrido\n▸ Checklist: 4 perguntas para fazer ANTES de assinar ou renovar\n\n👇 Na sua empresa, esse tema já está resolvido ou ainda gera dor de cabeça? Comente abaixo!\n\n🔗 Link do guia completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
+        "firstComment": "📖 Leia o artigo completo em nosso portal (com checklist e detalhes técnicos):\nhttps://microsoft365empresas.com.br/blog/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce"
+      },
+      "facebook": {
+        "text": "⚠️ ALERTA PARA GESTORES E TI:\nCancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE\n\nEssa é uma das situações mais frustrantes para gestores de TI e compras: a empresa reduz o quadro de funcionários, pede o cancelamento ou a redução de 10 licenças do Microsoft 365 e recebe a resposta de que continuará sendo cobrada até completar 12 meses.…\n\n▸ A confusão entre \"Frequência de Pagamento\" e \"Prazo de Fidelidade\"\n▸ Como funciona a Janela de Cancelamento da Microsoft no NCE?\n▸ O segredo das empresas inteligentes: O Contrato Híbrido\n▸ Checklist: 4 perguntas para fazer ANTES de assinar ou renovar\n\n💬 Sua equipe já passou por isso? Conta pra gente nos comentários! (Artigo completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
+        "firstComment": "📖 Leia o artigo completo em nosso portal (com checklist e detalhes técnicos):\nhttps://microsoft365empresas.com.br/blog/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce"
+      },
+      "instagram": {
+        "caption": "⚠️ ALERTA PARA GESTORES E TI: Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE\n\nDeslize o carrossel 👉 e veja o passo a passo direto ao ponto:\n▸ A confusão entre \"Frequência de Pagamento\" e \"Prazo de Fidelidade\"\n▸ Como funciona a Janela de Cancelamento da Microsoft no NCE?\n▸ O segredo das empresas inteligentes: O Contrato Híbrido\n▸ Checklist: 4 perguntas para fazer ANTES de assinar ou renovar\n\n📌 SALVE este post para revisar com o responsável de TI ou financeiro da sua empresa.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
+      },
+      "tiktok": {
+        "title": "Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona…",
+        "description": "Entenda por que o contrato anual com pagamento mensal da Microsoft não pode ser cancelado no meio do caminho, como funciona a janela oficial de cancelamento e o que checar antes de assinar.\n\nDeslize as imagens 👉 Salve para mostrar na empresa!\nMais guias em microsoft365empresas.com.br (Parceiro Autorizado Microsoft • por Imperium I.T.)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca"
+      },
+      "videoScript": {
+        "durationSeconds": 30,
+        "hook0to3s": "Se sua empresa usa Microsoft 365, para tudo: Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE",
+        "body3to24s": "Passo 1: A confusão entre \"Frequência de Pagamento\" e \"Prazo de Fidelidade\". Quando a Microsoft lançou o modelo NCE, ela separou o prazo do compromisso contratual da forma de cobrança.… Passo 2: Como funciona a Janela de Cancelamento da Microsoft no NCE?. Após a ativação ou renovação de uma assinatura NCE, a Microsoft concede uma janela técnica curtíssima (de… Passo 3: O segredo das empresas inteligentes: O Contrato Híbrido. Você não precisa escolher \"tudo anual\" ou \"tudo mensal\". Como o Microsoft 365 permite combinar assinaturas…",
+        "cta24to30s": "Salva esse vídeo, manda pro seu time de TI e acessa o guia completo no link da bio da M365 Empresas!"
+      }
+    },
+    "publishedResults": {},
+    "createdAt": "2026-11-30T17:46:23.545Z"
+  }
+]

@@ -1,0 +1,1536 @@
+[
+  {
+    "slug": "a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
+    "url": "https://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
+    "lastmod": "2026-11-17",
+    "title": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo",
+    "description": "Estar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos da lixeira e como configurar retenção e proteção contra exclusão maliciosa.",
+    "lead": "Se você perguntar a dez empresários se a empresa deles possui backup dos e-mails e documentos, nove responderão com tranquilidade: \"Não preciso me preocupar com isso, está tudo na nuvem da Microsoft\". Essa meia-verdade é uma das maiores armadilhas de governança corporativa. A Microsoft garante a disponibilidade dos servidores, mas a proteção contra exclusão permanente pelos próprios usuários segue regras que todo gestor precisa conhecer.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?",
+        "points": [
+          "Nos termos oficiais de serviço de qualquer nuvem (Microsoft, AWS ou Google), as responsabilidades são divididas em duas partes:",
+          "Garantir que os datacenters nunca parem, replicar dados entre servidores físicos contra falhas de hardware, quedas de energia ou desastres naturais.",
+          "Controlar quem tem acesso, configurar políticas de retenção e proteger os dados contra exclusão acidental ou intencional (ex: um funcionário insatisfeito que apaga e-mails e esvazia a lixeira antes de pedir demissão)."
+        ]
+      },
+      {
+        "heading": "Por quanto tempo a Microsoft guarda um item apagado por padrão?",
+        "points": [
+          "Se nenhuma política adicional for configurada no seu Tenant pelo seu time de suporte, estes são os prazos padrões antes da exclusão definitiva e irreversível:"
+        ]
+      },
+      {
+        "heading": "Como blindar sua empresa sem gastar fortunas?",
+        "points": [
+          "2Processo correto de desligamento: Nunca exclua o usuário de quem saiu; converta em Caixa Compartilhada e mova os arquivos do OneDrive para o gestor.",
+          "3Microsoft 365 Backup / Soluções de Backup Dedicado: Para empresas que exigem restauração em massa ultrarrápida para auditoria e compliance."
+        ]
+      },
+      {
+        "heading": "Sua empresa já está com as Políticas de Retenção ativadas no Microsoft 365?",
+        "points": [
+          "Fale com nossos especialistas para revisar a segurança do seu Tenant e evitar que dados críticos sejam apagados."
+        ]
+      }
+    ],
+    "highlights": [
+      "Nos termos oficiais de serviço de qualquer nuvem (Microsoft, AWS ou Google), as responsabilidades são divididas em duas partes:",
+      "Garantir que os datacenters nunca parem, replicar dados entre servidores físicos contra falhas de hardware, quedas de energia ou desastres naturais.",
+      "Controlar quem tem acesso, configurar políticas de retenção e proteger os dados contra exclusão acidental ou intencional (ex: um funcionário insatisfeito que apaga e-mails e esvazia a lixeira antes de pedir demissão).",
+      "Se nenhuma política adicional for configurada no seu Tenant pelo seu time de suporte, estes são os prazos padrões antes da exclusão definitiva e irreversível:",
+      "1Políticas de Retenção (Microsoft Purview): Nos planos compatíveis (como Business Premium, Exchange Plano 2, E3 e E5), podemos configurar uma trava invisível que impede a exclusão real de e-mails e arquivos por 1, 5 ou 10 anos — mesmo que o funcionário apague tudo da lixeira!",
+      "2Processo correto de desligamento: Nunca exclua o usuário de quem saiu; converta em Caixa Compartilhada e mova os arquivos do OneDrive para o gestor.",
+      "3Microsoft 365 Backup / Soluções de Backup Dedicado: Para empresas que exigem restauração em massa ultrarrápida para auditoria e compliance.",
+      "Fale com nossos especialistas para revisar a segurança do seu Tenant e evitar que dados críticos sejam apagados."
+    ],
+    "extractedAt": "2026-11-30T17:45:19.738Z"
+  },
+  {
+    "slug": "aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
+    "url": "https://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
+    "lastmod": "2026-11-17",
+    "title": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?",
+    "description": "Manutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão substituindo o servidor físico pela nuvem já inclusa no Microsoft 365.",
+    "lead": "Toda empresa tradicional conhece o famoso \"Mapeamento de Rede (Unidade Z: ou M:)\" rodando em um servidor físico trancado em uma sala com ar-condicionado ligado 24 horas por dia. O curioso é que milhares dessas empresas já pagam pelo Microsoft 365 para usar e-mail e Office, sem perceber que já possuem um servidor de arquivos em nuvem infinitamente mais seguro e moderno incluso na assinatura: o SharePoint Online + OneDrive.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Os 4 custos invisíveis de manter um Servidor de Arquivos Físico",
+        "points": [
+          "Servidores físicos exigem troca de HDs, nobreaks, licenças de Windows Server/CALs, refrigeração contínua e manutenção preventiva cara.",
+          "Para um diretor ou vendedor abrir uma planilha fora da empresa, ele depende de uma VPN lenta que cai constantemente e expõe a rede local.",
+          "Se um único computador da rede for infectado, o vírus criptografa todas as pastas compartilhadas da Unidade Z: em poucos minutos.",
+          "No servidor antigo, duas pessoas não conseguem editar a mesma planilha ao mesmo tempo sem travar o arquivo como \"Somente Leitura\"."
+        ]
+      },
+      {
+        "heading": "Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?",
+        "points": [
+          "Muita gente confunde os dois, mas a divisão correta dentro da empresa é muito simples:",
+          "1OneDrive for Business (Arquivos Individuais — 1 TB por usuário): Substitui a pasta \"Meus Documentos\" e a \"Área de Trabalho\" de cada colaborador. Se o notebook queimar, basta logar em outro computador e todos os arquivos estão lá.",
+          "2SharePoint Online (Pastas dos Departamentos da Empresa): Substitui o Servidor de Arquivos da rede. Você cria bibliotecas separadas para Financeiro, Comercial, RH, Engenharia e Diretoria, com permissões granulares por grupo.",
+          "3Acesso igualzinho ao Windows Explorer: O colaborador não precisa usar o navegador! As pastas do SharePoint aparecem diretamente no Explorador de Arquivos do Windows com o recurso Arquivos sob Demanda (sem ocupar espaço no SSD)."
+        ]
+      },
+      {
+        "heading": "Histórico de 500 versões contra exclusão e ataques",
+        "points": [
+          "Segurança nativa: No SharePoint e OneDrive, se alguém apagar uma cláusula de contrato por engano ou se um vírus tentar alterar os arquivos, o administrador restaura a versão exata de minutos, dias ou semanas atrás em apenas dois cliques."
+        ]
+      },
+      {
+        "heading": "Quer migrar seu servidor de arquivos local para o SharePoint com estrutura de permissões?",
+        "points": [
+          "Ajudamos sua empresa a licenciar o Microsoft 365 e estruturar suas bibliotecas departamentais na nuvem com total segurança."
+        ]
+      }
+    ],
+    "highlights": [
+      "Servidores físicos exigem troca de HDs, nobreaks, licenças de Windows Server/CALs, refrigeração contínua e manutenção preventiva cara.",
+      "Para um diretor ou vendedor abrir uma planilha fora da empresa, ele depende de uma VPN lenta que cai constantemente e expõe a rede local.",
+      "Se um único computador da rede for infectado, o vírus criptografa todas as pastas compartilhadas da Unidade Z: em poucos minutos.",
+      "No servidor antigo, duas pessoas não conseguem editar a mesma planilha ao mesmo tempo sem travar o arquivo como \"Somente Leitura\".",
+      "Muita gente confunde os dois, mas a divisão correta dentro da empresa é muito simples:",
+      "1OneDrive for Business (Arquivos Individuais — 1 TB por usuário): Substitui a pasta \"Meus Documentos\" e a \"Área de Trabalho\" de cada colaborador. Se o notebook queimar, basta logar em outro computador e todos os arquivos estão lá.",
+      "2SharePoint Online (Pastas dos Departamentos da Empresa): Substitui o Servidor de Arquivos da rede. Você cria bibliotecas separadas para Financeiro, Comercial, RH, Engenharia e Diretoria, com permissões granulares por grupo.",
+      "3Acesso igualzinho ao Windows Explorer: O colaborador não precisa usar o navegador! As pastas do SharePoint aparecem diretamente no Explorador de Arquivos do Windows com o recurso Arquivos sob Demanda (sem ocupar espaço no SSD)."
+    ],
+    "extractedAt": "2026-11-30T17:45:19.412Z"
+  },
+  {
+    "slug": "cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce",
+    "url": "https://microsoft365empresas.com.br/blog/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce",
+    "lastmod": "2026-11-17",
+    "title": "Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE",
+    "description": "Entenda por que o contrato anual com pagamento mensal da Microsoft não pode ser cancelado no meio do caminho, como funciona a janela oficial de cancelamento e o que checar antes de assinar.",
+    "lead": "Essa é uma das situações mais frustrantes para gestores de TI e compras: a empresa reduz o quadro de funcionários, pede o cancelamento ou a redução de 10 licenças do Microsoft 365 e recebe a resposta de que continuará sendo cobrada até completar 12 meses. Isso não é má vontade do fornecedor — é a regra global do modelo NCE (New Commerce Experience) da Microsoft. Entenda como ela funciona para nunca mais perder dinheiro.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "A confusão entre \"Frequência de Pagamento\" e \"Prazo de Fidelidade\"",
+        "points": [
+          "Quando a Microsoft lançou o modelo NCE, ela separou o prazo do compromisso contratual da forma de cobrança. É aí que mora a armadilha para quem contrata sem consultoria:",
+          "Contrato de 12 meses pago em parcela única anual. Possui o menor custo total, mas a quantidade de licenças não pode ser reduzida durante os 12 meses.",
+          "Aqui acontece a maior confusão: você paga mês a mês, mas assinou fidelidade de 12 meses. Mesmo desativando um usuário no 4º mês, as 8 parcelas restantes são devidas à Microsoft.",
+          "Modalidade flexível mês a mês. Tem um valor unitário ligeiramente superior na tabela Microsoft, mas permite cancelar ou reduzir licenças todos os meses."
+        ]
+      },
+      {
+        "heading": "Como funciona a Janela de Cancelamento da Microsoft no NCE?",
+        "points": [
+          "Após a ativação ou renovação de uma assinatura NCE, a Microsoft concede uma janela técnica curtíssima (de apenas 7 dias / 168 horas corridas no sistema global CSP) para cancelamento ou redução de assentos com estorno proporcional.",
+          "Passou dos 7 dias? O sistema da própria Microsoft bloqueia tecnicamente o botão de redução de quantidade até a data de aniversário do contrato (ao final do mês nos planos mensais, ou ao final de 12 meses nos planos anuais)."
+        ]
+      },
+      {
+        "heading": "O segredo das empresas inteligentes: O Contrato Híbrido",
+        "points": [
+          "Você não precisa escolher \"tudo anual\" ou \"tudo mensal\". Como o Microsoft 365 permite combinar assinaturas do mesmo produto no mesmo Tenant, a estratégia recomendada pela nossa consultoria FinOps é:",
+          "✓Coloque 80% da sua equipe estável (diretoria, administrativo fixo, operação consolidada) no Plano Anual para aproveitar o desconto de fidelidade e a trava de preço por 1 ano.",
+          "✓Coloque os 20% variáveis (equipe comercial em expansão, temporários, projetos sazonais) no Plano Mensal sem Fidelidade, podendo reduzir ou cancelar a qualquer mês sem multa."
+        ]
+      },
+      {
+        "heading": "Checklist: 4 perguntas para fazer ANTES de assinar ou renovar",
+        "points": [
+          "Em nosso catálogo, todos os produtos exibem claramente na etiqueta azul se o plano é Anual com pagamento único, Mensal com vigência de 1 ano ou Mensal sem fidelidade.",
+          "Sim! No plano anual você não pode cancelar o assento no meio do ano, mas pode transferir a licença imediatamente para outro funcionário novo sem pagar nada a mais."
+        ]
+      },
+      {
+        "heading": "Chega de surpresas na fatura do Microsoft 365.",
+        "points": [
+          "Nossos especialistas ajudam você a montar a proporção exata entre licenças anuais e mensais para proteger o fluxo de caixa da sua empresa."
+        ]
+      }
+    ],
+    "highlights": [
+      "Quando a Microsoft lançou o modelo NCE, ela separou o prazo do compromisso contratual da forma de cobrança. É aí que mora a armadilha para quem contrata sem consultoria:",
+      "Contrato de 12 meses pago em parcela única anual. Possui o menor custo total, mas a quantidade de licenças não pode ser reduzida durante os 12 meses.",
+      "Aqui acontece a maior confusão: você paga mês a mês, mas assinou fidelidade de 12 meses. Mesmo desativando um usuário no 4º mês, as 8 parcelas restantes são devidas à Microsoft.",
+      "Modalidade flexível mês a mês. Tem um valor unitário ligeiramente superior na tabela Microsoft, mas permite cancelar ou reduzir licenças todos os meses.",
+      "Após a ativação ou renovação de uma assinatura NCE, a Microsoft concede uma janela técnica curtíssima (de apenas 7 dias / 168 horas corridas no sistema global CSP) para cancelamento ou redução de assentos com estorno proporcional.",
+      "Passou dos 7 dias? O sistema da própria Microsoft bloqueia tecnicamente o botão de redução de quantidade até a data de aniversário do contrato (ao final do mês nos planos mensais, ou ao final de 12 meses nos planos anuais).",
+      "Você não precisa escolher \"tudo anual\" ou \"tudo mensal\". Como o Microsoft 365 permite combinar assinaturas do mesmo produto no mesmo Tenant, a estratégia recomendada pela nossa consultoria FinOps é:",
+      "✓Coloque 80% da sua equipe estável (diretoria, administrativo fixo, operação consolidada) no Plano Anual para aproveitar o desconto de fidelidade e a trava de preço por 1 ano."
+    ],
+    "extractedAt": "2026-11-30T17:45:16.226Z"
+  },
+  {
+    "slug": "como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal",
+    "url": "https://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal",
+    "lastmod": "2026-11-17",
+    "title": "Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)",
+    "description": "Cansado de estourar o limite do cartão de crédito corporativo ou lidar com faturas sem padrão fiscal brasileiro? Entenda como funciona o faturamento B2B oficial via distribuidor Microsoft no Brasil.",
+    "lead": "Para o setor financeiro e de compras de uma empresa brasileira, poucas coisas dão mais trabalho do que gerenciar assinaturas de software presas no cartão de crédito de um sócio ou diretor. Quando o cartão vence, é clonado ou atinge o limite, **as licenças da empresa inteira correm o risco de serem suspensas**. A boa notícia é que existe o modelo oficial de **Faturamento B2B via Boleto Bancário com Nota Fiscal nacional**.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Por que comprar no Cartão Direto atrapalha o Financeiro e a Contabilidade?",
+        "points": [
+          "À medida que a equipe cresce para 20, 50 ou 100 licenças, a renovação consome parte relevante do limite do cartão corporativo.",
+          "Na compra direta, o valor anunciado na vitrine frequentemente exibe o aviso \"imposto não incluído\", gerando diferença entre o valor orçado e o cobrado.",
+          "Basta o banco bloquear preventivamente uma transação no cartão para que a renovação falhe e os e-mails da empresa entrem em aviso de suspensão."
+        ]
+      },
+      {
+        "heading": "Como funciona a compra oficial via Boleto B2B (28 dias) na M365 Empresas?",
+        "points": [
+          "Como Canal Autorizado Microsoft CSP (Imperium I.T), nós conectamos o CNPJ da sua empresa diretamente à cadeia oficial de distribuição Microsoft no Brasil. O processo é 100% digital e transparente:",
+          "1Escolha transparente no Catálogo: Você seleciona os produtos e quantidades desejadas no nosso site já vendo o preço final em Reais (R$).",
+          "2Informação do CNPJ e do Tenant no Checkout: Você preenche os dados de faturamento da empresa e informa se já possui um domínio .onmicrosoft.com ou se deseja que nossa equipe crie um novo gratuitamente.",
+          "3Aprovisionamento Oficial + Boleto 28 dias + NF: As licenças são entregues diretamente no seu painel admin.microsoft.com e o faturamento segue para o contas a pagar da sua empresa via Boleto Bancário faturado (28 dias) acompanhado da Nota Fiscal oficial."
+        ]
+      },
+      {
+        "heading": "Já tenho licenças no cartão direto da Microsoft. Posso mudar para Boleto sem perder nada?",
+        "points": []
+      },
+      {
+        "heading": "Liberte o cartão de crédito da sua empresa e passe a faturar no Boleto 28 dias.",
+        "points": [
+          "Monte seu pedido diretamente em nosso catálogo online ou fale com nossa equipe para migrar seu faturamento atual."
+        ]
+      }
+    ],
+    "highlights": [
+      "À medida que a equipe cresce para 20, 50 ou 100 licenças, a renovação consome parte relevante do limite do cartão corporativo.",
+      "Na compra direta, o valor anunciado na vitrine frequentemente exibe o aviso \"imposto não incluído\", gerando diferença entre o valor orçado e o cobrado.",
+      "Basta o banco bloquear preventivamente uma transação no cartão para que a renovação falhe e os e-mails da empresa entrem em aviso de suspensão.",
+      "Como Canal Autorizado Microsoft CSP (Imperium I.T), nós conectamos o CNPJ da sua empresa diretamente à cadeia oficial de distribuição Microsoft no Brasil. O processo é 100% digital e transparente:",
+      "1Escolha transparente no Catálogo: Você seleciona os produtos e quantidades desejadas no nosso site já vendo o preço final em Reais (R$).",
+      "2Informação do CNPJ e do Tenant no Checkout: Você preenche os dados de faturamento da empresa e informa se já possui um domínio .onmicrosoft.com ou se deseja que nossa equipe crie um novo gratuitamente.",
+      "3Aprovisionamento Oficial + Boleto 28 dias + NF: As licenças são entregues diretamente no seu painel admin.microsoft.com e o faturamento segue para o contas a pagar da sua empresa via Boleto Bancário faturado (28 dias) acompanhado da Nota Fiscal oficial.",
+      "Sim, com zero perda de dados! Como o Tenant continua sendo o mesmo (o seu próprio ambiente na Microsoft), basta aprovar a relação de parceria CSP conosco e substituir as assinaturas do cartão pelas assinaturas faturadas no boleto. Seus usuários não precisam reconfigurar o Outlook nem mover um único arquivo."
+    ],
+    "extractedAt": "2026-11-30T17:45:20.387Z"
+  },
+  {
+    "slug": "como-uma-empresa-de-suporte-pode-ajudar-com-licencas-microsoft-365",
+    "url": "https://microsoft365empresas.com.br/blog/como-uma-empresa-de-suporte-pode-ajudar-com-licencas-microsoft-365",
+    "lastmod": "2026-11-17",
+    "title": "Como uma empresa de suporte pode ajudar com suas licenças Microsoft 365? Muito além de vender licença",
+    "description": "Entenda como um parceiro especializado em Microsoft 365 atua nas frentes Técnica (segurança, MFA, suporte rápido) e Financeira (auditoria FinOps, mix de planos e renovação sem multas).",
+    "lead": "Comprar uma licença do Microsoft 365 direto no cartão de crédito é fácil — o problema começa no dia seguinte. Quem configura a segurança contra phishing? Quem migra as caixas de e-mail sem perder histórico? Quem impede que sua empresa continue pagando por licenças de funcionários demitidos? É aqui que entra a diferença entre apenas \"comprar software\" e contar com uma empresa de suporte e consultoria especializada em Microsoft 365.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Frente Técnica: Segurança, velocidade e configuração de alto nível",
+        "points": [
+          "A maioria das empresas utiliza menos de 30% do que o Microsoft 365 oferece e deixa brechas graves de segurança abertas simplesmente porque o painel administrativo possui centenas de configurações técnicas. Veja o que nosso time técnico faz pela sua empresa:",
+          "Estruturamos seu domínio com autenticação de e-mail (SPF, DKIM e DMARC) para que suas mensagens nunca caiam no spam, além de políticas de MFA (autenticação em duas etapas) e retenção de dados.",
+          "Entrou um colaborador novo? Criamos o acesso com as permissões corretas. Saiu alguém da equipe? Bloqueamos o acesso na hora, convertemos o e-mail para caixa compartilhada preservando o histórico e liberamos a licença.",
+          "Em vez de abrir um chamado em inglês na Microsoft e esperar dias por um robô, sua equipe fala no WhatsApp e telefone diretamente com especialistas brasileiros que resolvem problemas de Outlook, Teams e OneDrive rapidamente."
+        ]
+      },
+      {
+        "heading": "Frente Financeira (FinOps): Onde o suporte paga a própria conta",
+        "points": [
+          "Sem gestão ativa, toda empresa com mais de 15 computadores acaba desperdiçando dinheiro na fatura da Microsoft. Nossa gestão financeira de licenças (FinOps) atua em 5 pilares diretos:",
+          "1Auditoria de licenças paradas e duplicadas: Identificamos usuários inativos que continuam consumindo assinaturas pagas ou colaboradores com duas licenças sobrepostas sem necessidade.",
+          "2Ajuste inteligente do Mix de Planos: Nem todo mundo na empresa precisa do plano mais caro. Combinamos Business Basic, Standard, Premium e Exchange Online sob medida para a função de cada setor.",
+          "3Planejamento de renovação estratégica: Revisamos seu ambiente antes do aniversário do contrato para ajustar quantidades e compromissos sem correria."
+        ]
+      },
+      {
+        "heading": "Comprar Direto vs. Contar com a M365 Empresas (Imperium I.T)",
+        "points": [
+          "🚀 Resumo: Você não compra licença, você ganha um time de TI cuidando disso por você."
+        ]
+      },
+      {
+        "heading": "Tenha um time de especialistas Microsoft 365 ao lado da sua empresa.",
+        "points": [
+          "Contrate ou renove suas licenças conosco e conte com suporte consultivo técnico e financeiro em todos os planos."
+        ]
+      }
+    ],
+    "highlights": [
+      "A maioria das empresas utiliza menos de 30% do que o Microsoft 365 oferece e deixa brechas graves de segurança abertas simplesmente porque o painel administrativo possui centenas de configurações técnicas. Veja o que nosso time técnico faz pela sua empresa:",
+      "Estruturamos seu domínio com autenticação de e-mail (SPF, DKIM e DMARC) para que suas mensagens nunca caiam no spam, além de políticas de MFA (autenticação em duas etapas) e retenção de dados.",
+      "Entrou um colaborador novo? Criamos o acesso com as permissões corretas. Saiu alguém da equipe? Bloqueamos o acesso na hora, convertemos o e-mail para caixa compartilhada preservando o histórico e liberamos a licença.",
+      "Em vez de abrir um chamado em inglês na Microsoft e esperar dias por um robô, sua equipe fala no WhatsApp e telefone diretamente com especialistas brasileiros que resolvem problemas de Outlook, Teams e OneDrive rapidamente.",
+      "Acompanhamos alertas de tentativas de invasão, logins suspeitos fora do país e mantemos o ambiente atualizado e aderente às exigências da LGPD.",
+      "Sem gestão ativa, toda empresa com mais de 15 computadores acaba desperdiçando dinheiro na fatura da Microsoft. Nossa gestão financeira de licenças (FinOps) atua em 5 pilares diretos:",
+      "1Auditoria de licenças paradas e duplicadas: Identificamos usuários inativos que continuam consumindo assinaturas pagas ou colaboradores com duas licenças sobrepostas sem necessidade.",
+      "2Ajuste inteligente do Mix de Planos: Nem todo mundo na empresa precisa do plano mais caro. Combinamos Business Basic, Standard, Premium e Exchange Online sob medida para a função de cada setor."
+    ],
+    "extractedAt": "2026-11-30T17:45:16.904Z"
+  },
+  {
+    "slug": "desligar-funcionario-dados-criticos-protocolo-30-segundos-microsoft-365",
+    "url": "https://microsoft365empresas.com.br/blog/desligar-funcionario-dados-criticos-protocolo-30-segundos-microsoft-365",
+    "lastmod": "2026-11-23",
+    "title": "Vai desligar um funcionário com acesso a dados críticos? O protocolo de 30 segundos no Microsoft 365 que evita sabotagem e roubo de clientes",
+    "description": "Apenas trocar a senha não encerra sessões já abertas no celular ou notebook imediatamente. Conheça o checklist de 4 cliques no Microsoft 365 que protege sua empresa durante um desligamento.",
+    "lead": "O momento do desligamento de um colaborador que tinha acesso à carteira comercial, pastas financeiras ou banco de clientes exige precisão cirúrgica. Muitos gestores cometem um erro perigoso: **apenas trocam a senha do e-mail e acham que o acesso foi cortado**. O que poucos sabem é que aplicativos já logados no celular ou no navegador podem continuar sincronizando arquivos por até 1 hora após a troca da senha se você não acionar o comando correto de revogação de sessão.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O Protocolo de 4 Cliques (30 Segundos) no Painel admin.microsoft.com",
+        "points": [
+          "Sempre que o RH comunicar um desligamento sensível, o administrador do seu Tenant Microsoft 365 (ou nosso time de suporte, se você é nosso cliente) deve executar esta sequência exata:",
+          "Impede imediatamente que qualquer novo login seja feito com aquele usuário e senha em qualquer lugar do mundo.",
+          "O passo mais importante: invalida na hora os tokens ativos, derrubando instantaneamente o Outlook, Teams e OneDrive que já estavam abertos no celular e no computador do usuário.",
+          "Remove os arquivos corporativos sincronizados no smartphone ou notebook sem afetar os arquivos pessoais do ex-colaborador."
+        ]
+      },
+      {
+        "heading": "Como saber se alguém baixou arquivos em massa ANTES de pedir demissão?",
+        "points": []
+      },
+      {
+        "heading": "Não deixe o desligamento de colaboradores virar dor de cabeça ou vazamento comercial.",
+        "points": [
+          "Com a M365 Empresas você tem licenciamento oficial e suporte especializado para cuidar do onboarding e offboarding da sua equipe."
+        ]
+      }
+    ],
+    "highlights": [
+      "Sempre que o RH comunicar um desligamento sensível, o administrador do seu Tenant Microsoft 365 (ou nosso time de suporte, se você é nosso cliente) deve executar esta sequência exata:",
+      "Impede imediatamente que qualquer novo login seja feito com aquele usuário e senha em qualquer lugar do mundo.",
+      "O passo mais importante: invalida na hora os tokens ativos, derrubando instantaneamente o Outlook, Teams e OneDrive que já estavam abertos no celular e no computador do usuário.",
+      "Remove os arquivos corporativos sincronizados no smartphone ou notebook sem afetar os arquivos pessoais do ex-colaborador.",
+      "Transfere a propriedade de todos os documentos do OneDrive para o gestor da área, preserva os e-mails em caixa compartilhada gratuita e libera a licença paga!",
+      "Auditoria preventiva: Nos planos Microsoft 365 Business Premium, E3 e E5, o painel de conformidade registra todo o log de downloads e exclusões do SharePoint e OneDrive, permitindo inclusive criar alertas automáticos caso qualquer usuário tente baixar dezenas de pastas de clientes de uma só vez.",
+      "Com a M365 Empresas você tem licenciamento oficial e suporte especializado para cuidar do onboarding e offboarding da sua equipe."
+    ],
+    "extractedAt": "2026-11-30T17:45:23.697Z"
+  },
+  {
+    "slug": "email-empresa-caindo-no-spam-quando-mudar-para-exchange-online",
+    "url": "https://microsoft365empresas.com.br/blog/email-empresa-caindo-no-spam-quando-mudar-para-exchange-online",
+    "lastmod": "2026-11-17",
+    "title": "E-mail da sua empresa caindo no Spam ou travando no Outlook? Quando sair do Webmail comum para o Exchange Online",
+    "description": "Caixas cheias, mensagens que somem ao trocar de computador e clientes que não recebem seus orçamentos: entenda por que o webmail de hospedagem trava o crescimento da sua empresa.",
+    "lead": "Quantas vendas sua empresa já perdeu porque a proposta comercial caiu na caixa de Spam do cliente? Ou quantas horas a TI já gastou tentando destravar arquivos .PST gigantescos no Outlook porque o webmail da hospedagem lotou? Quando uma empresa passa de 5 ou 10 colaboradores, o e-mail gratuito que vem \"de brinde\" na hospedagem do site vira uma bomba-relógio operacional.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Por que o Webmail comum (POP/IMAP) cai tanto no Spam e dá erro de sincronia?",
+        "points": [
+          "Você lê ou responde no celular e a mensagem não aparece direito nos \"Itens Enviados\" do computador, gerando desencontro na equipe.",
+          "Você agenda uma reunião no computador e ela não sincroniza nativamente com o celular nem mostra a disponibilidade dos colegas.",
+          "Em poucos meses a caixa lota e o funcionário é obrigado a apagar e-mails importantes ou criar arquivos locais que corrompem se o HD queimar."
+        ]
+      },
+      {
+        "heading": "O que muda quando você migra para o Microsoft Exchange Online?",
+        "points": [
+          "Presente tanto como licença avulsa (Exchange Online Plano 1 e Plano 2) quanto dentro do Microsoft 365 Business Basic/Standard/Premium, o Exchange Online é o padrão mundial de e-mail corporativo:",
+          "✓Entregabilidade de elite: Seus e-mails saem pelos servidores de alta reputação da Microsoft com assinatura criptográfica SPF, DKIM e DMARC.",
+          "✓50 GB a 100 GB por usuário: Espaço robusto na nuvem sem precisar salvar arquivos pesados no computador local.",
+          "✓Sincronização instantânea (ActiveSync): E-mails, pastas, calendários compartilhados e contatos sincronizados em tempo real no PC, Mac, iPhone e Android."
+        ]
+      },
+      {
+        "heading": "Posso migrar sem perder meus e-mails antigos e sem parar a empresa?",
+        "points": []
+      },
+      {
+        "heading": "Pare de perder negócios por causa de e-mails que não chegam.",
+        "points": [
+          "Migramos suas contas atuais para o Exchange Online / Microsoft 365 mantendo seu domínio @suaempresa.com.br e todo o histórico."
+        ]
+      }
+    ],
+    "highlights": [
+      "Você lê ou responde no celular e a mensagem não aparece direito nos \"Itens Enviados\" do computador, gerando desencontro na equipe.",
+      "Você agenda uma reunião no computador e ela não sincroniza nativamente com o celular nem mostra a disponibilidade dos colegas.",
+      "Em poucos meses a caixa lota e o funcionário é obrigado a apagar e-mails importantes ou criar arquivos locais que corrompem se o HD queimar.",
+      "Presente tanto como licença avulsa (Exchange Online Plano 1 e Plano 2) quanto dentro do Microsoft 365 Business Basic/Standard/Premium, o Exchange Online é o padrão mundial de e-mail corporativo:",
+      "✓Entregabilidade de elite: Seus e-mails saem pelos servidores de alta reputação da Microsoft com assinatura criptográfica SPF, DKIM e DMARC.",
+      "✓50 GB a 100 GB por usuário: Espaço robusto na nuvem sem precisar salvar arquivos pesados no computador local.",
+      "✓Sincronização instantânea (ActiveSync): E-mails, pastas, calendários compartilhados e contatos sincronizados em tempo real no PC, Mac, iPhone e Android.",
+      "Sim! Nossa equipe técnica realiza a migração das suas caixas atuais (Locaweb, HostGator, KingHost, cPanel, Titan, Zoho ou Google) copiando todo o histórico de mensagens para o Microsoft 365 antes de virar a chave do domínio, sem que sua operação pare um único minuto."
+    ],
+    "extractedAt": "2026-11-30T17:45:19.052Z"
+  },
+  {
+    "slug": "emails-falsos-usando-nome-da-empresa-blindar-dominio-spf-dkim-dmarc",
+    "url": "https://microsoft365empresas.com.br/blog/emails-falsos-usando-nome-da-empresa-blindar-dominio-spf-dkim-dmarc",
+    "lastmod": "2026-11-17",
+    "title": "Estão enviando e-mails falsos usando o nome da sua empresa? Como blindar seu domínio no Microsoft 365 com SPF, DKIM e DMARC",
+    "description": "O golpe do boleto falso e a falsificação de remetente (spoofing) causam prejuízos milionários no Brasil. Veja como três configurações no seu domínio impedem criminosos de se passarem pela sua empresa.",
+    "lead": "Imagine receber a ligação de um cliente dizendo que pagou um boleto de R$ 28.000,00 enviado pelo e-mail financeiro@suaempresa.com.br — mas esse boleto nunca saiu do seu sistema. Pior ainda: o cliente mostra o e-mail e lá está o endereço exato da sua empresa no campo \"De:\". Isso não significa necessariamente que sua senha foi descoberta; na maioria das vezes, sua empresa foi vítima de Email Spoofing (falsificação de domínio) por falta de três travas técnicas obrigatórias.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Por que qualquer criminoso consegue falsificar um domínio sem proteção?",
+        "points": []
+      },
+      {
+        "heading": "A Tríade de Blindagem: SPF, DKIM e DMARC explicados sem complicação",
+        "points": [
+          "É uma declaração pública no seu domínio dizendo: \"Apenas os servidores oficiais do Microsoft 365 têm autorização para disparar e-mails em nome da minha empresa\".",
+          "O Exchange Online assina digitalmente cada mensagem enviada pela sua equipe com uma chave criptográfica impossível de ser falsificada por servidores piratas.",
+          "Instruiu o Gmail, Outlook e servidores dos seus clientes sobre o que fazer se uma mensagem não passar no SPF e DKIM: rejeitar imediatamente a tentativa de fraude."
+        ]
+      },
+      {
+        "heading": "Bônus de Entrega: Quem configura SPF, DKIM e DMARC para de cair no Spam!",
+        "points": []
+      },
+      {
+        "heading": "Seu domínio já está blindado com SPF, DKIM e DMARC no Microsoft 365?",
+        "points": [
+          "Ao contratar suas licenças conosco, nosso time de suporte valida e configura a autenticação completa do seu domínio sem custo adicional."
+        ]
+      }
+    ],
+    "highlights": [
+      "É uma declaração pública no seu domínio dizendo: \"Apenas os servidores oficiais do Microsoft 365 têm autorização para disparar e-mails em nome da minha empresa\".",
+      "O Exchange Online assina digitalmente cada mensagem enviada pela sua equipe com uma chave criptográfica impossível de ser falsificada por servidores piratas.",
+      "Instruiu o Gmail, Outlook e servidores dos seus clientes sobre o que fazer se uma mensagem não passar no SPF e DKIM: rejeitar imediatamente a tentativa de fraude.",
+      "Duplo benefício: Hoje, grandes provedores como Gmail, Yahoo e bancos exigem obrigatoriamente que domínios corporativos tenham SPF, DKIM e DMARC ativos. Configurar essas três chaves no seu Microsoft 365 blinda sua marca contra golpistas e ainda garante que seus orçamentos cheguem direto na Caixa de Entrada dos clientes.",
+      "Ao contratar suas licenças conosco, nosso time de suporte valida e configura a autenticação completa do seu domínio sem custo adicional."
+    ],
+    "extractedAt": "2026-11-30T17:45:22.018Z"
+  },
+  {
+    "slug": "excel-do-microsoft-365-5-recursos-exclusivos-que-economizam-horas-financeiro",
+    "url": "https://microsoft365empresas.com.br/blog/excel-do-microsoft-365-5-recursos-exclusivos-que-economizam-horas-financeiro",
+    "lastmod": "2026-11-23",
+    "title": "O Excel do Microsoft 365 não é mais o mesmo: 5 recursos exclusivos da versão por assinatura que economizam horas do financeiro",
+    "description": "Se sua equipe ainda usa versões antigas do Office, ela está trabalhando o dobro do tempo. Conheça os 5 superpoderes exclusivos do Excel no Microsoft 365 que automatizam relatórios e planilhas.",
+    "lead": "Para muita gente, \"Excel é tudo igual desde 2010\". Esse pensamento só existe em empresas que ficaram paradas em versões antigas ou não licenciadas do pacote Office. Nos últimos anos, o Excel incluso nas assinaturas do Microsoft 365 (Business Standard, Business Premium, Apps for Business e E3/E5) recebeu recursos exclusivos de automação que transformam horas de trabalho manual do setor financeiro e comercial em segundos.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Os 5 superpoderes do Excel moderno no Microsoft 365",
+        "points": [
+          "2PROCX (XLOOKUP), FILTRO e Matrizes Dinâmicas: Esqueça o antigo PROCV que quebrava sempre que alguém inseria uma coluna nova na tabela. As novas funções dinâmicas filtram, cruzam e ordenam bancos de dados inteiros com uma única fórmula simples.",
+          "4Python no Excel + Análise de Dados com IA: A versão de assinatura do Microsoft 365 trouxe execução nativa de Python na nuvem dentro das células do Excel, além de ferramentas visuais que identificam tendências e anomalias financeiras automaticamente.",
+          "5Histórico de Versões e Proteção contra Alteração Indevida: Alguém sobrescreveu uma fórmula importante na sexta-feira e salvou por cima? No Excel integrado ao OneDrive/SharePoint, você volta o arquivo para o estado exato de qualquer dia ou horário anterior."
+        ]
+      },
+      {
+        "heading": "Qual plano do Microsoft 365 inclui esse Excel Desktop completo?",
+        "points": [
+          "Para quem quer apenas os aplicativos Desktop completos (Excel, Word, PowerPoint, Outlook) + 1 TB no OneDrive, sem e-mail Exchange.",
+          "O pacote completo: Excel/Office Desktop instalável em até 5 máquinas + E-mail Exchange + Microsoft Teams + SharePoint.",
+          "Adiciona segurança avançada (Defender + Intune) e suporte a instalação em servidores de área de trabalho remota (RDS)."
+        ]
+      },
+      {
+        "heading": "Atualize sua equipe para o Excel e o pacote Office sempre na versão mais recente.",
+        "points": [
+          "Escolha suas licenças oficiais do Microsoft 365 em nosso catálogo com faturamento B2B no boleto 28 dias."
+        ]
+      }
+    ],
+    "highlights": [
+      "1Coautoria em Tempo Real sem travar a planilha: Acabou a mensagem \"O arquivo está bloqueado para edição por outro usuário\". No Microsoft 365, cinco pessoas do financeiro podem alimentar o mesmo fluxo de caixa simultaneamente vendo o cursor de cada colega ao vivo, com salvamento automático na nuvem.",
+      "2PROCX (XLOOKUP), FILTRO e Matrizes Dinâmicas: Esqueça o antigo PROCV que quebrava sempre que alguém inseria uma coluna nova na tabela. As novas funções dinâmicas filtram, cruzam e ordenam bancos de dados inteiros com uma única fórmula simples.",
+      "3Power Query conectado diretamente a ERPs, Bancos e Pastas: Em vez de baixar relatórios todo dia e copiar e colar colunas manualmente, o Excel moderno lê automaticamente uma pasta inteira de notas fiscais ou API do seu sistema e atualiza todo o painel em 1 clique no botão \"Atualizar Tudo\".",
+      "4Python no Excel + Análise de Dados com IA: A versão de assinatura do Microsoft 365 trouxe execução nativa de Python na nuvem dentro das células do Excel, além de ferramentas visuais que identificam tendências e anomalias financeiras automaticamente.",
+      "5Histórico de Versões e Proteção contra Alteração Indevida: Alguém sobrescreveu uma fórmula importante na sexta-feira e salvou por cima? No Excel integrado ao OneDrive/SharePoint, você volta o arquivo para o estado exato de qualquer dia ou horário anterior.",
+      "Para quem quer apenas os aplicativos Desktop completos (Excel, Word, PowerPoint, Outlook) + 1 TB no OneDrive, sem e-mail Exchange.",
+      "O pacote completo: Excel/Office Desktop instalável em até 5 máquinas + E-mail Exchange + Microsoft Teams + SharePoint.",
+      "Adiciona segurança avançada (Defender + Intune) e suporte a instalação em servidores de área de trabalho remota (RDS)."
+    ],
+    "extractedAt": "2026-11-30T17:45:24.017Z"
+  },
+  {
+    "slug": "funcionarios-colando-contratos-planilhas-chatgpt-gratuito-risco-vazamento-empresa",
+    "url": "https://microsoft365empresas.com.br/blog/funcionarios-colando-contratos-planilhas-chatgpt-gratuito-risco-vazamento-empresa",
+    "lastmod": "2026-11-23",
+    "title": "Seus funcionários estão colando contratos e planilhas da empresa no ChatGPT gratuito? O risco de vazamento que a diretoria não vê",
+    "description": "O fenômeno do \"Shadow AI\" já é a maior fonte de vazamento involuntário de dados nas empresas. Entenda o que acontece quando sua equipe usa IA pública gratuita e como proteger seus dados.",
+    "lead": "Faça uma pergunta honesta à sua equipe hoje: quantos colaboradores já copiaram o texto de um contrato confidencial, uma planilha de comissões ou um e-mail delicado de cliente e colaram em uma ferramenta gratuita de Inteligência Artificial na internet para pedir um resumo ou correção? Esse hábito — batizado pelos especialistas de Shadow AI (IA Invisível) — já provocou vazamentos graves de segredos industriais no mundo inteiro.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Por que colar dados corporativos em IAs públicas gratuitas é um perigo jurídico?",
+        "points": [
+          "Existe uma regra simples na tecnologia: quando uma ferramenta de IA para consumidor final é gratuita, os textos e arquivos que você envia costumam ser armazenados e utilizados para treinar os próprios modelos públicos da plataforma.",
+          "No momento em que um analista envia um contrato ou base de clientes para um servidor de IA público não homologado pela empresa, os dados saem da jurisdição de segurança do seu CNPJ.",
+          "Bloquear sites de IA na rede da empresa apenas faz com que o colaborador use pelo 5G do celular. A solução real é entregar uma IA com Proteção de Dados Corporativos (EDP)."
+        ]
+      },
+      {
+        "heading": "Como funciona a Proteção de Dados Empresariais (EDP) no Microsoft 365 Copilot",
+        "points": [
+          "Quando o colaborador utiliza o Microsoft 365 Copilot logado com a conta corporativa da sua empresa (@suaempresa.com.br), três garantias contratuais da Microsoft entram em vigor:",
+          "✓Seus dados NUNCA treinam a IA pública: Nenhuma pergunta, planilha ou documento da sua empresa é usado para ensinar modelos externos ou compartilhado com outras organizações.",
+          "✓Tudo fica dentro da fronteira do seu Tenant: As informações processadas respeitam as políticas de conformidade, criptografia e LGPD da sua assinatura Microsoft 365.",
+          "✓Auditoria completa pelo Purview: A TI mantém governança sobre o uso da IA sem sacrificar a velocidade de trabalho da equipe."
+        ]
+      },
+      {
+        "heading": "Traga sua equipe da IA informal para o ambiente seguro do Microsoft 365 Copilot.",
+        "points": [
+          "Fale com nossos consultores para conhecer as licenças oficiais do Microsoft 365 e Copilot com proteção de dados corporativos."
+        ]
+      }
+    ],
+    "highlights": [
+      "Existe uma regra simples na tecnologia: quando uma ferramenta de IA para consumidor final é gratuita, os textos e arquivos que você envia costumam ser armazenados e utilizados para treinar os próprios modelos públicos da plataforma.",
+      "No momento em que um analista envia um contrato ou base de clientes para um servidor de IA público não homologado pela empresa, os dados saem da jurisdição de segurança do seu CNPJ.",
+      "Bloquear sites de IA na rede da empresa apenas faz com que o colaborador use pelo 5G do celular. A solução real é entregar uma IA com Proteção de Dados Corporativos (EDP).",
+      "Quando o colaborador utiliza o Microsoft 365 Copilot logado com a conta corporativa da sua empresa (@suaempresa.com.br), três garantias contratuais da Microsoft entram em vigor:",
+      "✓Seus dados NUNCA treinam a IA pública: Nenhuma pergunta, planilha ou documento da sua empresa é usado para ensinar modelos externos ou compartilhado com outras organizações.",
+      "✓Tudo fica dentro da fronteira do seu Tenant: As informações processadas respeitam as políticas de conformidade, criptografia e LGPD da sua assinatura Microsoft 365.",
+      "✓Auditoria completa pelo Purview: A TI mantém governança sobre o uso da IA sem sacrificar a velocidade de trabalho da equipe.",
+      "Fale com nossos consultores para conhecer as licenças oficiais do Microsoft 365 e Copilot com proteção de dados corporativos."
+    ],
+    "extractedAt": "2026-11-30T17:45:23.373Z"
+  },
+  {
+    "slug": "licenca-compartilhada-ou-pirata-microsoft-365-riscos-juridicos-seguranca",
+    "url": "https://microsoft365empresas.com.br/blog/licenca-compartilhada-ou-pirata-microsoft-365-riscos-juridicos-seguranca",
+    "lastmod": "2026-11-17",
+    "title": "Licença compartilhada ou pirata de Microsoft 365: quais são os riscos jurídicos e de segurança para sua empresa?",
+    "description": "Multas de até 3.000 vezes o valor do software, violação da LGPD e perda irreversível de dados: entenda os riscos reais do licenciamento irregular e como blindar o CNPJ da sua empresa.",
+    "lead": "Para uma empresa, o software de produtividade não é apenas um aplicativo instalado — é onde transitam contratos, notas fiscais, dados pessoais de clientes, folha de pagamento e propriedade intelectual. Utilizar licenças compartilhadas, chaves sem lastro ou ativadores irregulares de Microsoft 365 expõe o CNPJ e os sócios da empresa a três frentes graves de risco: jurídico, financeiro e operacional.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Risco Jurídico e Financeiro: A Lei do Software e Auditorias de Conformidade",
+        "points": []
+      },
+      {
+        "heading": "Risco de Segurança Cibernética e Violação Direta da LGPD",
+        "points": [
+          "A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) exige que as empresas garantam a confidencialidade e o controle de acesso sobre dados pessoais de clientes, fornecedores e colaboradores. Veja o que acontece quando você usa licenças não oficiais:",
+          "Em licenças compartilhadas vendidas na internet, terceiros desconhecidos detêm privilégios administrativos sobre o servidor onde seus e-mails e arquivos estão salvos.",
+          "Ativadores paralelos (KMS/cracks) abrem portas traseiras (backdoors) no Windows, sendo a principal porta de entrada para ataques de ransomware que sequestram servidores inteiros.",
+          "Quando a Microsoft revoga um lote de licenças fraudulentas, o bloqueio é imediato: sua equipe chega para trabalhar e não consegue enviar e-mails nem abrir planilhas."
+        ]
+      },
+      {
+        "heading": "Como blindar sua empresa com Licenciamento 100% Oficial e Auditável",
+        "points": [
+          "Regularizar o ambiente Microsoft da sua empresa é mais simples e acessível do que parece quando feito pelo canal correto:",
+          "✓Emissão direta no seu Tenant oficial: Todas as licenças contratadas na M365 Empresas (Imperium I.T) são aprovisionadas via distribuidores oficiais Microsoft diretamente no painel admin.microsoft.com do seu CNPJ.",
+          "✓Conformidade Fiscal e Contábil Completa: Faturamento B2B via Boleto Bancário (28 dias) com Nota Fiscal nacional válida para qualquer auditoria interna ou externa.",
+          "✓Otimização inteligente de custos: Em vez de correr riscos com licenças piratas, reduzimos o seu custo de forma 100% legal combinando os planos corretos (Basic, Standard, Premium ou Perpétuo) para o perfil de cada usuário."
+        ]
+      },
+      {
+        "heading": "Regularize o licenciamento da sua empresa com segurança jurídica e suporte de elite.",
+        "points": [
+          "Peça uma cotação oficial ou escolha suas licenças em nosso catálogo com faturamento em boleto 28 dias e ativação no seu próprio Tenant."
+        ]
+      }
+    ],
+    "highlights": [
+      "A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) exige que as empresas garantam a confidencialidade e o controle de acesso sobre dados pessoais de clientes, fornecedores e colaboradores. Veja o que acontece quando você usa licenças não oficiais:",
+      "Em licenças compartilhadas vendidas na internet, terceiros desconhecidos detêm privilégios administrativos sobre o servidor onde seus e-mails e arquivos estão salvos.",
+      "Ativadores paralelos (KMS/cracks) abrem portas traseiras (backdoors) no Windows, sendo a principal porta de entrada para ataques de ransomware que sequestram servidores inteiros.",
+      "Quando a Microsoft revoga um lote de licenças fraudulentas, o bloqueio é imediato: sua equipe chega para trabalhar e não consegue enviar e-mails nem abrir planilhas.",
+      "Regularizar o ambiente Microsoft da sua empresa é mais simples e acessível do que parece quando feito pelo canal correto:",
+      "✓Emissão direta no seu Tenant oficial: Todas as licenças contratadas na M365 Empresas (Imperium I.T) são aprovisionadas via distribuidores oficiais Microsoft diretamente no painel admin.microsoft.com do seu CNPJ.",
+      "✓Conformidade Fiscal e Contábil Completa: Faturamento B2B via Boleto Bancário (28 dias) com Nota Fiscal nacional válida para qualquer auditoria interna ou externa.",
+      "✓Otimização inteligente de custos: Em vez de correr riscos com licenças piratas, reduzimos o seu custo de forma 100% legal combinando os planos corretos (Basic, Standard, Premium ou Perpétuo) para o perfil de cada usuário."
+    ],
+    "extractedAt": "2026-11-30T17:45:18.406Z"
+  },
+  {
+    "slug": "limite-300-licencas-microsoft-365-business-segredo-que-economiza",
+    "url": "https://microsoft365empresas.com.br/blog/limite-300-licencas-microsoft-365-business-segredo-que-economiza",
+    "lastmod": "2026-11-17",
+    "title": "O limite de 300 licenças do Microsoft 365 Business: o que fazer quando sua empresa cresce (e o segredo que economiza muito dinheiro)",
+    "description": "Sua empresa está chegando perto de 300 usuários no Microsoft 365? Antes de migrar todo mundo para os planos Enterprise mais caros, conheça a regra oficial de acúmulo entre planos Business.",
+    "lead": "Toda documentação da Microsoft traz uma letra miúda famosa: os planos da família Microsoft 365 Business (Basic, Standard e Premium) possuem um limite máximo de 300 licenças. Por causa disso, muitas empresas que chegam a 310 ou 400 colaboradores acham que são obrigadas a migrar todos os 400 usuários para a linha Enterprise (E3 ou E5) — aumentando drasticamente o custo anual. Mas existe uma regra oficial da Microsoft que poucos gestores conhecem.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O segredo técnico: O limite de 300 é POR PLANO ou NO TOTAL?",
+        "points": [
+          "No provisionamento técnico do Tenant Microsoft CSP/NCE, o teto de 300 assentos é aplicado por família/SKU de plano Business, e você pode combinar diferentes planos dentro do mesmo Tenant! Na prática, isso significa que uma empresa em crescimento pode combinar:",
+          "Para equipes operacionais, campo, atendimento e usuários que trabalham via navegador e Teams.",
+          "Para equipes administrativas, comerciais e analistas que utilizam o pacote Office Desktop instalado.",
+          "Para gestores, financeiro, RH e estações que exigem Intune e Defender for Business."
+        ]
+      },
+      {
+        "heading": "Quando realmente vale a pena usar os planos Enterprise (Office 365 E1/E3 ou Microsoft 365 E3/E5)?",
+        "points": [
+          "Mesmo abaixo de 300 usuários, existem cenários técnicos específicos em que recomendamos incluir licenças da linha Enterprise para determinados setores da sua empresa:",
+          "1Caixas de e-mail gigantes (100 GB + Arquivo Morto Ilimitado): Enquanto os planos Business oferecem caixas de 50 GB, os planos E3/E5 (ou Exchange Online Plano 2) entregam 100 GB com Auto-Expanding Archiving.",
+          "3Regras avançadas de Compliance, Auditoria e BI: Quando a empresa precisa de Power BI Pro nativo, telefonia avançada ou políticas globais do Microsoft Purview."
+        ]
+      },
+      {
+        "heading": "Sua empresa tem mais de 50, 100 ou 300 usuários no Microsoft 365?",
+        "points": [
+          "Nossos arquitetos de licenciamento desenham a combinação mais econômica e segura entre planos Business e Enterprise para o seu CNPJ."
+        ]
+      }
+    ],
+    "highlights": [
+      "No provisionamento técnico do Tenant Microsoft CSP/NCE, o teto de 300 assentos é aplicado por família/SKU de plano Business, e você pode combinar diferentes planos dentro do mesmo Tenant! Na prática, isso significa que uma empresa em crescimento pode combinar:",
+      "Para equipes operacionais, campo, atendimento e usuários que trabalham via navegador e Teams.",
+      "Para equipes administrativas, comerciais e analistas que utilizam o pacote Office Desktop instalado.",
+      "Para gestores, financeiro, RH e estações que exigem Intune e Defender for Business.",
+      "Impacto financeiro: Combinando as categorias corretamente (e somando licenças Enterprise E3/E5 ou Exchange Online onde necessário), sua empresa consegue crescer muito além de 300 colaboradores mantendo uma economia expressiva na fatura anual.",
+      "Mesmo abaixo de 300 usuários, existem cenários técnicos específicos em que recomendamos incluir licenças da linha Enterprise para determinados setores da sua empresa:",
+      "1Caixas de e-mail gigantes (100 GB + Arquivo Morto Ilimitado): Enquanto os planos Business oferecem caixas de 50 GB, os planos E3/E5 (ou Exchange Online Plano 2) entregam 100 GB com Auto-Expanding Archiving.",
+      "2Ambientes de Servidor de Terminal (RDS / Windows Server / Citrix): Para instalar o Office em um servidor onde vários usuários conectam simultaneamente (Shared Computer Activation), é necessário no mínimo o Business Premium, Apps for Enterprise ou E3/E5 (o Business Standard comum não suporta RDS!)."
+    ],
+    "extractedAt": "2026-11-30T17:45:21.049Z"
+  },
+  {
+    "slug": "microsoft-365-business-basic-standard-ou-premium-qual-escolher",
+    "url": "https://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher",
+    "lastmod": "2026-11-17",
+    "title": "Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?",
+    "description": "Você não precisa comprar o mesmo plano para todos os funcionários. Descubra a diferença prática entre Business Basic, Standard e Premium e aprenda a montar o mix perfeito.",
+    "lead": "O erro mais comum — e mais caro — na hora de contratar o Microsoft 365 é achar que toda a empresa precisa exatamente da mesma licença. Se você tem 40 colaboradores, comprar 40 licenças idênticas quase sempre significa pagar por recursos ociosos em alguns setores ou deixar a diretoria desprotegida. Veja como diferenciar o Business Basic, Business Standard e Business Premium e combinar os três no mesmo painel.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Entenda os 3 degraus da linha Microsoft 365 Business",
+        "points": [
+          "Entrega e-mail profissional Exchange (50 GB), Microsoft Teams, SharePoint, OneDrive (1 TB) e versões Web e Mobile do Word, Excel e PowerPoint. Não inclui o Office instalável no PC.",
+          "Inclui tudo do Basic + os aplicativos Desktop completos instaláveis (Word, Excel, PowerPoint, Outlook) em até 5 computadores por usuário, funcionando inclusive offline.",
+          "Soma tudo do Standard + cibersegurança avançada: Microsoft Defender for Business (antivírus/EDR), Microsoft Intune (gestão de máquinas/celulares) e Entra ID P1."
+        ]
+      },
+      {
+        "heading": "Comparativo Técnico: O que muda na prática?",
+        "points": []
+      },
+      {
+        "heading": "Como montar o \"Mix Inteligente\" por departamento",
+        "points": [
+          "1Atendimento, Recepção, Operação de Campo e Estagiários → Business Basic: Precisam de e-mail corporativo, Teams e edição leve de planilhas no navegador.",
+          "2Administrativo, Comercial, Compras e Engenharia → Business Standard: Precisam do Excel, Word e Outlook instalados na máquina com desempenho total.",
+          "3Diretoria, Financeiro, Jurídico e RH → Business Premium: Lidam com dados bancários, contratos e folha de pagamento que exigem criptografia, bloqueio de vazamento (DLP) e proteção contra invasão."
+        ]
+      },
+      {
+        "heading": "Quer montar o mix ideal entre Basic, Standard e Premium para sua equipe?",
+        "points": [
+          "Nossos consultores ajudam você a combinar os planos no mesmo pedido com faturamento B2B via boleto."
+        ]
+      }
+    ],
+    "highlights": [
+      "Entrega e-mail profissional Exchange (50 GB), Microsoft Teams, SharePoint, OneDrive (1 TB) e versões Web e Mobile do Word, Excel e PowerPoint. Não inclui o Office instalável no PC.",
+      "Inclui tudo do Basic + os aplicativos Desktop completos instaláveis (Word, Excel, PowerPoint, Outlook) em até 5 computadores por usuário, funcionando inclusive offline.",
+      "Soma tudo do Standard + cibersegurança avançada: Microsoft Defender for Business (antivírus/EDR), Microsoft Intune (gestão de máquinas/celulares) e Entra ID P1.",
+      "1Atendimento, Recepção, Operação de Campo e Estagiários → Business Basic: Precisam de e-mail corporativo, Teams e edição leve de planilhas no navegador.",
+      "2Administrativo, Comercial, Compras e Engenharia → Business Standard: Precisam do Excel, Word e Outlook instalados na máquina com desempenho total.",
+      "3Diretoria, Financeiro, Jurídico e RH → Business Premium: Lidam com dados bancários, contratos e folha de pagamento que exigem criptografia, bloqueio de vazamento (DLP) e proteção contra invasão.",
+      "Nossos consultores ajudam você a combinar os planos no mesmo pedido com faturamento B2B via boleto."
+    ],
+    "extractedAt": "2026-11-30T17:45:18.726Z"
+  },
+  {
+    "slug": "microsoft-365-copilot-business-como-aumenta-produtividade-na-pratica",
+    "url": "https://microsoft365empresas.com.br/blog/microsoft-365-copilot-business-como-aumenta-produtividade-na-pratica",
+    "lastmod": "2026-11-17",
+    "title": "Microsoft 365 Copilot Business: como ele aumenta a produtividade da sua equipe na prática",
+    "description": "Saia da teoria e veja na prática o que o Microsoft 365 Copilot faz dentro do Word, Excel, Outlook e Teams, as 5 tarefas que economizam horas por semana e como rodar um piloto de 30 dias.",
+    "lead": "Muito se fala sobre inteligência artificial, mas o que realmente importa para um diretor ou gestor de equipe é: como isso economiza horas de trabalho real na segunda-feira de manhã? Neste guia prático, mostramos exatamente como o Microsoft 365 Copilot Business atua dentro dos aplicativos que sua equipe já usa e como validar o ganho de tempo com um projeto piloto estruturado.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O que o Copilot faz dentro do Word, Excel, Outlook, PowerPoint e Teams",
+        "points": [
+          "Em vez de copiar e colar textos em uma janela externa, o Copilot atua como um assistente integrado dentro de cada ferramenta:",
+          "Acompanha reuniões ao vivo ou gravadas, lista quem ficou responsável por cada tarefa, resume cadeias de 30 e-mails em segundos e redige respostas mantendo o tom profissional da empresa.",
+          "Transforma um documento do Word em uma apresentação completa no PowerPoint, cria minutas de propostas usando modelos anteriores do SharePoint e gera fórmulas, gráficos e análises de tendências no Excel com comandos em português."
+        ]
+      },
+      {
+        "heading": "5 tarefas em que o Copilot economiza horas toda semana",
+        "points": [
+          "1Resumir reuniões perdidas ou longas: Em vez de assistir a 1 hora de gravação, peça ao Copilot: \"Quais foram as decisões tomadas, os pontos de discordância e o que foi atribuído para mim?\" — pronto em 15 segundos.",
+          "2Criar ata executiva com plano de ação: Ao fim da chamada no Teams, gere automaticamente a tabela de próximos passos com prazos e envie para todos os participantes.",
+          "3Responder e-mails complexos cruzando documentos: No Outlook, peça para responder a um cliente buscando os prazos e condições técnicas diretamente da proposta comercial salva no OneDrive.",
+          "4Analisar planilhas sem perder tempo com fórmulas: No Excel, peça para destacar anomalias de faturamento, comparar trimestres ou criar uma tabela dinâmica explicativa."
+        ]
+      },
+      {
+        "heading": "O erro nº 1 que faz o Copilot não funcionar: dados bagunçados e sem permissão",
+        "points": [
+          "Boa notícia: Organizar o SharePoint e as permissões do Tenant para o Copilot já melhora drasticamente a segurança e a organização da sua empresa como um todo."
+        ]
+      },
+      {
+        "heading": "Como fazer um Piloto de 30 dias com 5 usuários antes de expandir",
+        "points": [
+          "Você não precisa licenciar toda a empresa no primeiro dia. A metodologia mais eficiente que aplicamos com nossos clientes B2B segue 4 passos simples:",
+          "Escolha 5 usuários-chave de áreas diferentes (ex: 1 Diretor, 1 Comercial, 1 Financeiro, 1 Jurídico/RH, 1 Operações) e garanta que os arquivos de trabalho deles estejam no OneDrive/SharePoint.",
+          "Durante 30 dias, aplique as 5 tarefas semanais acima e meça quantas horas cada profissional economizou antes de decidir para quais outros cargos expandir."
+        ]
+      },
+      {
+        "heading": "Quer implantar um projeto piloto de Copilot na sua empresa com acompanhamento técnico?",
+        "points": [
+          "Ajudamos sua TI a preparar as permissões do SharePoint e ativar as licenças oficiais no seu Tenant."
+        ]
+      }
+    ],
+    "highlights": [
+      "Em vez de copiar e colar textos em uma janela externa, o Copilot atua como um assistente integrado dentro de cada ferramenta:",
+      "Acompanha reuniões ao vivo ou gravadas, lista quem ficou responsável por cada tarefa, resume cadeias de 30 e-mails em segundos e redige respostas mantendo o tom profissional da empresa.",
+      "Transforma um documento do Word em uma apresentação completa no PowerPoint, cria minutas de propostas usando modelos anteriores do SharePoint e gera fórmulas, gráficos e análises de tendências no Excel com comandos em português.",
+      "1Resumir reuniões perdidas ou longas: Em vez de assistir a 1 hora de gravação, peça ao Copilot: \"Quais foram as decisões tomadas, os pontos de discordância e o que foi atribuído para mim?\" — pronto em 15 segundos.",
+      "2Criar ata executiva com plano de ação: Ao fim da chamada no Teams, gere automaticamente a tabela de próximos passos com prazos e envie para todos os participantes.",
+      "3Responder e-mails complexos cruzando documentos: No Outlook, peça para responder a um cliente buscando os prazos e condições técnicas diretamente da proposta comercial salva no OneDrive.",
+      "4Analisar planilhas sem perder tempo com fórmulas: No Excel, peça para destacar anomalias de faturamento, comparar trimestres ou criar uma tabela dinâmica explicativa.",
+      "5Preparar apresentações comerciais e relatórios: No PowerPoint, digite \"Crie uma apresentação de 8 slides baseada no arquivo Proposta_Comercial.docx\" e receba os slides estruturados na identidade visual da empresa."
+    ],
+    "extractedAt": "2026-11-30T17:45:15.470Z"
+  },
+  {
+    "slug": "microsoft-365-copilot-vale-a-pena-para-quem-funciona",
+    "url": "https://microsoft365empresas.com.br/blog/microsoft-365-copilot-vale-a-pena-para-quem-funciona",
+    "lastmod": "2026-11-17",
+    "title": "Microsoft 365 Copilot vale a pena? Para quem ele realmente funciona e para quem ele é só um chatbot",
+    "description": "Descubra por que algumas empresas multiplicam a produtividade com o Microsoft 365 Copilot enquanto outras o subutilizam como um simples chat — e quais são os 3 pré-requisitos que ninguém te conta.",
+    "lead": "Poucos temas geram tanta discussão nas reuniões de diretoria quanto o Microsoft 365 Copilot. De um lado, empresas relatam ganhos de horas toda semana por colaborador; de outro, gestores dizem que testaram a ferramenta e acharam parecida com um chat comum da internet. Por que existe uma diferença tão grande de percepção? A resposta está em quem usa e em como o ambiente da empresa está estruturado.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "A diferença fundamental entre um Chatbot comum e o Microsoft 365 Copilot",
+        "points": [
+          "O Microsoft 365 Copilot é conectado ao Microsoft Graph — a inteligência que cruza com segurança os seus e-mails, calendários, reuniões, chats, documentos do Word, planilhas do Excel e apresentações do PowerPoint."
+        ]
+      },
+      {
+        "heading": "Para quem ele realmente funciona vs. Para quem ele vira \"só um chatbot\"",
+        "points": []
+      },
+      {
+        "heading": "Os 3 pré-requisitos que ninguém fala antes de ativar o Copilot",
+        "points": [
+          "Para que o Copilot entregue todo o seu potencial com segurança, sua empresa precisa preparar a casa em três pontos essenciais:",
+          "O Copilot só consegue ler, cruzar e resumir documentos que estejam no OneDrive ou SharePoint. Arquivos soltos no HD local ficam invisíveis para a IA corporativa.",
+          "O Copilot tem acesso exatamente aos mesmos arquivos que o usuário tem permissão para ver. Se a pasta da diretoria estiver aberta para todos no SharePoint, qualquer usuário poderá perguntar sobre ela ao Copilot.",
+          "O usuário precisa possuir uma licença base compatível do Microsoft 365 (como Business Basic, Standard, Premium, E3 ou E5) ativa no mesmo Tenant."
+        ]
+      },
+      {
+        "heading": "Quer descobrir quais cargos da sua empresa terão retorno imediato com o Copilot?",
+        "points": [
+          "Nossos especialistas avaliam a estrutura do seu Tenant e ajudam você a planejar a implementação com segurança."
+        ]
+      }
+    ],
+    "highlights": [
+      "Um chatbot gratuito na web conhece apenas o que está público na internet. Ele não sabe quais foram os acordos da sua reunião de ontem no Teams, não conhece o histórico de e-mails daquele cliente estratégico no Outlook e não tem acesso às propostas comerciais salvas no seu SharePoint.",
+      "O Microsoft 365 Copilot é conectado ao Microsoft Graph — a inteligência que cruza com segurança os seus e-mails, calendários, reuniões, chats, documentos do Word, planilhas do Excel e apresentações do PowerPoint.",
+      "Para que o Copilot entregue todo o seu potencial com segurança, sua empresa precisa preparar a casa em três pontos essenciais:",
+      "O Copilot só consegue ler, cruzar e resumir documentos que estejam no OneDrive ou SharePoint. Arquivos soltos no HD local ficam invisíveis para a IA corporativa.",
+      "O Copilot tem acesso exatamente aos mesmos arquivos que o usuário tem permissão para ver. Se a pasta da diretoria estiver aberta para todos no SharePoint, qualquer usuário poderá perguntar sobre ela ao Copilot.",
+      "O usuário precisa possuir uma licença base compatível do Microsoft 365 (como Business Basic, Standard, Premium, E3 ou E5) ativa no mesmo Tenant.",
+      "Nossos especialistas avaliam a estrutura do seu Tenant e ajudam você a planejar a implementação com segurança."
+    ],
+    "extractedAt": "2026-11-30T17:45:15.105Z"
+  },
+  {
+    "slug": "microsoft-365-e7-o-que-e-o-novo-plano-substitui-e5",
+    "url": "https://microsoft365empresas.com.br/blog/microsoft-365-e7-o-que-e-o-novo-plano-substitui-e5",
+    "lastmod": "2026-11-17",
+    "title": "Microsoft 365 E7: o que é o novo plano e ele substitui o E5?",
+    "description": "Com o avanço da IA corporativa, agentes autônomos e cibersegurança unificada, o mercado discute a chegada da camada acima do E5. Entenda o que muda entre E3, E5 e a nova geração Enterprise.",
+    "lead": "Durante anos, o Microsoft 365 E5 reinou absoluto como o topo da pirâmide de licenciamento corporativo da Microsoft. Porém, com a explosão da Inteligência Artificial Generativa, agentes autônomos no Copilot Studio e novas demandas de segurança de identidade e governança de dados, o mercado corporativo passou a debater a nova fronteira apelidada de \"Microsoft 365 E7\" (ou suíte Enterprise + IA total). Mas o que já é realidade prática hoje e quando faz sentido migrar?",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Por que surgiu o conceito de \"E7\" acima do Microsoft 365 E5?",
+        "points": [
+          "Microsoft 365 Copilot integrado a todos os apps, Copilot Studio para criação de agentes corporativos e automação cognitiva.",
+          "Gerenciamento avançado de privilégios (EPM), acesso seguro global (Zero Trust Network Access) e governança profunda de identidade.",
+          "Camadas avançadas do Microsoft Purview e SharePoint Advanced Management para evitar vazamento de dados sensíveis em prompts de IA."
+        ]
+      },
+      {
+        "heading": "Ele substitui o E5? Como comparar Business Premium, E3, E5 e E5 + IA",
+        "points": [
+          "Mais do que substituir o E5, essa nova camada representa a convergência entre Segurança Zero Trust e Inteligência Artificial. Veja onde cada plano se encaixa hoje na arquitetura das empresas:"
+        ]
+      },
+      {
+        "heading": "Quando vale a pena avaliar a migração na sua empresa?",
+        "points": []
+      },
+      {
+        "heading": "Quer desenhar o mix ideal entre planos Business, E3, E5 e Copilot?",
+        "points": [
+          "Nossos arquitetos de licenciamento montam o estudo comparativo sob medida para o tamanho e a maturidade da sua operação."
+        ]
+      }
+    ],
+    "highlights": [
+      "Quando o plano E3 e o plano E5 foram desenhados, o foco principal era produtividade em nuvem, telefonia no Teams, Business Intelligence (Power BI Pro) e segurança avançada (Defender XDR + Purview). Nos últimos anos, a Microsoft construiu um novo andar inteiro de tecnologias premium que ficam acima do E5 tradicional:",
+      "Microsoft 365 Copilot integrado a todos os apps, Copilot Studio para criação de agentes corporativos e automação cognitiva.",
+      "Gerenciamento avançado de privilégios (EPM), acesso seguro global (Zero Trust Network Access) e governança profunda de identidade.",
+      "Camadas avançadas do Microsoft Purview e SharePoint Advanced Management para evitar vazamento de dados sensíveis em prompts de IA.",
+      "Mais do que substituir o E5, essa nova camada representa a convergência entre Segurança Zero Trust e Inteligência Artificial. Veja onde cada plano se encaixa hoje na arquitetura das empresas:",
+      "Dica de ouro de licenciamento: Sua empresa não precisa colocar 100% dos colaboradores no mesmo degrau! Você pode manter a operação geral em Business Standard / Premium / E3 e alocar as camadas E5 e Copilot estrategicamente para os executivos, engenheiros, analistas de dados e equipes de segurança.",
+      "Nossos arquitetos de licenciamento montam o estudo comparativo sob medida para o tamanho e a maturidade da sua operação."
+    ],
+    "extractedAt": "2026-11-30T17:45:18.072Z"
+  },
+  {
+    "slug": "microsoft-365-para-ong-e-educacao-quem-tem-direito-como-solicitar",
+    "url": "https://microsoft365empresas.com.br/blog/microsoft-365-para-ong-e-educacao-quem-tem-direito-como-solicitar",
+    "lastmod": "2026-11-17",
+    "title": "Microsoft 365 para ONG e Educação: quem tem direito ao desconto oficial e como solicitar sem cair em golpe",
+    "description": "Instituições de ensino e organizações sem fins lucrativos possuem tabelas especiais oficiais na Microsoft. Veja quem é elegível, quais documentos são exigidos e como fugir de fraudes.",
+    "lead": "A Microsoft mantém dois dos programas de impacto social mais importantes do mundo corporativo: o licenciamento especial para Instituições de Ensino (Education / Academic) e para Organizações Sem Fins Lucrativos (Nonprofit / Filantropia). No entanto, por falta de orientação técnica, muitas instituições elegíveis pagam o valor comercial cheio — enquanto empresas comuns caem no golpe de comprar essas licenças restritas no mercado paralelo.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Quem tem direito oficial ao Microsoft 365 Educacional (Academic)?",
+        "points": [
+          "A linha Microsoft 365 Education (planos A1, A3 e A5) é destinada exclusivamente a instituições de ensino formalmente reconhecidas pelos órgãos reguladores de educação (MEC, Secretarias Estaduais ou Municipais de Educação):",
+          "Educação infantil, ensino fundamental, ensino médio e escolas técnicas credenciadas.",
+          "Faculdades, centros universitários, universidades públicas ou privadas e institutos de pesquisa acadêmica.",
+          "Secretarias de educação, conselhos escolares e mantenedoras dedicadas exclusivamente ao ensino."
+        ]
+      },
+      {
+        "heading": "Quem tem direito ao Microsoft 365 para ONGs e Filantropia (Nonprofit)?",
+        "points": [
+          "Para se qualificar aos planos com condições filantrópicas da Microsoft no Brasil, a entidade precisa comprovar atuação sem fins lucrativos e missão de benefício público/social:",
+          "✓Associações, Fundações, Institutos e OSCs: Registradas no Brasil com estatuto social que comprove ausência de distribuição de lucros.",
+          "✓Missão elegível: Assistência social, saúde filantrópica, preservação ambiental, cultura, apoio comunitário, direitos humanos e desenvolvimento social.",
+          "✓Homologação oficial: O CNPJ e o domínio da instituição passam por validação documental nos portais globais de elegibilidade da Microsoft antes da liberação do Tenant qualificado."
+        ]
+      },
+      {
+        "heading": "O golpe que você precisa evitar a todo custo",
+        "points": [
+          "Existem dois golpes frequentes envolvendo licenças Educacionais e de ONGs no mercado:",
+          "Vendedores não autorizados tentam ativar licenças acadêmicas ou filantrópicas para empresas comuns. Quando a auditoria da Microsoft detecta a incompatibilidade do CNPJ, o Tenant inteiro é banido.",
+          "A única forma legítima de utilizar licenças Educacionais ou Sem Fins Lucrativos é homologando o próprio CNPJ e domínio da sua instituição junto à Microsoft através de um parceiro autorizado."
+        ]
+      },
+      {
+        "heading": "Sua instituição é uma Escola, Faculdade ou ONG?",
+        "points": [
+          "Auxiliamos no processo de qualificação oficial do seu Tenant e fornecemos todo o catálogo Microsoft para Educação e Filantropia com Nota Fiscal e boleto."
+        ]
+      }
+    ],
+    "highlights": [
+      "A linha Microsoft 365 Education (planos A1, A3 e A5) é destinada exclusivamente a instituições de ensino formalmente reconhecidas pelos órgãos reguladores de educação (MEC, Secretarias Estaduais ou Municipais de Educação):",
+      "Educação infantil, ensino fundamental, ensino médio e escolas técnicas credenciadas.",
+      "Faculdades, centros universitários, universidades públicas ou privadas e institutos de pesquisa acadêmica.",
+      "Secretarias de educação, conselhos escolares e mantenedoras dedicadas exclusivamente ao ensino.",
+      "Para se qualificar aos planos com condições filantrópicas da Microsoft no Brasil, a entidade precisa comprovar atuação sem fins lucrativos e missão de benefício público/social:",
+      "✓Associações, Fundações, Institutos e OSCs: Registradas no Brasil com estatuto social que comprove ausência de distribuição de lucros.",
+      "✓Missão elegível: Assistência social, saúde filantrópica, preservação ambiental, cultura, apoio comunitário, direitos humanos e desenvolvimento social.",
+      "✓Homologação oficial: O CNPJ e o domínio da instituição passam por validação documental nos portais globais de elegibilidade da Microsoft antes da liberação do Tenant qualificado."
+    ],
+    "extractedAt": "2026-11-30T17:45:17.673Z"
+  },
+  {
+    "slug": "microsoft-365-vitalicio-existe-perigos-licenca-barata",
+    "url": "https://microsoft365empresas.com.br/blog/microsoft-365-vitalicio-existe-perigos-licenca-barata",
+    "lastmod": "2026-11-17",
+    "title": "Microsoft 365 vitalício existe? O que acontece com quem compra licença barata na internet",
+    "description": "Entenda por que anúncios de \"Microsoft 365 vitalício\" escondem contas piratas ou tenants compartilhados que podem bloquear os arquivos da sua empresa da noite para o dia.",
+    "lead": "Basta pesquisar por licenças Microsoft no Google ou em marketplaces para encontrar ofertas tentadoras: \"Microsoft 365 Vitalício com 5 TB no OneDrive por pagamento único\". Para o gestor que busca reduzir custos parece um ótimo negócio — até o dia em que toda a empresa perde o acesso aos e-mails e documentos sem aviso prévio.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "A verdade direta: Microsoft 365 vitalício NÃO existe",
+        "points": [
+          "Alerta vermelho: Se alguém estiver vendendo \"Microsoft 365 com nuvem e atualizações vitalícias\", trata-se 100% de uma conta irregular."
+        ]
+      },
+      {
+        "heading": "Como funciona o golpe por trás da \"licença barata\"?",
+        "points": [
+          "Quem vende essas licenças em marketplaces geralmente utiliza três práticas ilegais que colocam o comprador em risco imediato:",
+          "Golpistas criam ambientes falsos de escolas ou ONGs para conseguir licenças gratuitas da Microsoft e revendem usuários avulsos como se fossem \"vitalícios\".",
+          "Você recebe um login pronto (ex: voce@dominioestranho.onmicrosoft.com). O vendedor é o Administrador Global e consegue ler todos os seus arquivos e e-mails.",
+          "Chaves corporativas de avaliação ou vazadas que ativam o software por algumas semanas até serem revogadas pelos servidores de auditoria da Microsoft."
+        ]
+      },
+      {
+        "heading": "O que acontece quando a Microsoft bloqueia essa conta?",
+        "points": [
+          "Os algoritmos de conformidade da Microsoft auditam continuamente o uso indevido de tenants acadêmicos e chaves irregulares. Quando o bloqueio ocorre:",
+          "!Perda total dos arquivos no OneDrive e SharePoint: Como você não é o dono do Tenant nem possui contrato oficial vinculado ao seu CNPJ, a Microsoft não permite recuperar os dados de um tenant fraudulento encerrado.",
+          "!Violação grave da LGPD: Em um tenant compartilhado, o administrador oculto que te vendeu a conta pode resetar sua senha e acessar contratos, planilhas financeiras e dados de clientes da sua empresa.",
+          "!Risco de passivo fiscal e jurídico: Notas fiscais frias (ou ausência de NF) não comprovam propriedade de software em uma fiscalização ou auditoria ABES/Microsoft."
+        ]
+      },
+      {
+        "heading": "Como verificar agora mesmo se a licença da sua empresa é oficial",
+        "points": [
+          "Faça este teste rápido de 2 minutos para confirmar se o ambiente da sua empresa é legítimo:"
+        ]
+      },
+      {
+        "heading": "Desconfia da licença atual da sua empresa? Nós auditamos e migramos para um Tenant 100% seu.",
+        "points": [
+          "Emitimos suas licenças oficiais NCE ou Perpétuas diretamente no CNPJ da sua empresa, com faturamento em boleto 28 dias e Nota Fiscal."
+        ]
+      }
+    ],
+    "highlights": [
+      "A única modalidade de compra única (perpétua) que a Microsoft comercializa oficialmente é a linha Office LTSC / Office Home & Business (como o Office 2024), que instala apenas os aplicativos clássicos em um único computador e não inclui nuvem, OneDrive de 1 TB, Teams corporativo ou e-mail Exchange.",
+      "Alerta vermelho: Se alguém estiver vendendo \"Microsoft 365 com nuvem e atualizações vitalícias\", trata-se 100% de uma conta irregular.",
+      "Quem vende essas licenças em marketplaces geralmente utiliza três práticas ilegais que colocam o comprador em risco imediato:",
+      "Golpistas criam ambientes falsos de escolas ou ONGs para conseguir licenças gratuitas da Microsoft e revendem usuários avulsos como se fossem \"vitalícios\".",
+      "Você recebe um login pronto (ex: voce@dominioestranho.onmicrosoft.com). O vendedor é o Administrador Global e consegue ler todos os seus arquivos e e-mails.",
+      "Chaves corporativas de avaliação ou vazadas que ativam o software por algumas semanas até serem revogadas pelos servidores de auditoria da Microsoft.",
+      "Os algoritmos de conformidade da Microsoft auditam continuamente o uso indevido de tenants acadêmicos e chaves irregulares. Quando o bloqueio ocorre:",
+      "!Perda total dos arquivos no OneDrive e SharePoint: Como você não é o dono do Tenant nem possui contrato oficial vinculado ao seu CNPJ, a Microsoft não permite recuperar os dados de um tenant fraudulento encerrado."
+    ],
+    "extractedAt": "2026-11-30T17:45:14.007Z"
+  },
+  {
+    "slug": "notebook-corporativo-roubado-como-apagar-dados-distancia-intune-bitlocker",
+    "url": "https://microsoft365empresas.com.br/blog/notebook-corporativo-roubado-como-apagar-dados-distancia-intune-bitlocker",
+    "lastmod": "2026-11-23",
+    "title": "Notebook corporativo foi roubado ou perdido? Como apagar os dados da empresa à distância usando o Microsoft Intune e BitLocker",
+    "description": "O prejuízo de um notebook furtado em viagem ou no trânsito não é apenas o valor do equipamento — são os contratos, senhas salvas e planilhas lá dentro. Veja como blindar a frota da sua empresa.",
+    "lead": "Quando um colaborador tem o notebook furtado no carro, em um aeroporto ou em um café, o valor financeiro do equipamento costuma ser o menor dos problemas. O verdadeiro pesadelo para a diretoria é: o computador estava com o OneDrive sincronizado, o Outlook aberto, senhas salvas no navegador e centenas de contratos de clientes no disco. Com o Microsoft 365 Business Premium, você neutraliza esse risco completamente antes mesmo que o criminoso tente ligar a máquina.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Por que a simples \"senha do Windows\" não protege nenhum arquivo?",
+        "points": []
+      },
+      {
+        "heading": "A Dupla Imbatível: BitLocker + Microsoft Intune",
+        "points": [
+          "Quando sua empresa utiliza o Microsoft 365 Business Premium (ou planos Enterprise com Intune) em conjunto com o Windows 11 Pro, duas camadas automáticas entram em ação:",
+          "Mesmo que o notebook esteja desligado e sem internet, todo o disco SSD fica embaralhado com criptografia militar. Se alguém remover o disco e colocar em outra máquina, verá apenas dados ilegíveis.",
+          "Pelo painel de administração na nuvem, a TI aciona o comando \"Limpar / Redefinir Dispositivo\". No primeiro segundo em que o notebook for conectado a qualquer Wi-Fi, todos os dados corporativos e credenciais são destruídos automaticamente."
+        ]
+      },
+      {
+        "heading": "E no celular corporativo ou pessoal do funcionário (BYOD)?",
+        "points": [
+          "✓Proteção de Aplicativos (MAM): Mesmo que o colaborador use o próprio iPhone ou Android para ler e-mails no Outlook e conversar no Teams, o Intune cria um \"cofre corporativo\" separado dentro do aparelho.",
+          "✓Limpeza Seletiva: Se o celular for roubado ou o funcionário sair da empresa, você apaga à distância apenas os e-mails e arquivos da empresa dentro do Outlook/OneDrive/Teams, sem tocar nas fotos pessoais ou no WhatsApp do colaborador!"
+        ]
+      },
+      {
+        "heading": "Proteja os notebooks e celulares da sua empresa com o Microsoft 365 Business Premium.",
+        "points": [
+          "Fale com nossos consultores para licenciar e configurar o Intune e o BitLocker nas estações de trabalho da sua equipe."
+        ]
+      }
+    ],
+    "highlights": [
+      "Em um computador comum (sem criptografia de disco), qualquer pessoa mal-intencionada consegue remover o SSD da máquina furtada, conectá-lo como um pendrive em outro computador e copiar 100% das pastas da empresa em 5 minutos sem precisar digitar a senha do Windows.",
+      "Quando sua empresa utiliza o Microsoft 365 Business Premium (ou planos Enterprise com Intune) em conjunto com o Windows 11 Pro, duas camadas automáticas entram em ação:",
+      "Mesmo que o notebook esteja desligado e sem internet, todo o disco SSD fica embaralhado com criptografia militar. Se alguém remover o disco e colocar em outra máquina, verá apenas dados ilegíveis.",
+      "Pelo painel de administração na nuvem, a TI aciona o comando \"Limpar / Redefinir Dispositivo\". No primeiro segundo em que o notebook for conectado a qualquer Wi-Fi, todos os dados corporativos e credenciais são destruídos automaticamente.",
+      "✓Proteção de Aplicativos (MAM): Mesmo que o colaborador use o próprio iPhone ou Android para ler e-mails no Outlook e conversar no Teams, o Intune cria um \"cofre corporativo\" separado dentro do aparelho.",
+      "✓Limpeza Seletiva: Se o celular for roubado ou o funcionário sair da empresa, você apaga à distância apenas os e-mails e arquivos da empresa dentro do Outlook/OneDrive/Teams, sem tocar nas fotos pessoais ou no WhatsApp do colaborador!",
+      "Fale com nossos consultores para licenciar e configurar o Intune e o BitLocker nas estações de trabalho da sua equipe."
+    ],
+    "extractedAt": "2026-11-30T17:45:22.339Z"
+  },
+  {
+    "slug": "notebooks-com-windows-home-na-empresa-por-que-mudar-para-windows-11-pro-ggwa",
+    "url": "https://microsoft365empresas.com.br/blog/notebooks-com-windows-home-na-empresa-por-que-mudar-para-windows-11-pro-ggwa",
+    "lastmod": "2026-11-17",
+    "title": "Comprou notebooks com Windows Home para a empresa? Por que você precisa do Windows 11 Pro (GGWA) para não ficar vulnerável",
+    "description": "Notebooks comprados no varejo costumam vir com Windows Home, que não possui criptografia BitLocker, não ingressa no domínio/Entra ID e falha em auditorias. Veja como regularizar com o Windows GGWA.",
+    "lead": "É uma cena clássica nas empresas em crescimento: para aproveitar uma promoção no varejo, o setor de compras adquire 10 notebooks novos. Quando as máquinas chegam na mesa da TI, vem a surpresa: elas vieram com Windows 11 Home (Edição Doméstica). Tentar usar o Windows Home em ambiente empresarial cria brechas graves de segurança e de conformidade — e tentar \"resolver\" comprando chaves baratas na internet é ainda pior.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O que falta no Windows Home que deixa sua empresa exposta?",
+        "points": [
+          "O Windows Home foi projetado para uso doméstico e entretenimento. Ele não possui os quatro pilares essenciais de TI corporativa presentes no Windows 11 Pro:",
+          "No Windows Home você não consegue conectar o computador ao diretório corporativo da empresa para aplicar políticas de grupo (GPO), bloqueio de tela ou login com a conta do Microsoft 365.",
+          "No Windows 11 Pro, o BitLocker criptografa o disco inteiro com gerenciamento de chave de recuperação no painel da empresa, protegendo dados contra roubo físico do notebook.",
+          "Máquinas com Windows Home não aceitam conexões nativas de Área de Trabalho Remota para suporte ou acesso à distância."
+        ]
+      },
+      {
+        "heading": "O que é a licença Windows GGWA (Get Genuine Windows Agreement)?",
+        "points": [
+          "Para empresas que compraram computadores com Windows Home, FreeDOS ou Linux — ou que precisam regularizar máquinas já em uso perante uma auditoria da Microsoft — a solução oficial é a licença Windows 11 Pro GGWA / Upgrade NCE Perpétuo:",
+          "✓Compra Única (Perpétua): Você paga uma única vez e a licença fica vinculada oficialmente ao CNPJ e ao Tenant Microsoft da sua empresa.",
+          "✓Upgrade sem precisar formatar: Em máquinas com Windows 11 Home original, basta inserir a chave corporativa para destravar imediatamente os recursos do Windows 11 Pro sem perder os programas instalados."
+        ]
+      },
+      {
+        "heading": "Precisa atualizar ou regularizar o Windows 11 Pro nos computadores da sua empresa?",
+        "points": [
+          "Confira as licenças oficiais Windows GGWA e NCE Perpétuo em nosso catálogo com emissão de Nota Fiscal e boleto 28 dias."
+        ]
+      }
+    ],
+    "highlights": [
+      "O Windows Home foi projetado para uso doméstico e entretenimento. Ele não possui os quatro pilares essenciais de TI corporativa presentes no Windows 11 Pro:",
+      "No Windows Home você não consegue conectar o computador ao diretório corporativo da empresa para aplicar políticas de grupo (GPO), bloqueio de tela ou login com a conta do Microsoft 365.",
+      "No Windows 11 Pro, o BitLocker criptografa o disco inteiro com gerenciamento de chave de recuperação no painel da empresa, protegendo dados contra roubo físico do notebook.",
+      "Máquinas com Windows Home não aceitam conexões nativas de Área de Trabalho Remota para suporte ou acesso à distância.",
+      "Políticas corporativas do Microsoft Intune, Windows Update for Business e Hyper-V exigem a edição Pro ou Enterprise.",
+      "Para empresas que compraram computadores com Windows Home, FreeDOS ou Linux — ou que precisam regularizar máquinas já em uso perante uma auditoria da Microsoft — a solução oficial é a licença Windows 11 Pro GGWA / Upgrade NCE Perpétuo:",
+      "✓Compra Única (Perpétua): Você paga uma única vez e a licença fica vinculada oficialmente ao CNPJ e ao Tenant Microsoft da sua empresa.",
+      "✓100% Válida para Auditorias: Diferente de chaves OEM avulsas (que pelas regras da Microsoft só têm validade legal quando vendidas pré-instaladas de fábrica pelo fabricante do hardware), a licença GGWA/NCE é o contrato oficial reconhecido em fiscalizações corporativas."
+    ],
+    "extractedAt": "2026-11-30T17:45:20.721Z"
+  },
+  {
+    "slug": "novo-microsoft-planner-project-plan-1-plan-3-ou-loop-qual-escolher",
+    "url": "https://microsoft365empresas.com.br/blog/novo-microsoft-planner-project-plan-1-plan-3-ou-loop-qual-escolher",
+    "lastmod": "2026-11-17",
+    "title": "Novo Microsoft Planner, Project Plan 1, Plan 3 ou Loop: qual ferramenta de projetos escolher no Microsoft 365?",
+    "description": "A Microsoft unificou o To Do, o Planner e o Project em uma nova experiência. Entenda o que já vem grátis no seu Microsoft 365, quando contratar o Project e se quem só visualiza precisa pagar.",
+    "lead": "Empresas que usam ferramentas externas como Trello, Asana ou Monday muitas vezes pagam duas vezes sem saber: dentro do Microsoft 365 já existem ferramentas poderosas de gestão de tarefas e projetos integradas ao Teams. E com a recente unificação do Novo Microsoft Planner com a linha Microsoft Project, ficou muito mais fácil escalar do quadro Kanban simples até o cronograma de engenharia com gráfico de Gantt.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O que já vem incluso no seu Microsoft 365 vs. O que exige licença Project/Planner?",
+        "points": []
+      },
+      {
+        "heading": "A dúvida que vale ouro: Quem apenas visualiza o cronograma precisa de licença do Project?",
+        "points": []
+      },
+      {
+        "heading": "Precisa licenciar o Microsoft Project ou organizar o Planner da sua equipe?",
+        "points": [
+          "Fale com nossos especialistas ou consulte os planos oficiais de Project e Microsoft 365 em nosso catálogo."
+        ]
+      }
+    ],
+    "highlights": [
+      "Fale com nossos especialistas ou consulte os planos oficiais de Project e Microsoft 365 em nosso catálogo."
+    ],
+    "extractedAt": "2026-11-30T17:45:21.698Z"
+  },
+  {
+    "slug": "o-que-mudou-no-microsoft-365-em-2026-revisao-renovacao",
+    "url": "https://microsoft365empresas.com.br/blog/o-que-mudou-no-microsoft-365-em-2026-revisao-renovacao",
+    "lastmod": "2026-11-17",
+    "title": "O que mudou no Microsoft 365 em 2026 e o que sua empresa precisa revisar antes da próxima renovação",
+    "description": "Novas estruturas de planos com e sem Teams, avanço do Copilot integrado e regras rígidas de renovação automática no NCE exigem revisão estratégica antes do vencimento do seu contrato.",
+    "lead": "Se você gerencia a TI ou o financeiro da sua empresa, provavelmente percebeu que o portfólio do Microsoft 365 em 2026 não é mais o mesmo de dois anos atrás. Mudanças na composição dos planos, a chegada definitiva da inteligência artificial nativa e as regras de renovação do programa NCE (New Commerce Experience) tornaram a \"renovação no piloto automático\" um erro caro para as empresas.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Reestruturação dos planos e separação do Microsoft Teams",
+        "points": [
+          "Uma das maiores mudanças recentes no licenciamento corporativo da Microsoft foi a reorganização das suítes comerciais com opções com Teams e sem Teams (EEA/Global), além de licenças dedicadas como o Microsoft Teams Enterprise e Teams Essentials.",
+          "O plano Business Premium recebeu melhorias contínuas no Microsoft Defender e no Intune, permitindo que empresas de até 300 usuários substituam antivírus e ferramentas de MDM avulsas por uma única assinatura integrada."
+        ]
+      },
+      {
+        "heading": "A inclusão de IA nos fluxos de trabalho e preparação para o Copilot",
+        "points": [
+          "Ponto de atenção: Como o licenciamento de add-ons acompanha o ciclo do contrato principal no modelo NCE, planejar a entrada de recursos de IA junto com a janela de renovação evita descasamento de prazos contratuais."
+        ]
+      },
+      {
+        "heading": "A regra de ouro da renovação no NCE: a janela que não perdoa atrasos",
+        "points": [
+          "No modelo NCE (New Commerce Experience), contratos anuais (sejam eles de pagamento único anual ou pagamento mensal com fidelidade de 12 meses) possuem renovação automática. Quando o ciclo vira:",
+          "✓Você possui uma janela estrita de horas após a data de aniversário para reduzir quantidades, trocar planos (downgrade) ou cancelar sem penalidade.",
+          "✓Passada essa janela, a quantidade de licenças fica travada por mais 12 meses (você pode aumentar ou fazer upgrade a qualquer momento, mas não pode diminuir até o próximo vencimento).",
+          "✓Por isso, a revisão de licenças deve ser feita entre 15 e 30 dias ANTES da data de renovação do seu contrato."
+        ]
+      },
+      {
+        "heading": "O que sua empresa deve revisar antes de renovar",
+        "points": [
+          "Desligamentos e mudanças de equipe deixam licenças sobrando que não precisam ser renovadas para o novo ciclo de 12 meses.",
+          "Operadores que usam apenas e-mail e Teams no navegador podem usar Business Basic, reservando o Standard ou Premium para quem realmente usa Office Desktop.",
+          "Se sua equipe tem alta rotatividade ou colaboradores temporários, manter uma fatia em plano Mensal Flexível e a base fixa no Anual otimiza o caixa."
+        ]
+      },
+      {
+        "heading": "Sua renovação Microsoft 365 está chegando? Revisamos seu contrato antes da virada.",
+        "points": [
+          "Nosso time analisa gratuitamente o seu mix de licenças atual para eliminar desperdícios e garantir a melhor condição no seu próprio Tenant."
+        ]
+      }
+    ],
+    "highlights": [
+      "Uma das maiores mudanças recentes no licenciamento corporativo da Microsoft foi a reorganização das suítes comerciais com opções com Teams e sem Teams (EEA/Global), além de licenças dedicadas como o Microsoft Teams Enterprise e Teams Essentials.",
+      "Empresas que já possuíam assinaturas ativas mantiveram o direito de renovar suas suítes originais, mas novas contratações ou mudanças de categoria exigem atenção redobrada ao SKU (PartNumber) escolhido para não deixar usuários sem comunicação ou pagar duas vezes pelo mesmo recurso.",
+      "O plano Business Premium recebeu melhorias contínuas no Microsoft Defender e no Intune, permitindo que empresas de até 300 usuários substituam antivírus e ferramentas de MDM avulsas por uma única assinatura integrada.",
+      "Em 2026, a inteligência artificial deixou de ser um teste isolado e passou a fazer parte da rotina do Outlook, Word, Excel e Teams. Mesmo para empresas que habilitam o Microsoft 365 Copilot apenas para diretores, analistas e gestores estratégicos, a estrutura de licenciamento base precisa estar alinhada.",
+      "Ponto de atenção: Como o licenciamento de add-ons acompanha o ciclo do contrato principal no modelo NCE, planejar a entrada de recursos de IA junto com a janela de renovação evita descasamento de prazos contratuais.",
+      "No modelo NCE (New Commerce Experience), contratos anuais (sejam eles de pagamento único anual ou pagamento mensal com fidelidade de 12 meses) possuem renovação automática. Quando o ciclo vira:",
+      "✓Você possui uma janela estrita de horas após a data de aniversário para reduzir quantidades, trocar planos (downgrade) ou cancelar sem penalidade.",
+      "✓Passada essa janela, a quantidade de licenças fica travada por mais 12 meses (você pode aumentar ou fazer upgrade a qualquer momento, mas não pode diminuir até o próximo vencimento)."
+    ],
+    "extractedAt": "2026-11-30T17:45:14.356Z"
+  },
+  {
+    "slug": "o-que-o-vazamento-do-gta-6-ensina-sobre-seguranca-corporativa-microsoft-365",
+    "url": "https://microsoft365empresas.com.br/blog/o-que-o-vazamento-do-gta-6-ensina-sobre-seguranca-corporativa-microsoft-365",
+    "lastmod": "2026-11-23",
+    "title": "O que o mega vazamento do GTA 6 ensina sobre segurança corporativa (e como blindar sua empresa com o Microsoft 365)",
+    "description": "O jogo mais caro da história teve 90 vídeos confidenciais roubados não por um supercomputador, mas por uma falha de login de colaborador e engenharia social. Veja a lição para o seu negócio.",
+    "lead": "O lançamento do GTA 6 (Grand Theft Auto VI) é o evento mais aguardado da indústria mundial do entretenimento, com orçamento estimado na casa dos bilhões de dólares. Ainda assim, a desenvolvedora Rockstar Games sofreu um dos vazamentos mais devastadores da história da tecnologia: mais de 90 vídeos confidenciais e trechos do projeto caíram na internet. O mais chocante para qualquer diretor ou gestor de TI? O invasor não quebrou uma criptografia impossível — ele entrou pela porta da frente usando a credencial de um colaborador no chat interno da empresa.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Como o vazamento do GTA 6 aconteceu na prática (e por que acontece com empresas brasileiras todos os dias)",
+        "points": []
+      },
+      {
+        "heading": "As 3 falhas que derrubaram gigantes e que o Microsoft 365 Business Premium bloqueia",
+        "points": [
+          "No Microsoft Authenticator (Entra ID), não basta apertar \"Aprovar\": o usuário precisa digitar o número de 2 dígitos exibido na tela do computador e validar com biometria, impedindo aprovações acidentais.",
+          "Mesmo que um hacker roube a senha e o código MFA de um funcionário, o Entra ID P1 bloqueia o login se o acesso vier de um computador não homologado pela empresa ou de outro país.",
+          "Com as políticas do Microsoft Purview, arquivos confidenciais marcados como restritos não podem ser baixados em máquinas externas nem compartilhados fora do Tenant."
+        ]
+      },
+      {
+        "heading": "Se aconteceu com o projeto do GTA 6, o que impede que aconteça com o seu Financeiro ou Comercial?",
+        "points": [
+          "✓Proteção contra links maliciosos (Safe Links): Se um colaborador clicar em uma isca de phishing disfarçada de notícia, boleto ou download, o Defender bloqueia a abertura da página na hora.",
+          "✓Bloqueio de instalação de softwares não autorizados: Com o Intune, o notebook corporativo impede que jogos, executáveis desconhecidos ou extensões piratas sejam instalados na máquina de trabalho."
+        ]
+      },
+      {
+        "heading": "Blinde a propriedade intelectual e o caixa da sua empresa com o Microsoft 365 Business Premium.",
+        "points": [
+          "Conte com nosso time de suporte para configurar MFA avançado, Acesso Condicional e Defender for Business no seu Tenant."
+        ]
+      }
+    ],
+    "highlights": [
+      "No Microsoft Authenticator (Entra ID), não basta apertar \"Aprovar\": o usuário precisa digitar o número de 2 dígitos exibido na tela do computador e validar com biometria, impedindo aprovações acidentais.",
+      "Mesmo que um hacker roube a senha e o código MFA de um funcionário, o Entra ID P1 bloqueia o login se o acesso vier de um computador não homologado pela empresa ou de outro país.",
+      "Com as políticas do Microsoft Purview, arquivos confidenciais marcados como restritos não podem ser baixados em máquinas externas nem compartilhados fora do Tenant.",
+      "A grande lição do caso GTA 6 é que senhas simples e antivírus gratuitos não protegem empresas modernas em trabalho híbrido. Hoje, a proteção real exige unir identidade (Entra ID), dispositivo (Intune) e proteção contra ameaças (Defender) em uma única plataforma:",
+      "✓Proteção contra links maliciosos (Safe Links): Se um colaborador clicar em uma isca de phishing disfarçada de notícia, boleto ou download, o Defender bloqueia a abertura da página na hora.",
+      "✓Bloqueio de instalação de softwares não autorizados: Com o Intune, o notebook corporativo impede que jogos, executáveis desconhecidos ou extensões piratas sejam instalados na máquina de trabalho.",
+      "Conte com nosso time de suporte para configurar MFA avançado, Acesso Condicional e Defender for Business no seu Tenant."
+    ],
+    "extractedAt": "2026-11-30T17:45:22.671Z"
+  },
+  {
+    "slug": "office-2024-ou-microsoft-365-diferenca-antes-de-comprar",
+    "url": "https://microsoft365empresas.com.br/blog/office-2024-ou-microsoft-365-diferenca-antes-de-comprar",
+    "lastmod": "2026-11-17",
+    "title": "Office 2024 ou Microsoft 365? A diferença que ninguém te explica antes de você comprar",
+    "description": "Compra única (perpétua) ou assinatura em nuvem? Entenda na prática as diferenças de instalação, recursos, armazenamento, atualizações e descubra qual modelo faz mais sentido para sua empresa.",
+    "lead": "Na hora de licenciar os computadores da empresa, muitos compradores ficam em dúvida entre duas opções oficiais da Microsoft: adquirir o Office 2024 (Licença Perpétua / Compra Única) ou assinar o Microsoft 365 (NCE). Embora ambos entreguem Word, Excel e PowerPoint, eles funcionam de maneiras completamente diferentes no dia a dia corporativo.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Compra Única (Office 2024 Perpétuo) vs. Assinatura (Microsoft 365)",
+        "points": []
+      },
+      {
+        "heading": "Comparativo direto: O que cada modalidade entrega",
+        "points": []
+      },
+      {
+        "heading": "Teste rápido: Qual é o ideal para o momento da sua empresa?",
+        "points": [
+          "Responda mentalmente às 3 perguntas abaixo para descobrir o modelo certo (inclusive, muitas empresas combinam ambos no mesmo Tenant!):",
+          "✓Você tem máquinas de fábrica, recepção, laboratório ou terminais fixos que só precisam abrir Word e Excel localmente.",
+          "✓A empresa prefere fazer um investimento único (CAPEX) sem renovação anual para aquelas estações específicas.",
+          "✓Aquele computador não precisa de caixa de e-mail Exchange nem de 1 TB de backup na nuvem."
+        ]
+      },
+      {
+        "heading": "Precisa de Assinaturas NCE, Licenças Perpétuas ou um mix dos dois?",
+        "points": [
+          "Em nosso catálogo oficial você encontra tanto os planos Microsoft 365 quanto as licenças NCE Perpétuo faturadas no boleto B2B."
+        ]
+      }
+    ],
+    "highlights": [
+      "Já no Microsoft 365, o licenciamento é por usuário e funciona como assinatura: além dos aplicativos sempre atualizados na versão mais recente (nos planos Standard/Premium/Apps), o colaborador pode instalar em até 5 computadores + 5 tablets + 5 celulares e recebe toda a infraestrutura em nuvem da Microsoft.",
+      "Responda mentalmente às 3 perguntas abaixo para descobrir o modelo certo (inclusive, muitas empresas combinam ambos no mesmo Tenant!):",
+      "✓Você tem máquinas de fábrica, recepção, laboratório ou terminais fixos que só precisam abrir Word e Excel localmente.",
+      "✓A empresa prefere fazer um investimento único (CAPEX) sem renovação anual para aquelas estações específicas.",
+      "✓Aquele computador não precisa de caixa de e-mail Exchange nem de 1 TB de backup na nuvem.",
+      "✓Sua equipe precisa de e-mail profissional (@suaempresa.com.br), reuniões no Teams e arquivos sincronizados na nuvem.",
+      "✓Seus colaboradores alternam entre notebook, celular e trabalho híbrido/remoto.",
+      "✓Você quer segurança em nuvem, backup contínuo no OneDrive e facilidade para aumentar ou realocar usuários."
+    ],
+    "extractedAt": "2026-11-30T17:45:15.861Z"
+  },
+  {
+    "slug": "pagando-licenca-microsoft-365-funcionario-que-ja-saiu-auditoria-15-minutos",
+    "url": "https://microsoft365empresas.com.br/blog/pagando-licenca-microsoft-365-funcionario-que-ja-saiu-auditoria-15-minutos",
+    "lastmod": "2026-11-17",
+    "title": "Sua empresa está pagando licença Microsoft 365 para funcionário que já saiu? Como fazer uma auditoria em 15 minutos",
+    "description": "Aprenda o passo a passo de 15 minutos para encontrar licenças pagas atribuídas a ex-funcionários, liberar assentos usando Caixas Compartilhadas gratuitas e cortar desperdícios na fatura.",
+    "lead": "Em quase toda auditoria de licenciamento que realizamos em empresas de 20 a 300 funcionários, encontramos o mesmo cenário: entre 10% e 25% do valor mensal pago à Microsoft está indo para contas de colaboradores que já saíram da empresa ou que estão com o plano errado. O motivo? O gestor tem medo de remover a licença e perder os e-mails antigos daquele funcionário. Veja como resolver isso em 15 minutos sem perder um único e-mail.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Minuto 1 a 5: Caçando usuários bloqueados com licença ativa",
+        "points": [
+          "Quando um funcionário é desligado, a TI costuma clicar em \"Bloquear entrada\" no painel do Microsoft 365 para impedir o acesso imediato. Porém, bloquear o login NÃO suspende a cobrança da licença.",
+          "Como verificar agora: Acesse admin.microsoft.com > Usuários > Usuários ativos, filtre pela visualização \"Usuários com entrada bloqueada\" e verifique quantos deles ainda possuem uma licença Business Basic, Standard ou Premium vinculada."
+        ]
+      },
+      {
+        "heading": "Minuto 6 a 10: O segredo da Caixa de Correio Compartilhada (Custo Zero!)",
+        "points": [
+          "Você não precisa continuar pagando uma licença mensal apenas para guardar os e-mails de quem saiu ou redirecionar mensagens para o substituto! O Exchange Online possui um recurso nativo chamado Caixa de Correio Compartilhada (Shared Mailbox):",
+          "1No painel Admin, clique no usuário desligado, vá na aba Email e clique em \"Converter em caixa de correio compartilhada\".",
+          "2Caixas compartilhadas de até 50 GB não exigem licença paga! Todo o histórico de e-mails fica 100% preservado e pode ser delegado para o gestor da área visualizar no próprio Outlook.",
+          "3Feita a conversão, basta remover a licença paga daquele ex-funcionário. Essa licença fica livre na hora para ser usada por uma nova contratação ou removida na renovação!"
+        ]
+      },
+      {
+        "heading": "Minuto 11 a 15: Licenças duplicadas e Mix de Planos desajustado",
+        "points": [
+          "Para fechar os 15 minutos, revise mais dois ralos financeiros muito comuns no portal de cobrança:",
+          "É comum encontrar usuários que começaram com Exchange Online Plano 1 e depois receberam Microsoft 365 Business Standard sem que a primeira licença fosse desmarcada — pagando duas vezes pela mesma caixa de e-mail.",
+          "Endereços como financeiro@, contato@, rh@ e comercial@ que não são pessoas reais também podem ser convertidos em Caixas Compartilhadas gratuitas em vez de consumir licenças completas."
+        ]
+      },
+      {
+        "heading": "Quer que nossos especialistas façam essa auditoria completa com você?",
+        "points": [
+          "Identificamos licenças ociosas, organizamos suas caixas compartilhadas e otimizamos o custo do seu ambiente Microsoft 365."
+        ]
+      }
+    ],
+    "highlights": [
+      "Quando um funcionário é desligado, a TI costuma clicar em \"Bloquear entrada\" no painel do Microsoft 365 para impedir o acesso imediato. Porém, bloquear o login NÃO suspende a cobrança da licença.",
+      "Como verificar agora: Acesse admin.microsoft.com > Usuários > Usuários ativos, filtre pela visualização \"Usuários com entrada bloqueada\" e verifique quantos deles ainda possuem uma licença Business Basic, Standard ou Premium vinculada.",
+      "Você não precisa continuar pagando uma licença mensal apenas para guardar os e-mails de quem saiu ou redirecionar mensagens para o substituto! O Exchange Online possui um recurso nativo chamado Caixa de Correio Compartilhada (Shared Mailbox):",
+      "1No painel Admin, clique no usuário desligado, vá na aba Email e clique em \"Converter em caixa de correio compartilhada\".",
+      "2Caixas compartilhadas de até 50 GB não exigem licença paga! Todo o histórico de e-mails fica 100% preservado e pode ser delegado para o gestor da área visualizar no próprio Outlook.",
+      "3Feita a conversão, basta remover a licença paga daquele ex-funcionário. Essa licença fica livre na hora para ser usada por uma nova contratação ou removida na renovação!",
+      "Para fechar os 15 minutos, revise mais dois ralos financeiros muito comuns no portal de cobrança:",
+      "É comum encontrar usuários que começaram com Exchange Online Plano 1 e depois receberam Microsoft 365 Business Standard sem que a primeira licença fosse desmarcada — pagando duas vezes pela mesma caixa de e-mail."
+    ],
+    "extractedAt": "2026-11-30T17:45:17.309Z"
+  },
+  {
+    "slug": "perigo-whatsapp-pessoal-no-trabalho-como-evitar-com-microsoft-teams",
+    "url": "https://microsoft365empresas.com.br/blog/perigo-whatsapp-pessoal-no-trabalho-como-evitar-com-microsoft-teams",
+    "lastmod": "2026-11-17",
+    "title": "O perigo de usar WhatsApp pessoal no trabalho: como empresas estão evitando processos trabalhistas e perda de clientes com o Microsoft Teams",
+    "description": "Grupos de trabalho no WhatsApp pessoal geram passivos de horas extras, vazamento de documentos e perda da carteira de clientes quando um vendedor sai. Veja como organizar a comunicação no Teams.",
+    "lead": "Começa de forma inocente: alguém cria um grupo da empresa no WhatsApp para \"agilizar a comunicação\". Poucos meses depois, contratos confidenciais, senhas, planilhas financeiras e negociações com clientes estão espalhados nos celulares pessoais de dezenas de funcionários — sem nenhum controle da empresa. Veja por que o jurídico e a TI das empresas estão migrando toda a comunicação interna para o Microsoft Teams.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Os 3 maiores riscos do WhatsApp pessoal na rotina da empresa",
+        "points": [
+          "Mensagens enviadas em grupos de WhatsApp fora do expediente ou nos finais de semana são uma das principais provas utilizadas na Justiça do Trabalho para cobrança de horas extras.",
+          "Quando um colaborador é desligado, você até pode removê-lo do grupo, mas todos os PDFs, tabelas de preços e contatos que foram enviados antes continuam salvos na memória do celular pessoal dele.",
+          "Enviar CPFs, contratos, exames admissionais de RH ou dados bancários de clientes via WhatsApp pessoal impede qualquer rastreabilidade ou revogação de acesso exigida pela lei."
+        ]
+      },
+      {
+        "heading": "Como o Microsoft Teams resolve isso (no PC e no Celular)",
+        "points": [
+          "O Microsoft Teams entrega a mesma velocidade de mensagens instantâneas, áudio e chamadas de vídeo que sua equipe gosta, mas dentro de um ambiente 100% controlado pelo CNPJ da sua empresa:",
+          "✓Revogação em 1 segundo: Se um colaborador sai da empresa, você bloqueia o login dele no Microsoft 365 e ele perde imediatamente o acesso ao aplicativo do Teams no celular e no computador — sem levar nenhum arquivo ou conversa.",
+          "✓Organização por Equipes e Canais: Em vez de 30 grupos bagunçados de WhatsApp onde os assuntos se misturam, cada departamento tem seu canal estruturado com aba de Arquivos integrada ao SharePoint.",
+          "✓Respeito à jornada e foco: Configuração de horário de silêncio nas notificações móveis e separação clara entre a vida pessoal (WhatsApp) e o trabalho (Teams)."
+        ]
+      },
+      {
+        "heading": "Preciso comprar o pacote completo ou posso contratar só o Teams?",
+        "points": []
+      },
+      {
+        "heading": "Profissionalize a comunicação interna da sua empresa com o Microsoft Teams.",
+        "points": [
+          "Confira os planos de Microsoft Teams e Microsoft 365 em nosso catálogo com ativação imediata no seu Tenant."
+        ]
+      }
+    ],
+    "highlights": [
+      "Mensagens enviadas em grupos de WhatsApp fora do expediente ou nos finais de semana são uma das principais provas utilizadas na Justiça do Trabalho para cobrança de horas extras.",
+      "Quando um colaborador é desligado, você até pode removê-lo do grupo, mas todos os PDFs, tabelas de preços e contatos que foram enviados antes continuam salvos na memória do celular pessoal dele.",
+      "Enviar CPFs, contratos, exames admissionais de RH ou dados bancários de clientes via WhatsApp pessoal impede qualquer rastreabilidade ou revogação de acesso exigida pela lei.",
+      "O Microsoft Teams entrega a mesma velocidade de mensagens instantâneas, áudio e chamadas de vídeo que sua equipe gosta, mas dentro de um ambiente 100% controlado pelo CNPJ da sua empresa:",
+      "✓Revogação em 1 segundo: Se um colaborador sai da empresa, você bloqueia o login dele no Microsoft 365 e ele perde imediatamente o acesso ao aplicativo do Teams no celular e no computador — sem levar nenhum arquivo ou conversa.",
+      "✓Organização por Equipes e Canais: Em vez de 30 grupos bagunçados de WhatsApp onde os assuntos se misturam, cada departamento tem seu canal estruturado com aba de Arquivos integrada ao SharePoint.",
+      "✓Respeito à jornada e foco: Configuração de horário de silêncio nas notificações móveis e separação clara entre a vida pessoal (WhatsApp) e o trabalho (Teams).",
+      "Você escolhe! Em nosso catálogo você encontra tanto as licenças dedicadas do Microsoft Teams Enterprise / Teams Essentials (para quem quer apenas a comunicação e reuniões) quanto os pacotes Microsoft 365 Business que já unem Teams, e-mail Exchange, OneDrive e Office."
+    ],
+    "extractedAt": "2026-11-30T17:45:20.060Z"
+  },
+  {
+    "slug": "por-que-empresas-escolhem-microsoft-365-e-nao-google-workspace",
+    "url": "https://microsoft365empresas.com.br/blog/por-que-empresas-escolhem-microsoft-365-e-nao-google-workspace",
+    "lastmod": "2026-11-17",
+    "title": "Por que empresas escolhem Microsoft 365 e não Google Workspace? 7 vantagens que ninguém te conta",
+    "description": "Mais do que comparar fichas técnicas, entenda os 7 motivos práticos pelos quais empresas que dependem de dados, produtividade, segurança e sistemas corporativos escolhem o Microsoft 365.",
+    "lead": "Quando uma empresa cresce, a dúvida entre Microsoft 365 e Google Workspace inevitavelmente aparece na mesa da diretoria. Mas no mundo corporativo real, a decisão raramente é sobre \"qual tem o visual mais bonito\" — é sobre qual plataforma faz a operação rodar sem atrito, sem retrabalho e com controle total de segurança. Veja as 7 vantagens práticas que explicam por que a Microsoft domina o ambiente empresarial.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "Sua equipe já sabe usar Word, Excel e Outlook — zero curva de reaprendizado",
+        "points": [
+          "Todo profissional que entra na sua empresa — do estagiário ao diretor financeiro — cresceu utilizando Word, Excel, PowerPoint e Outlook. Quando você adota o Microsoft 365, a produtividade começa no primeiro minuto.",
+          "Forçar setores financeiros, jurídicos e comerciais a abandonar o Excel e o Outlook para reaprender atalhos, fórmulas e fluxos em ferramentas de navegador gera resistência interna e queda imediata de eficiência."
+        ]
+      },
+      {
+        "heading": "Funciona offline de verdade, não apenas pendurado no navegador",
+        "points": [
+          "Enquanto o Google Workspace nasceu 100% dependente de abas do Chrome, o Microsoft 365 entrega o melhor dos dois mundos: colaboração em nuvem em tempo real + aplicativos Desktop nativos instalados no Windows e no Mac."
+        ]
+      },
+      {
+        "heading": "Excel + Power BI são incomparáveis para quem trabalha com dados",
+        "points": []
+      },
+      {
+        "heading": "Teams + Outlook + SharePoint + OneDrive integrados em um único ecossistema",
+        "points": [
+          "No Microsoft 365, a comunicação e a gestão documental conversam sem remendos:",
+          "✓Agende uma reunião no Outlook e ela já cria a sala estruturada no Teams com controle de gravação e transcrição.",
+          "✓Cada equipe criada no Teams já provisiona automaticamente uma biblioteca corporativa estruturada no SharePoint com permissões por departamento.",
+          "✓Seus arquivos de trabalho ficam sincronizados diretamente no Windows Explorer (OneDrive), como pastas locais do computador, mas 100% protegidos na nuvem."
+        ]
+      },
+      {
+        "heading": "Segurança e controle de TI com Entra ID, Intune e Defender",
+        "points": [
+          "O colaborador faz login no próprio notebook Windows usando a mesma credencial e MFA do Microsoft 365.",
+          "Bloqueie cópia de dados corporativos para pendrives ou contas pessoais e apague remotamente os dados da empresa caso um notebook seja roubado.",
+          "Segurança endpoint de nível empresarial contra ransomware integrada diretamente na assinatura Business Premium."
+        ]
+      },
+      {
+        "heading": "Compatibilidade total com ERPs, sistemas contábeis, bancos e clientes",
+        "points": []
+      },
+      {
+        "heading": "Inteligência Artificial (Copilot) dentro do documento real, não apenas em um chat",
+        "points": [
+          "Com o Microsoft 365 Copilot, a IA trabalha diretamente dentro do Excel onde estão seus números, dentro do Word onde está seu contrato e dentro do Teams onde ocorre sua reunião — respeitando rigorosamente as permissões de segurança da sua empresa.",
+          "💡 Resumo executivo: Se sua empresa vive de planilha, e-mail e reunião, a escolha é óbvia."
+        ]
+      },
+      {
+        "heading": "Quer trazer sua empresa do Google Workspace ou de servidores antigos para o Microsoft 365?",
+        "points": [
+          "Nossa equipe planeja a migração dos seus e-mails e arquivos com zero parada na sua operação e faturamento via boleto B2B."
+        ]
+      }
+    ],
+    "highlights": [
+      "Todo profissional que entra na sua empresa — do estagiário ao diretor financeiro — cresceu utilizando Word, Excel, PowerPoint e Outlook. Quando você adota o Microsoft 365, a produtividade começa no primeiro minuto.",
+      "Forçar setores financeiros, jurídicos e comerciais a abandonar o Excel e o Outlook para reaprender atalhos, fórmulas e fluxos em ferramentas de navegador gera resistência interna e queda imediata de eficiência.",
+      "Enquanto o Google Workspace nasceu 100% dependente de abas do Chrome, o Microsoft 365 entrega o melhor dos dois mundos: colaboração em nuvem em tempo real + aplicativos Desktop nativos instalados no Windows e no Mac.",
+      "Na prática: Em viagens, visitas a clientes, instabilidades de internet ou ao lidar com documentos pesados de centenas de páginas, os aplicativos instalados do Office rodam com desempenho máximo da máquina local e sincronizam tudo automaticamente no OneDrive/SharePoint assim que a conexão volta.",
+      "No Microsoft 365, a comunicação e a gestão documental conversam sem remendos:",
+      "✓Agende uma reunião no Outlook e ela já cria a sala estruturada no Teams com controle de gravação e transcrição.",
+      "✓Cada equipe criada no Teams já provisiona automaticamente uma biblioteca corporativa estruturada no SharePoint com permissões por departamento.",
+      "✓Seus arquivos de trabalho ficam sincronizados diretamente no Windows Explorer (OneDrive), como pastas locais do computador, mas 100% protegidos na nuvem."
+    ],
+    "extractedAt": "2026-11-30T17:45:14.706Z"
+  },
+  {
+    "slug": "power-bi-gratuito-pro-ou-premium-qual-licenca-escolher",
+    "url": "https://microsoft365empresas.com.br/blog/power-bi-gratuito-pro-ou-premium-qual-licenca-escolher",
+    "lastmod": "2026-11-17",
+    "title": "Power BI Gratuito, Power BI Pro ou Premium Per User: qual licença sua empresa precisa para compartilhar dashboards com segurança?",
+    "description": "Descubra por que usar o botão \"Publicar na Web\" do Power BI gratuito pode expor os dados financeiros da sua empresa no Google e veja quando contratar o Power BI Pro ou Premium Per User.",
+    "lead": "O Microsoft Power BI revolucionou a gestão das empresas brasileiras ao transformar planilhas complexas e bancos de dados de ERPs em painéis visuais em tempo real. Porém, quase toda empresa esbarra na mesma dúvida: se o aplicativo Power BI Desktop é gratuito para criar relatórios no computador, por que e para quem eu preciso comprar a licença Power BI Pro? E pior: a tentativa de \"economizar\" a licença usando links públicos já vazou dados estratégicos de centenas de empresas.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O perigo gravíssimo de usar \"Publicar na Web\" na conta gratuita",
+        "points": []
+      },
+      {
+        "heading": "A regra clara: Quem precisa de licença Power BI Pro?",
+        "points": [
+          "Para compartilhar relatórios de forma privada, criptografada e com controle de acesso por login do Microsoft 365 (inclusive com RLS — Segurança em Nível de Linha, onde cada gerente vê apenas os números da própria filial), a regra da Microsoft é direta:",
+          "Apenas para uso individual isolado ou estudo. Não permite publicar nem abrir relatórios privados de outros colegas.",
+          "Necessário tanto para quem cria e publica o dashboard quanto para cada diretor ou gestor que vai visualizar o painel com segurança no computador ou celular.",
+          "Indicado para equipes de dados avançadas que lidam com modelos gigantescos (até 100 GB), até 48 atualizações automáticas por dia e recursos de IA/Dataflows avançados."
+        ]
+      },
+      {
+        "heading": "Dica: Quem tem Microsoft 365 E5 já tem o Power BI Pro incluso!",
+        "points": []
+      },
+      {
+        "heading": "Precisa licenciar o Power BI Pro para seus analistas e diretores?",
+        "points": [
+          "Adicione licenças oficiais do Power BI Pro diretamente no seu Tenant Microsoft com faturamento no boleto 28 dias."
+        ]
+      }
+    ],
+    "highlights": [
+      "Na versão gratuita (Microsoft Fabric Free), o analista consegue montar o painel para uso individual, mas não consegue compartilhá-lo de forma privada com os diretores. Para contornar isso sem comprar a licença, muitos usuários clicam na opção \"Publicar na Web (Público)\" e mandam o link por e-mail.",
+      "Cuidado máximo: O próprio aviso da Microsoft alerta que links gerados no \"Publicar na Web\" não exigem senha, ficam abertos na internet pública e podem ser indexados por buscadores. Qualquer pessoa com o link consegue ver o faturamento, a margem de lucro e a carteira de clientes da sua empresa!",
+      "Para compartilhar relatórios de forma privada, criptografada e com controle de acesso por login do Microsoft 365 (inclusive com RLS — Segurança em Nível de Linha, onde cada gerente vê apenas os números da própria filial), a regra da Microsoft é direta:",
+      "Apenas para uso individual isolado ou estudo. Não permite publicar nem abrir relatórios privados de outros colegas.",
+      "Necessário tanto para quem cria e publica o dashboard quanto para cada diretor ou gestor que vai visualizar o painel com segurança no computador ou celular.",
+      "Indicado para equipes de dados avançadas que lidam com modelos gigantescos (até 100 GB), até 48 atualizações automáticas por dia e recursos de IA/Dataflows avançados.",
+      "Adicione licenças oficiais do Power BI Pro diretamente no seu Tenant Microsoft com faturamento no boleto 28 dias."
+    ],
+    "extractedAt": "2026-11-30T17:45:21.376Z"
+  },
+  {
+    "slug": "sua-empresa-ainda-usa-windows-10-risco-fim-do-suporte-como-atualizar-windows-11-pro",
+    "url": "https://microsoft365empresas.com.br/blog/sua-empresa-ainda-usa-windows-10-risco-fim-do-suporte-como-atualizar-windows-11-pro",
+    "lastmod": "2026-11-23",
+    "title": "Sua empresa ainda tem computadores com Windows 10? O risco silencioso após o fim do suporte oficial e como atualizar para o Windows 11 Pro",
+    "description": "Manter estações de trabalho rodando Windows 10 sem atualizações de segurança expõe a rede da empresa a vulnerabilidades críticas e não conformidade com a LGPD. Veja como planejar a transição.",
+    "lead": "O Windows 10 foi um dos sistemas operacionais mais estáveis da história da Microsoft, mas seu ciclo de vida chegou ao marco de Fim de Suporte Oficial (End of Support). Apesar disso, milhares de empresas brasileiras continuam operando com dezenas de computadores no Windows 10 por pura inércia — sem perceber que um sistema sem patches mensais de segurança se transforma no alvo favorito de ataques automatizados.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O computador não \"para de ligar\", mas a blindagem desaparece: entenda o risco real",
+        "points": [
+          "Quando a Microsoft encerra o suporte gratuito de um sistema operacional, os computadores continuam ligando normalmente. O perigo é invisível:",
+          "Toda falha descoberta daqui para frente permanece aberta permanentemente nas máquinas Windows 10 não cobertas por contratos ESU.",
+          "Normas de compliance (ISO 27001, LGPD, BACEN e auditorias de clientes multinacionais) proíbem o processamento de dados em sistemas sem suporte ativo do fabricante.",
+          "As novas versões de aplicativos do Microsoft 365, Copilot e drivers de segurança são otimizadas para a arquitetura de hardware e TPM 2.0 do Windows 11 Pro."
+        ]
+      },
+      {
+        "heading": "Como atualizar o parque de máquinas da sua empresa com economia e legalidade",
+        "points": [
+          "1Máquinas que já possuem Windows 10 Pro Original e hardware compatível: Podem receber o upgrade para o Windows 11 Pro mantendo a conformidade da licença base.",
+          "2Máquinas com Windows Home ou sem licença corporativa auditável: Devem ser regularizadas com a licença perpétua oficial Windows 11 Pro GGWA (Get Genuine Windows Agreement) vinculada ao CNPJ da empresa.",
+          "3Empresas com Microsoft 365 Business Premium ou E3/E5: Contam com direitos de Windows Enterprise / Business e gerenciamento centralizado pelo Intune para padronizar toda a frota."
+        ]
+      },
+      {
+        "heading": "Precisa regularizar ou atualizar os computadores da sua empresa para o Windows 11 Pro?",
+        "points": [
+          "Consulte nossas licenças oficiais Windows GGWA e pacotes Microsoft 365 com faturamento via boleto B2B."
+        ]
+      }
+    ],
+    "highlights": [
+      "Quando a Microsoft encerra o suporte gratuito de um sistema operacional, os computadores continuam ligando normalmente. O perigo é invisível:",
+      "Toda falha descoberta daqui para frente permanece aberta permanentemente nas máquinas Windows 10 não cobertas por contratos ESU.",
+      "Normas de compliance (ISO 27001, LGPD, BACEN e auditorias de clientes multinacionais) proíbem o processamento de dados em sistemas sem suporte ativo do fabricante.",
+      "As novas versões de aplicativos do Microsoft 365, Copilot e drivers de segurança são otimizadas para a arquitetura de hardware e TPM 2.0 do Windows 11 Pro.",
+      "1Máquinas que já possuem Windows 10 Pro Original e hardware compatível: Podem receber o upgrade para o Windows 11 Pro mantendo a conformidade da licença base.",
+      "2Máquinas com Windows Home ou sem licença corporativa auditável: Devem ser regularizadas com a licença perpétua oficial Windows 11 Pro GGWA (Get Genuine Windows Agreement) vinculada ao CNPJ da empresa.",
+      "3Empresas com Microsoft 365 Business Premium ou E3/E5: Contam com direitos de Windows Enterprise / Business e gerenciamento centralizado pelo Intune para padronizar toda a frota.",
+      "Consulte nossas licenças oficiais Windows GGWA e pacotes Microsoft 365 com faturamento via boleto B2B."
+    ],
+    "extractedAt": "2026-11-30T17:45:23.041Z"
+  },
+  {
+    "slug": "sua-empresa-pode-estar-em-um-tenant-que-nao-e-seu-como-descobrir",
+    "url": "https://microsoft365empresas.com.br/blog/sua-empresa-pode-estar-em-um-tenant-que-nao-e-seu-como-descobrir",
+    "lastmod": "2026-11-17",
+    "title": "Sua empresa pode estar em um tenant que não é seu: como descobrir e por que isso é perigoso",
+    "description": "Descubra os 3 sinais de que o ambiente Microsoft 365 da sua empresa está hospedado em um tenant de terceiros, os riscos graves de LGPD e perda de e-mails, e como migrar para um tenant próprio.",
+    "lead": "Imagine decidir trocar de fornecedor de TI e descobrir que a sua empresa não é dona da própria conta onde estão todos os e-mails, arquivos do OneDrive e conversas do Teams. Isso acontece todos os dias com empresas brasileiras que compraram licenças de revendas informais e foram colocadas dentro de um Tenant compartilhado ou registrado em nome de terceiros.",
+    "category": "Segurança & Risco",
+    "tone": "alerta",
+    "viralScore": 95,
+    "sections": [
+      {
+        "heading": "O que é o Tenant Microsoft e por que ele é a \"escritura digital\" da sua empresa?",
+        "points": [
+          "O perigo real: Se as suas licenças foram ativadas dentro do Tenant de outra empresa ou de um vendedor de internet, legalmente e tecnicamente aquela outra pessoa é a dona dos dados da sua empresa perante a Microsoft."
+        ]
+      },
+      {
+        "heading": "3 sinais imediatos de que o Tenant não pertence à sua empresa",
+        "points": [
+          "Se para criar um e-mail ou trocar uma senha você é obrigado a pedir para quem te vendeu porque \"você não pode ter senha de administrador\", seu tenant está retido ou é compartilhado.",
+          "Abra o OneDrive no navegador e olhe o endereço no topo (ex: xxx-my.sharepoint.com). Se no lugar de xxx aparecer o nome de uma escola, ONG ou empresa desconhecida, você está em um tenant alheio.",
+          "Em Configurações > Perfil da Organização no painel Admin, a Razão Social e o CNPJ registrados não são os da sua empresa."
+        ]
+      },
+      {
+        "heading": "Por que isso é um risco crítico de Segurança e LGPD?",
+        "points": [
+          "!Acesso irrestrito aos seus segredos comerciais: O dono real do Tenant pode usar a ferramenta de eDiscovery (Descoberta Eletrônica) para exportar todos os e-mails da diretoria e arquivos do OneDrive sem que você receba nenhuma notificação.",
+          "!Sequestro de operação: Se houver qualquer desacordo comercial com o vendedor irregular, ele pode bloquear o login de toda a sua empresa em 1 clique.",
+          "!Efeito dominó: Em um tenant compartilhado com dezenas de compradores, se um único usuário praticar spam ou fraude, a Microsoft derruba o Tenant inteiro — levando os dados da sua empresa junto."
+        ]
+      },
+      {
+        "heading": "Como migrar para um Tenant 100% seu sem perder e-mails nem arquivos",
+        "points": [
+          "Aqui na M365 Empresas (Imperium I.T), seguimos rigorosamente o padrão oficial de Canal Autorizado Microsoft CSP:",
+          "Se você ainda não tem um Tenant próprio, nós o criamos gratuitamente registrado no CNPJ da sua empresa e entregamos a credencial de Administrador Global em suas mãos.",
+          "Se você já tem um Tenant legítimo, basta aprovar o vínculo oficial de parceria (GDAP) e as licenças caem diretamente no seu painel em minutos, sem precisar reinstalar nada."
+        ]
+      },
+      {
+        "heading": "Garanta suas licenças diretamente no Tenant oficial do seu CNPJ.",
+        "points": [
+          "Você tem controle Admin Global total e ainda conta com nosso time de elite para cuidar da operação sempre que precisar."
+        ]
+      }
+    ],
+    "highlights": [
+      "O perigo real: Se as suas licenças foram ativadas dentro do Tenant de outra empresa ou de um vendedor de internet, legalmente e tecnicamente aquela outra pessoa é a dona dos dados da sua empresa perante a Microsoft.",
+      "Se para criar um e-mail ou trocar uma senha você é obrigado a pedir para quem te vendeu porque \"você não pode ter senha de administrador\", seu tenant está retido ou é compartilhado.",
+      "Abra o OneDrive no navegador e olhe o endereço no topo (ex: xxx-my.sharepoint.com). Se no lugar de xxx aparecer o nome de uma escola, ONG ou empresa desconhecida, você está em um tenant alheio.",
+      "Em Configurações > Perfil da Organização no painel Admin, a Razão Social e o CNPJ registrados não são os da sua empresa.",
+      "!Acesso irrestrito aos seus segredos comerciais: O dono real do Tenant pode usar a ferramenta de eDiscovery (Descoberta Eletrônica) para exportar todos os e-mails da diretoria e arquivos do OneDrive sem que você receba nenhuma notificação.",
+      "!Sequestro de operação: Se houver qualquer desacordo comercial com o vendedor irregular, ele pode bloquear o login de toda a sua empresa em 1 clique.",
+      "!Efeito dominó: Em um tenant compartilhado com dezenas de compradores, se um único usuário praticar spam ou fraude, a Microsoft derruba o Tenant inteiro — levando os dados da sua empresa junto.",
+      "Aqui na M365 Empresas (Imperium I.T), seguimos rigorosamente o padrão oficial de Canal Autorizado Microsoft CSP:"
+    ],
+    "extractedAt": "2026-11-30T17:45:16.572Z"
+  }
+]
