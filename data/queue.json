@@ -1,5 +1,123 @@
 [
   {
+    "id": "post-estreia-5-erros-m365",
+    "slug": "5-erros-silenciosos-microsoft-365-empresas",
+    "scheduledDate": "2026-11-30",
+    "status": "draft",
+    "sourceUrl": "https://microsoft365empresas.com.br/",
+    "title": "5 erros silenciosos no Microsoft 365 que custam caro às empresas",
+    "category": "Alerta de Gestão & TI",
+    "tone": "alerta",
+    "viralScore": 99,
+    "slides": [
+      {
+        "type": "cover",
+        "heading": "5 erros silenciosos no Microsoft 365 que custam caro às empresas",
+        "body": "A maioria dos gestores só descobre quando perde dados importantes ou leva um susto na fatura."
+      },
+      {
+        "type": "content",
+        "heading": "Pagar por licenças de quem já saiu",
+        "body": "Ex-funcionários frequentemente continuam com licenças pagas ativas meses após o desligamento, gerando desperdício mensal invisível no financeiro.",
+        "takeaway": "Uma auditoria rápida de 15 minutos costuma reduzir 10% a 20% do custo mensal."
+      },
+      {
+        "type": "content",
+        "heading": "Achar que a nuvem faz backup eterno",
+        "body": "A Microsoft garante a disponibilidade dos servidores, mas proteger arquivos contra exclusão acidental ou ransomware é responsabilidade da empresa.",
+        "takeaway": "Regra de ouro: sincronização no OneDrive não substitui política de backup."
+      },
+      {
+        "type": "content",
+        "heading": "Negócios críticos no WhatsApp pessoal",
+        "body": "Contratos, planilhas e carteira de clientes presos no celular particular criam risco trabalhista e fazem a empresa perder histórico quando alguém sai.",
+        "takeaway": "O Microsoft Teams centraliza conversas e arquivos sob controle da empresa."
+      },
+      {
+        "type": "content",
+        "heading": "Usar licenças \"vitalícias\" ou compartilhadas",
+        "body": "Chaves de procedência duvidosa e logins divididos entre funcionários violam regras de licenciamento, expõem dados e podem bloquear a operação.",
+        "takeaway": "Licenciamento oficial com nota fiscal evita passivos jurídicos e paralisações."
+      },
+      {
+        "type": "content",
+        "heading": "Colar contratos em IAs gratuitas",
+        "body": "Quando a equipe cola planilhas financeiras ou dados de clientes em chats gratuitos de IA, a empresa corre risco real de vazamento e infração à LGPD.",
+        "takeaway": "Com IA corporativa no seu tenant, seus dados ficam protegidos e não treinam modelos públicos."
+      },
+      {
+        "type": "cta",
+        "heading": "Quantos desses 5 erros existem hoje na sua empresa?",
+        "body": "Comente o número abaixo (1 a 5) e confira nossos guias completos!"
+      }
+    ],
+    "media": [
+      {
+        "fileName": "slide-01.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-erros-silenciosos-microsoft-365-empresas\\slide-01.jpg",
+        "relativePath": "media/5-erros-silenciosos-microsoft-365-empresas/slide-01.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-erros-silenciosos-microsoft-365-empresas/slide-01.jpg"
+      },
+      {
+        "fileName": "slide-02.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-erros-silenciosos-microsoft-365-empresas\\slide-02.jpg",
+        "relativePath": "media/5-erros-silenciosos-microsoft-365-empresas/slide-02.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-erros-silenciosos-microsoft-365-empresas/slide-02.jpg"
+      },
+      {
+        "fileName": "slide-03.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-erros-silenciosos-microsoft-365-empresas\\slide-03.jpg",
+        "relativePath": "media/5-erros-silenciosos-microsoft-365-empresas/slide-03.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-erros-silenciosos-microsoft-365-empresas/slide-03.jpg"
+      },
+      {
+        "fileName": "slide-04.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-erros-silenciosos-microsoft-365-empresas\\slide-04.jpg",
+        "relativePath": "media/5-erros-silenciosos-microsoft-365-empresas/slide-04.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-erros-silenciosos-microsoft-365-empresas/slide-04.jpg"
+      },
+      {
+        "fileName": "slide-05.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-erros-silenciosos-microsoft-365-empresas\\slide-05.jpg",
+        "relativePath": "media/5-erros-silenciosos-microsoft-365-empresas/slide-05.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-erros-silenciosos-microsoft-365-empresas/slide-05.jpg"
+      },
+      {
+        "fileName": "slide-06.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-erros-silenciosos-microsoft-365-empresas\\slide-06.jpg",
+        "relativePath": "media/5-erros-silenciosos-microsoft-365-empresas/slide-06.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-erros-silenciosos-microsoft-365-empresas/slide-06.jpg"
+      },
+      {
+        "fileName": "slide-07.jpg",
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-erros-silenciosos-microsoft-365-empresas\\slide-07.jpg",
+        "relativePath": "media/5-erros-silenciosos-microsoft-365-empresas/slide-07.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-erros-silenciosos-microsoft-365-empresas/slide-07.jpg"
+      }
+    ],
+    "platforms": {
+      "facebook": {
+        "text": "⚠️ 5 erros silenciosos no Microsoft 365 que fazem empresas perderem dinheiro (e dados) sem perceber:\n\n1️⃣ Pagar licenças de ex-funcionários mês após mês\n2️⃣ Achar que estar na nuvem significa ter backup eterno\n3️⃣ Deixar contratos e clientes no WhatsApp pessoal da equipe\n4️⃣ Arriscar a operação com licenças compartilhadas ou \"vitalícias\"\n5️⃣ Equipe colando planilhas confidenciais em IAs gratuitas\n\nPasse as imagens para ver como evitar cada um deles na prática 👉\n\n💬 Seja sincero: qual desses 5 (de 1 a 5) você já viu acontecer em empresas? Comenta aqui embaixo!\n🔗 Mais guias práticos e consultoria no 1º comentário 👇\n\n#Microsoft365 #M365Empresas #GestaoDeTI #SegurancaCorporativa",
+        "firstComment": "📖 Quer revisar o licenciamento, a segurança e reduzir custos do Microsoft 365 na sua empresa? Acesse nossos guias gratuitos:\nhttps://microsoft365empresas.com.br"
+      },
+      "instagram": {
+        "caption": "⚠️ 5 erros silenciosos no Microsoft 365 que custam caro às empresas (e quase ninguém percebe até dar problema):\n\nDeslize o carrossel 👉 para conferir o checklist completo:\n1️⃣ Licenças \"fantasma\" de ex-funcionários\n2️⃣ O mito do backup eterno na nuvem\n3️⃣ Contratos presos no WhatsApp pessoal\n4️⃣ O risco jurídico de licenças irregulares\n5️⃣ Vazamento de dados em IAs gratuitas\n\n💬 Comente aqui embaixo o número (1 a 5) que mais acontece nas empresas hoje!\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver esse alerta.\n\n🔗 Guias gratuitos e consultoria no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #SegurancaDaInformacao #MicrosoftTeams #Copilot #LGPD #Empresas"
+      },
+      "linkedin": {
+        "text": "⚠️ 5 erros silenciosos no Microsoft 365 que drenam caixa e aumentam riscos nas empresas:\n\nGrande parte das empresas contrata o Microsoft 365, mas acaba descobrindo tarde demais que pagar pela licença é só metade do caminho.\n\nNo carrossel de hoje, reunimos os 5 gargalos mais comuns em auditorias corporativas:\n▸ Licenças ativas de ex-colaboradores (desperdício invisível de 10% a 20%)\n▸ Confundir nuvem/OneDrive com backup corporativo\n▸ Operação crítica espalhada no WhatsApp pessoal\n▸ Exposição jurídica com licenças compartilhadas ou sem nota fiscal\n▸ Dados confidenciais colados em ferramentas gratuitas de IA\n\n👇 Qual desses 5 pontos gera mais dor de cabeça na rotina das empresas que você conhece? Comente o número abaixo!\n\n🔗 Link para nossos guias e diagnósticos no 1º comentário.\n\n#Microsoft365 #GestaoDeTI #SegurancaDaInformacao #CloudCorporativa #Compliance",
+        "firstComment": "📖 Acesse nossos guias práticos sobre licenciamento NCE, segurança, Teams e Copilot:\nhttps://microsoft365empresas.com.br"
+      },
+      "videoScript": {
+        "durationSeconds": 30,
+        "hook0to3s": "Se a sua empresa usa Microsoft 365, cuidado com 5 erros silenciosos que custam caro.",
+        "body3to24s": "Primeiro: pagar licença de funcionário que já saiu. Segundo: achar que OneDrive é backup eterno. Terceiro: negociar contratos no WhatsApp pessoal em vez do Teams. Quarto: usar licença irregular. E quinto: funcionários colando planilhas no ChatGPT gratuito.",
+        "cta24to30s": "Salva esse checklist, manda pro seu time de TI e segue a M365 Empresas para os próximos guias!"
+      }
+    },
+    "publishedResults": {},
+    "createdAt": "2026-11-30T23:02:26.975Z"
+  },
+  {
     "id": "post-a-microsoft-faz-backup-dos-seus-",
     "slug": "a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
     "scheduledDate": "2026-12-01",
