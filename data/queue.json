@@ -134,106 +134,112 @@
     "publishedAt": "2026-11-30T23:32:10.848Z"
   },
   {
-    "id": "post-2026-12-01-morning-a-microsoft-faz-backup-dos",
-    "slug": "a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
+    "id": "post-2026-12-04-morning-como-comprar-microsoft-365",
+    "slug": "como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal",
     "scheduledDate": "2026-12-01",
     "slot": "morning",
     "sourceType": "site_article",
     "status": "scheduled",
-    "sourceUrl": "https://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
-    "title": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo",
+    "sourceUrl": "https://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal",
+    "title": "Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)",
     "category": "Segurança & Risco",
     "tone": "alerta",
     "viralScore": 95,
     "slides": [
       {
         "type": "cover",
-        "heading": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez…",
-        "body": "Estar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos…"
+        "heading": "Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal…",
+        "body": "Cansado de estourar o limite do cartão de crédito corporativo ou lidar com faturas sem padrão fiscal brasileiro? Entenda…"
       },
       {
         "type": "content",
-        "heading": "O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?",
-        "body": "Nos termos oficiais de serviço de qualquer nuvem (Microsoft, AWS ou Google), as responsabilidades são divididas em duas partes:",
-        "takeaway": "Garantir que os datacenters nunca parem, replicar dados entre servidores…"
+        "heading": "Por que comprar no Cartão Direto atrapalha o Financeiro e a…",
+        "body": "À medida que a equipe cresce para 20, 50 ou 100 licenças, a renovação consome parte relevante do limite do cartão corporativo.",
+        "takeaway": "Na compra direta, o valor anunciado na vitrine frequentemente exibe o…"
       },
       {
         "type": "content",
-        "heading": "Por quanto tempo a Microsoft guarda um item apagado por padrão?",
-        "body": "Se nenhuma política adicional for configurada no seu Tenant pelo seu time de suporte, estes são os prazos padrões antes da exclusão definitiva e irreversível:",
+        "heading": "Como funciona a compra oficial via Boleto B2B (28 dias) na M365…",
+        "body": "Como Canal Autorizado Microsoft CSP (Imperium I.T), nós conectamos o CNPJ da sua empresa diretamente à cadeia oficial de distribuição Microsoft no Brasil. O processo é 100% digital e transparente:",
+        "takeaway": "1Escolha transparente no Catálogo: Você seleciona os produtos e…"
+      },
+      {
+        "type": "content",
+        "heading": "Já tenho licenças no cartão direto da Microsoft. Posso mudar para…",
+        "body": "Cansado de estourar o limite do cartão de crédito corporativo ou lidar com faturas sem padrão fiscal brasileiro? Entenda como funciona o faturamento B2B oficial via distribuidor Microsoft no Brasil.",
         "takeaway": "Dica prática para proteger dados e otimizar custos na empresa."
       },
       {
         "type": "content",
-        "heading": "Como blindar sua empresa sem gastar fortunas?",
-        "body": "2Processo correto de desligamento: Nunca exclua o usuário de quem saiu; converta em Caixa Compartilhada e mova os arquivos do OneDrive para o gestor.",
-        "takeaway": "3Microsoft 365 Backup / Soluções de Backup Dedicado: Para empresas que…"
-      },
-      {
-        "type": "content",
-        "heading": "Sua empresa já está com as Políticas de Retenção ativadas no…",
-        "body": "Fale com nossos especialistas para revisar a segurança do seu Tenant e evitar que dados críticos sejam apagados.",
+        "heading": "Liberte o cartão de crédito da sua empresa e passe a faturar no…",
+        "body": "Monte seu pedido diretamente em nosso catálogo online ou fale com nossa equipe para migrar seu faturamento atual.",
         "takeaway": "Dica prática para proteger dados e otimizar custos na empresa."
       },
       {
         "type": "cta",
         "heading": "Sua empresa já está protegida contra esse risco?",
-        "body": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo"
+        "body": "Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)"
       }
     ],
     "media": [
       {
         "fileName": "slide-01.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-01.jpg",
-        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-01.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-01.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-01.jpg",
+        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-01.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-01.jpg"
       },
       {
         "fileName": "slide-02.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-02.jpg",
-        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-02.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-02.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-02.jpg",
+        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-02.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-02.jpg"
       },
       {
         "fileName": "slide-03.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-03.jpg",
-        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-03.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-03.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-03.jpg",
+        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-03.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-03.jpg"
       },
       {
         "fileName": "slide-04.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-04.jpg",
-        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-04.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-04.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-04.jpg",
+        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-04.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-04.jpg"
       },
       {
         "fileName": "slide-05.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-05.jpg",
-        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-05.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-05.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-05.jpg",
+        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-05.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-05.jpg"
       },
       {
         "fileName": "slide-06.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-06.jpg",
-        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-06.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-06.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-06.jpg",
+        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-06.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-06.jpg"
       }
     ],
     "platforms": {
       "facebook": {
-        "text": "⚠️ ALERTA PARA GESTORES E TI:\nA Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nSe você perguntar a dez empresários se a empresa deles possui backup dos e-mails e documentos, nove responderão com tranquilidade: \"Não preciso me preocupar com isso, está tudo na nuvem da Microsoft\". Essa meia-verdade é uma das…\n\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no…\n\n💬 Na sua empresa, esse tema já está resolvido? Conta pra gente nos comentários! (Guia completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
-        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem"
+        "text": "⚠️ ALERTA PARA GESTORES E TI:\nComo comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)\n\nPara o setor financeiro e de compras de uma empresa brasileira, poucas coisas dão mais trabalho do que gerenciar assinaturas de software presas no cartão de crédito de um sócio ou diretor. Quando o cartão vence, é clonado ou…\n\n▸ Por que comprar no Cartão Direto atrapalha o Financeiro e a…\n▸ Como funciona a compra oficial via Boleto B2B (28 dias) na M365…\n▸ Já tenho licenças no cartão direto da Microsoft. Posso mudar para…\n▸ Liberte o cartão de crédito da sua empresa e passe a faturar no…\n\n💬 Na sua empresa, esse tema já está resolvido? Conta pra gente nos comentários! (Guia completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
+        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal"
       },
       "instagram": {
-        "caption": "⚠️ ALERTA PARA GESTORES E TI: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nDeslize o carrossel 👉 e veja os pontos essenciais:\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no…\n\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
+        "caption": "⚠️ ALERTA PARA GESTORES E TI: Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)\n\nDeslize o carrossel 👉 e veja os pontos essenciais:\n▸ Por que comprar no Cartão Direto atrapalha o Financeiro e a…\n▸ Como funciona a compra oficial via Boleto B2B (28 dias) na M365…\n▸ Já tenho licenças no cartão direto da Microsoft. Posso mudar para…\n▸ Liberte o cartão de crédito da sua empresa e passe a faturar no…\n\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
       },
       "linkedin": {
-        "text": "⚠️ ALERTA PARA GESTORES E TI: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nEstar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos da lixeira e como configurar retenção e proteção contra exclusão maliciosa.\n\nNo carrossel de hoje, resumimos o essencial:\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no…\n\n👇 Como sua empresa lida com isso hoje? Comente abaixo!\n🔗 Link do artigo completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
-        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem"
+        "text": "⚠️ ALERTA PARA GESTORES E TI: Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)\n\nCansado de estourar o limite do cartão de crédito corporativo ou lidar com faturas sem padrão fiscal brasileiro? Entenda como funciona o faturamento B2B oficial via distribuidor Microsoft no Brasil.\n\nNo carrossel de hoje, resumimos o essencial:\n▸ Por que comprar no Cartão Direto atrapalha o Financeiro e a…\n▸ Como funciona a compra oficial via Boleto B2B (28 dias) na M365…\n▸ Já tenho licenças no cartão direto da Microsoft. Posso mudar para…\n▸ Liberte o cartão de crédito da sua empresa e passe a faturar no…\n\n👇 Como sua empresa lida com isso hoje? Comente abaixo!\n🔗 Link do artigo completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
+        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal"
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:07.896Z"
+    "createdAt": "2026-11-30T23:49:14.208Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-01-afternoon-excel-5-atalhos-economizam",
@@ -335,109 +341,128 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:09.107Z"
+    "createdAt": "2026-11-30T23:49:09.107Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\excel-5-atalhos-economizam-1-hora\\reel.mp4",
+      "sizeKB": 284,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/excel-5-atalhos-economizam-1-hora/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\excel-5-atalhos-economizam-1-hora\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/excel-5-atalhos-economizam-1-hora/story.jpg"
+    }
   },
   {
-    "id": "post-2026-12-02-morning-aposentar-servidor-de-arqu",
-    "slug": "aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
+    "id": "post-2026-12-13-morning-microsoft-365-business-bas",
+    "slug": "microsoft-365-business-basic-standard-ou-premium-qual-escolher",
     "scheduledDate": "2026-12-02",
     "slot": "morning",
     "sourceType": "site_article",
     "status": "scheduled",
-    "sourceUrl": "https://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
-    "title": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?",
+    "sourceUrl": "https://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher",
+    "title": "Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?",
     "category": "Segurança & Risco",
     "tone": "alerta",
     "viralScore": 95,
     "slides": [
       {
         "type": "cover",
-        "heading": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para…",
-        "body": "Manutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão…"
+        "heading": "Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor…",
+        "body": "Você não precisa comprar o mesmo plano para todos os funcionários. Descubra a diferença prática entre Business Basic,…"
       },
       {
         "type": "content",
-        "heading": "Os 4 custos invisíveis de manter um Servidor de Arquivos Físico",
-        "body": "Servidores físicos exigem troca de HDs, nobreaks, licenças de Windows Server/CALs, refrigeração contínua e manutenção preventiva cara.",
-        "takeaway": "Para um diretor ou vendedor abrir uma planilha fora da empresa, ele…"
+        "heading": "Entenda os 3 degraus da linha Microsoft 365 Business",
+        "body": "Entrega e-mail profissional Exchange (50 GB), Microsoft Teams, SharePoint, OneDrive (1 TB) e versões Web e Mobile do Word, Excel e PowerPoint. Não inclui o Office instalável no PC.",
+        "takeaway": "Inclui tudo do Basic + os aplicativos Desktop completos instaláveis (Word,…"
       },
       {
         "type": "content",
-        "heading": "Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?",
-        "body": "Muita gente confunde os dois, mas a divisão correta dentro da empresa é muito simples:",
-        "takeaway": "1OneDrive for Business (Arquivos Individuais — 1 TB por usuário):…"
-      },
-      {
-        "type": "content",
-        "heading": "Histórico de 500 versões contra exclusão e ataques",
-        "body": "Segurança nativa: No SharePoint e OneDrive, se alguém apagar uma cláusula de contrato por engano ou se um vírus tentar alterar os arquivos, o administrador restaura a versão exata de minutos, dias…",
+        "heading": "Comparativo Técnico: O que muda na prática?",
+        "body": "Você não precisa comprar o mesmo plano para todos os funcionários. Descubra a diferença prática entre Business Basic, Standard e Premium e aprenda a montar o mix perfeito.",
         "takeaway": "Dica prática para proteger dados e otimizar custos na empresa."
       },
       {
         "type": "content",
-        "heading": "Quer migrar seu servidor de arquivos local para o SharePoint com…",
-        "body": "Ajudamos sua empresa a licenciar o Microsoft 365 e estruturar suas bibliotecas departamentais na nuvem com total segurança.",
+        "heading": "Como montar o \"Mix Inteligente\" por departamento",
+        "body": "1Atendimento, Recepção, Operação de Campo e Estagiários → Business Basic: Precisam de e-mail corporativo, Teams e edição leve de planilhas no navegador.",
+        "takeaway": "2Administrativo, Comercial, Compras e Engenharia → Business Standard:…"
+      },
+      {
+        "type": "content",
+        "heading": "Quer montar o mix ideal entre Basic, Standard e Premium para sua…",
+        "body": "Nossos consultores ajudam você a combinar os planos no mesmo pedido com faturamento B2B via boleto.",
         "takeaway": "Dica prática para proteger dados e otimizar custos na empresa."
       },
       {
         "type": "cta",
         "heading": "Sua empresa já está protegida contra esse risco?",
-        "body": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?"
+        "body": "Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?"
       }
     ],
     "media": [
       {
         "fileName": "slide-01.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-01.jpg",
-        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-01.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-01.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-01.jpg",
+        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-01.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-01.jpg"
       },
       {
         "fileName": "slide-02.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-02.jpg",
-        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-02.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-02.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-02.jpg",
+        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-02.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-02.jpg"
       },
       {
         "fileName": "slide-03.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-03.jpg",
-        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-03.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-03.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-03.jpg",
+        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-03.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-03.jpg"
       },
       {
         "fileName": "slide-04.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-04.jpg",
-        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-04.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-04.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-04.jpg",
+        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-04.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-04.jpg"
       },
       {
         "fileName": "slide-05.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-05.jpg",
-        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-05.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-05.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-05.jpg",
+        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-05.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-05.jpg"
       },
       {
         "fileName": "slide-06.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-06.jpg",
-        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-06.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-06.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-06.jpg",
+        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-06.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-06.jpg"
       }
     ],
     "platforms": {
       "facebook": {
-        "text": "⚠️ ALERTA PARA GESTORES E TI:\nVale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nToda empresa tradicional conhece o famoso \"Mapeamento de Rede (Unidade Z: ou M:)\" rodando em um servidor físico trancado em uma sala com ar-condicionado ligado 24 horas por dia. O curioso é que milhares dessas empresas já pagam…\n\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n💬 Na sua empresa, esse tema já está resolvido? Conta pra gente nos comentários! (Guia completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
-        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive"
+        "text": "⚠️ ALERTA PARA GESTORES E TI:\nMicrosoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?\n\nO erro mais comum — e mais caro — na hora de contratar o Microsoft 365 é achar que toda a empresa precisa exatamente da mesma licença. Se você tem 40 colaboradores, comprar 40 licenças idênticas quase sempre significa pagar por…\n\n▸ Entenda os 3 degraus da linha Microsoft 365 Business\n▸ Comparativo Técnico: O que muda na prática?\n▸ Como montar o \"Mix Inteligente\" por departamento\n▸ Quer montar o mix ideal entre Basic, Standard e Premium para sua…\n\n💬 Na sua empresa, esse tema já está resolvido? Conta pra gente nos comentários! (Guia completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
+        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher"
       },
       "instagram": {
-        "caption": "⚠️ ALERTA PARA GESTORES E TI: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nDeslize o carrossel 👉 e veja os pontos essenciais:\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
+        "caption": "⚠️ ALERTA PARA GESTORES E TI: Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?\n\nDeslize o carrossel 👉 e veja os pontos essenciais:\n▸ Entenda os 3 degraus da linha Microsoft 365 Business\n▸ Comparativo Técnico: O que muda na prática?\n▸ Como montar o \"Mix Inteligente\" por departamento\n▸ Quer montar o mix ideal entre Basic, Standard e Premium para sua…\n\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
       },
       "linkedin": {
-        "text": "⚠️ ALERTA PARA GESTORES E TI: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nManutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão substituindo o servidor físico pela nuvem já inclusa no Microsoft 365.\n\nNo carrossel de hoje, resumimos o essencial:\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n👇 Como sua empresa lida com isso hoje? Comente abaixo!\n🔗 Link do artigo completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
-        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive"
+        "text": "⚠️ ALERTA PARA GESTORES E TI: Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?\n\nVocê não precisa comprar o mesmo plano para todos os funcionários. Descubra a diferença prática entre Business Basic, Standard e Premium e aprenda a montar o mix perfeito.\n\nNo carrossel de hoje, resumimos o essencial:\n▸ Entenda os 3 degraus da linha Microsoft 365 Business\n▸ Comparativo Técnico: O que muda na prática?\n▸ Como montar o \"Mix Inteligente\" por departamento\n▸ Quer montar o mix ideal entre Basic, Standard e Premium para sua…\n\n👇 Como sua empresa lida com isso hoje? Comente abaixo!\n🔗 Link do artigo completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
+        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher"
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:10.131Z"
+    "createdAt": "2026-11-30T23:49:31.141Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-02-afternoon-mito-vs-verdade-copilot-va",
@@ -527,7 +552,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:11.109Z"
+    "createdAt": "2026-11-30T23:49:11.109Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\mito-vs-verdade-copilot-vaza-dados\\reel.mp4",
+      "sizeKB": 278,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/mito-vs-verdade-copilot-vaza-dados/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\mito-vs-verdade-copilot-vaza-dados\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/mito-vs-verdade-copilot-vaza-dados/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-03-morning-cancelei-minha-licenca-mic",
@@ -629,7 +667,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:11.905Z"
+    "createdAt": "2026-11-30T23:49:11.905Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-03-afternoon-checklist-seguranca-mfa-60",
@@ -731,109 +775,128 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:13.226Z"
+    "createdAt": "2026-11-30T23:49:13.226Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\checklist-seguranca-mfa-60-segundos\\reel.mp4",
+      "sizeKB": 294,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/checklist-seguranca-mfa-60-segundos/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\checklist-seguranca-mfa-60-segundos\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/checklist-seguranca-mfa-60-segundos/story.jpg"
+    }
   },
   {
-    "id": "post-2026-12-04-morning-como-comprar-microsoft-365",
-    "slug": "como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal",
+    "id": "post-2026-12-01-morning-a-microsoft-faz-backup-dos",
+    "slug": "a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
     "scheduledDate": "2026-12-04",
     "slot": "morning",
     "sourceType": "site_article",
     "status": "scheduled",
-    "sourceUrl": "https://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal",
-    "title": "Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)",
+    "sourceUrl": "https://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem",
+    "title": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo",
     "category": "Segurança & Risco",
     "tone": "alerta",
     "viralScore": 95,
     "slides": [
       {
         "type": "cover",
-        "heading": "Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal…",
-        "body": "Cansado de estourar o limite do cartão de crédito corporativo ou lidar com faturas sem padrão fiscal brasileiro? Entenda…"
+        "heading": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez…",
+        "body": "Estar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos…"
       },
       {
         "type": "content",
-        "heading": "Por que comprar no Cartão Direto atrapalha o Financeiro e a…",
-        "body": "À medida que a equipe cresce para 20, 50 ou 100 licenças, a renovação consome parte relevante do limite do cartão corporativo.",
-        "takeaway": "Na compra direta, o valor anunciado na vitrine frequentemente exibe o…"
+        "heading": "O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?",
+        "body": "Nos termos oficiais de serviço de qualquer nuvem (Microsoft, AWS ou Google), as responsabilidades são divididas em duas partes:",
+        "takeaway": "Garantir que os datacenters nunca parem, replicar dados entre servidores…"
       },
       {
         "type": "content",
-        "heading": "Como funciona a compra oficial via Boleto B2B (28 dias) na M365…",
-        "body": "Como Canal Autorizado Microsoft CSP (Imperium I.T), nós conectamos o CNPJ da sua empresa diretamente à cadeia oficial de distribuição Microsoft no Brasil. O processo é 100% digital e transparente:",
-        "takeaway": "1Escolha transparente no Catálogo: Você seleciona os produtos e…"
-      },
-      {
-        "type": "content",
-        "heading": "Já tenho licenças no cartão direto da Microsoft. Posso mudar para…",
-        "body": "Cansado de estourar o limite do cartão de crédito corporativo ou lidar com faturas sem padrão fiscal brasileiro? Entenda como funciona o faturamento B2B oficial via distribuidor Microsoft no Brasil.",
+        "heading": "Por quanto tempo a Microsoft guarda um item apagado por padrão?",
+        "body": "Se nenhuma política adicional for configurada no seu Tenant pelo seu time de suporte, estes são os prazos padrões antes da exclusão definitiva e irreversível:",
         "takeaway": "Dica prática para proteger dados e otimizar custos na empresa."
       },
       {
         "type": "content",
-        "heading": "Liberte o cartão de crédito da sua empresa e passe a faturar no…",
-        "body": "Monte seu pedido diretamente em nosso catálogo online ou fale com nossa equipe para migrar seu faturamento atual.",
+        "heading": "Como blindar sua empresa sem gastar fortunas?",
+        "body": "2Processo correto de desligamento: Nunca exclua o usuário de quem saiu; converta em Caixa Compartilhada e mova os arquivos do OneDrive para o gestor.",
+        "takeaway": "3Microsoft 365 Backup / Soluções de Backup Dedicado: Para empresas que…"
+      },
+      {
+        "type": "content",
+        "heading": "Sua empresa já está com as Políticas de Retenção ativadas no…",
+        "body": "Fale com nossos especialistas para revisar a segurança do seu Tenant e evitar que dados críticos sejam apagados.",
         "takeaway": "Dica prática para proteger dados e otimizar custos na empresa."
       },
       {
         "type": "cta",
         "heading": "Sua empresa já está protegida contra esse risco?",
-        "body": "Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)"
+        "body": "A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo"
       }
     ],
     "media": [
       {
         "fileName": "slide-01.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-01.jpg",
-        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-01.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-01.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-01.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-01.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-01.jpg"
       },
       {
         "fileName": "slide-02.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-02.jpg",
-        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-02.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-02.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-02.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-02.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-02.jpg"
       },
       {
         "fileName": "slide-03.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-03.jpg",
-        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-03.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-03.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-03.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-03.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-03.jpg"
       },
       {
         "fileName": "slide-04.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-04.jpg",
-        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-04.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-04.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-04.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-04.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-04.jpg"
       },
       {
         "fileName": "slide-05.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-05.jpg",
-        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-05.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-05.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-05.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-05.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-05.jpg"
       },
       {
         "fileName": "slide-06.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-06.jpg",
-        "relativePath": "media/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-06.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/slide-06.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\slide-06.jpg",
+        "relativePath": "media/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-06.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/slide-06.jpg"
       }
     ],
     "platforms": {
       "facebook": {
-        "text": "⚠️ ALERTA PARA GESTORES E TI:\nComo comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)\n\nPara o setor financeiro e de compras de uma empresa brasileira, poucas coisas dão mais trabalho do que gerenciar assinaturas de software presas no cartão de crédito de um sócio ou diretor. Quando o cartão vence, é clonado ou…\n\n▸ Por que comprar no Cartão Direto atrapalha o Financeiro e a…\n▸ Como funciona a compra oficial via Boleto B2B (28 dias) na M365…\n▸ Já tenho licenças no cartão direto da Microsoft. Posso mudar para…\n▸ Liberte o cartão de crédito da sua empresa e passe a faturar no…\n\n💬 Na sua empresa, esse tema já está resolvido? Conta pra gente nos comentários! (Guia completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
-        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal"
+        "text": "⚠️ ALERTA PARA GESTORES E TI:\nA Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nSe você perguntar a dez empresários se a empresa deles possui backup dos e-mails e documentos, nove responderão com tranquilidade: \"Não preciso me preocupar com isso, está tudo na nuvem da Microsoft\". Essa meia-verdade é uma das…\n\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no…\n\n💬 Na sua empresa, esse tema já está resolvido? Conta pra gente nos comentários! (Guia completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
+        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem"
       },
       "instagram": {
-        "caption": "⚠️ ALERTA PARA GESTORES E TI: Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)\n\nDeslize o carrossel 👉 e veja os pontos essenciais:\n▸ Por que comprar no Cartão Direto atrapalha o Financeiro e a…\n▸ Como funciona a compra oficial via Boleto B2B (28 dias) na M365…\n▸ Já tenho licenças no cartão direto da Microsoft. Posso mudar para…\n▸ Liberte o cartão de crédito da sua empresa e passe a faturar no…\n\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
+        "caption": "⚠️ ALERTA PARA GESTORES E TI: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nDeslize o carrossel 👉 e veja os pontos essenciais:\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no…\n\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
       },
       "linkedin": {
-        "text": "⚠️ ALERTA PARA GESTORES E TI: Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)\n\nCansado de estourar o limite do cartão de crédito corporativo ou lidar com faturas sem padrão fiscal brasileiro? Entenda como funciona o faturamento B2B oficial via distribuidor Microsoft no Brasil.\n\nNo carrossel de hoje, resumimos o essencial:\n▸ Por que comprar no Cartão Direto atrapalha o Financeiro e a…\n▸ Como funciona a compra oficial via Boleto B2B (28 dias) na M365…\n▸ Já tenho licenças no cartão direto da Microsoft. Posso mudar para…\n▸ Liberte o cartão de crédito da sua empresa e passe a faturar no…\n\n👇 Como sua empresa lida com isso hoje? Comente abaixo!\n🔗 Link do artigo completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
-        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal"
+        "text": "⚠️ ALERTA PARA GESTORES E TI: A Microsoft faz backup dos seus arquivos e e-mails? O mito da nuvem que já fez empresas perderem tudo\n\nEstar na nuvem não significa ter backup eterno. Entenda o Modelo de Responsabilidade Compartilhada da Microsoft, os prazos da lixeira e como configurar retenção e proteção contra exclusão maliciosa.\n\nNo carrossel de hoje, resumimos o essencial:\n▸ O que é o \"Modelo de Responsabilidade Compartilhada\" da Microsoft?\n▸ Por quanto tempo a Microsoft guarda um item apagado por padrão?\n▸ Como blindar sua empresa sem gastar fortunas?\n▸ Sua empresa já está com as Políticas de Retenção ativadas no…\n\n👇 Como sua empresa lida com isso hoje? Comente abaixo!\n🔗 Link do artigo completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
+        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem"
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:14.208Z"
+    "createdAt": "2026-11-30T23:49:07.896Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/a-microsoft-faz-backup-dos-seus-arquivos-e-emails-mito-da-nuvem/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-04-afternoon-teams-4-recursos-escondido",
@@ -935,7 +998,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:15.905Z"
+    "createdAt": "2026-11-30T23:49:15.905Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\teams-4-recursos-escondidos-reunioes\\reel.mp4",
+      "sizeKB": 280,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/teams-4-recursos-escondidos-reunioes/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\teams-4-recursos-escondidos-reunioes\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/teams-4-recursos-escondidos-reunioes/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-05-morning-como-uma-empresa-de-suport",
@@ -1037,7 +1113,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:16.860Z"
+    "createdAt": "2026-11-30T23:49:16.860Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-uma-empresa-de-suporte-pode-ajudar-com-licencas-microsoft-365\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-uma-empresa-de-suporte-pode-ajudar-com-licencas-microsoft-365/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-05-afternoon-outlook-metodo-caixa-entra",
@@ -1139,7 +1221,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:17.817Z"
+    "createdAt": "2026-11-30T23:49:17.817Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\outlook-metodo-caixa-entrada-zero\\reel.mp4",
+      "sizeKB": 291,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/outlook-metodo-caixa-entrada-zero/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\outlook-metodo-caixa-entrada-zero\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/outlook-metodo-caixa-entrada-zero/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-06-morning-desligar-funcionario-dados",
@@ -1229,7 +1324,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:18.768Z"
+    "createdAt": "2026-11-30T23:49:18.768Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\desligar-funcionario-dados-criticos-protocolo-30-segundos-microsoft-365\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/desligar-funcionario-dados-criticos-protocolo-30-segundos-microsoft-365/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-06-afternoon-polemica-reuniao-poderia-s",
@@ -1331,7 +1432,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:19.628Z"
+    "createdAt": "2026-11-30T23:49:19.628Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\polemica-reuniao-poderia-ser-email\\reel.mp4",
+      "sizeKB": 286,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/polemica-reuniao-poderia-ser-email/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\polemica-reuniao-poderia-ser-email\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/polemica-reuniao-poderia-ser-email/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-07-morning-email-empresa-caindo-no-sp",
@@ -1433,7 +1547,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:20.490Z"
+    "createdAt": "2026-11-30T23:49:20.490Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\email-empresa-caindo-no-spam-quando-mudar-para-exchange-online\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/email-empresa-caindo-no-spam-quando-mudar-para-exchange-online/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-07-afternoon-onedrive-vs-sharepoint-exp",
@@ -1523,7 +1643,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:21.496Z"
+    "createdAt": "2026-11-30T23:49:21.496Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\onedrive-vs-sharepoint-explicacao-simples\\reel.mp4",
+      "sizeKB": 270,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/onedrive-vs-sharepoint-explicacao-simples/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\onedrive-vs-sharepoint-explicacao-simples\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/onedrive-vs-sharepoint-explicacao-simples/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-08-morning-emails-falsos-usando-nome-",
@@ -1625,7 +1758,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:22.410Z"
+    "createdAt": "2026-11-30T23:49:22.410Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\emails-falsos-usando-nome-da-empresa-blindar-dominio-spf-dkim-dmarc\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/emails-falsos-usando-nome-da-empresa-blindar-dominio-spf-dkim-dmarc/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-08-afternoon-golpe-boleto-falso-spf-dki",
@@ -1715,7 +1854,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:23.338Z"
+    "createdAt": "2026-11-30T23:49:23.338Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\golpe-boleto-falso-spf-dkim-dmarc\\reel.mp4",
+      "sizeKB": 264,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/golpe-boleto-falso-spf-dkim-dmarc/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\golpe-boleto-falso-spf-dkim-dmarc\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/golpe-boleto-falso-spf-dkim-dmarc/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-09-morning-excel-do-microsoft-365-5-r",
@@ -1805,7 +1957,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:24.064Z"
+    "createdAt": "2026-11-30T23:49:24.064Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\excel-do-microsoft-365-5-recursos-exclusivos-que-economizam-horas-financeiro\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/excel-do-microsoft-365-5-recursos-exclusivos-que-economizam-horas-financeiro/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-09-afternoon-4-prompts-copilot-diretore",
@@ -1907,7 +2065,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:24.852Z"
+    "createdAt": "2026-11-30T23:49:24.852Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\4-prompts-copilot-diretores-gestores\\reel.mp4",
+      "sizeKB": 286,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/4-prompts-copilot-diretores-gestores/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\4-prompts-copilot-diretores-gestores\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/4-prompts-copilot-diretores-gestores/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-10-morning-funcionarios-colando-contr",
@@ -1997,7 +2168,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:25.988Z"
+    "createdAt": "2026-11-30T23:49:25.988Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\funcionarios-colando-contratos-planilhas-chatgpt-gratuito-risco-vazamento-empresa\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/funcionarios-colando-contratos-planilhas-chatgpt-gratuito-risco-vazamento-empresa/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-10-afternoon-adeus-planilha-final-v3-of",
@@ -2087,7 +2264,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:26.871Z"
+    "createdAt": "2026-11-30T23:49:26.871Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\adeus-planilha-final-v3-oficial\\reel.mp4",
+      "sizeKB": 266,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/adeus-planilha-final-v3-oficial/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\adeus-planilha-final-v3-oficial\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/adeus-planilha-final-v3-oficial/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-11-morning-licenca-compartilhada-ou-p",
@@ -2189,7 +2379,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:27.578Z"
+    "createdAt": "2026-11-30T23:49:27.578Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\licenca-compartilhada-ou-pirata-microsoft-365-riscos-juridicos-seguranca\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/licenca-compartilhada-ou-pirata-microsoft-365-riscos-juridicos-seguranca/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-11-afternoon-ransomware-primeiros-3-min",
@@ -2279,7 +2475,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:28.665Z"
+    "createdAt": "2026-11-30T23:49:28.665Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\ransomware-primeiros-3-minutos\\reel.mp4",
+      "sizeKB": 276,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/ransomware-primeiros-3-minutos/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\ransomware-primeiros-3-minutos\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/ransomware-primeiros-3-minutos/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-12-morning-limite-300-licencas-micros",
@@ -2369,7 +2578,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:29.527Z"
+    "createdAt": "2026-11-30T23:49:29.527Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\limite-300-licencas-microsoft-365-business-segredo-que-economiza\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/limite-300-licencas-microsoft-365-business-segredo-que-economiza/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-12-afternoon-windows-11-5-atalhos-profi",
@@ -2471,109 +2686,128 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:30.303Z"
+    "createdAt": "2026-11-30T23:49:30.303Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\windows-11-5-atalhos-profissionais\\reel.mp4",
+      "sizeKB": 285,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/windows-11-5-atalhos-profissionais/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\windows-11-5-atalhos-profissionais\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/windows-11-5-atalhos-profissionais/story.jpg"
+    }
   },
   {
-    "id": "post-2026-12-13-morning-microsoft-365-business-bas",
-    "slug": "microsoft-365-business-basic-standard-ou-premium-qual-escolher",
+    "id": "post-2026-12-02-morning-aposentar-servidor-de-arqu",
+    "slug": "aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
     "scheduledDate": "2026-12-13",
     "slot": "morning",
     "sourceType": "site_article",
     "status": "scheduled",
-    "sourceUrl": "https://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher",
-    "title": "Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?",
+    "sourceUrl": "https://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive",
+    "title": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?",
     "category": "Segurança & Risco",
     "tone": "alerta",
     "viralScore": 95,
     "slides": [
       {
         "type": "cover",
-        "heading": "Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor…",
-        "body": "Você não precisa comprar o mesmo plano para todos os funcionários. Descubra a diferença prática entre Business Basic,…"
+        "heading": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para…",
+        "body": "Manutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão…"
       },
       {
         "type": "content",
-        "heading": "Entenda os 3 degraus da linha Microsoft 365 Business",
-        "body": "Entrega e-mail profissional Exchange (50 GB), Microsoft Teams, SharePoint, OneDrive (1 TB) e versões Web e Mobile do Word, Excel e PowerPoint. Não inclui o Office instalável no PC.",
-        "takeaway": "Inclui tudo do Basic + os aplicativos Desktop completos instaláveis (Word,…"
+        "heading": "Os 4 custos invisíveis de manter um Servidor de Arquivos Físico",
+        "body": "Servidores físicos exigem troca de HDs, nobreaks, licenças de Windows Server/CALs, refrigeração contínua e manutenção preventiva cara.",
+        "takeaway": "Para um diretor ou vendedor abrir uma planilha fora da empresa, ele…"
       },
       {
         "type": "content",
-        "heading": "Comparativo Técnico: O que muda na prática?",
-        "body": "Você não precisa comprar o mesmo plano para todos os funcionários. Descubra a diferença prática entre Business Basic, Standard e Premium e aprenda a montar o mix perfeito.",
+        "heading": "Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?",
+        "body": "Muita gente confunde os dois, mas a divisão correta dentro da empresa é muito simples:",
+        "takeaway": "1OneDrive for Business (Arquivos Individuais — 1 TB por usuário):…"
+      },
+      {
+        "type": "content",
+        "heading": "Histórico de 500 versões contra exclusão e ataques",
+        "body": "Segurança nativa: No SharePoint e OneDrive, se alguém apagar uma cláusula de contrato por engano ou se um vírus tentar alterar os arquivos, o administrador restaura a versão exata de minutos, dias…",
         "takeaway": "Dica prática para proteger dados e otimizar custos na empresa."
       },
       {
         "type": "content",
-        "heading": "Como montar o \"Mix Inteligente\" por departamento",
-        "body": "1Atendimento, Recepção, Operação de Campo e Estagiários → Business Basic: Precisam de e-mail corporativo, Teams e edição leve de planilhas no navegador.",
-        "takeaway": "2Administrativo, Comercial, Compras e Engenharia → Business Standard:…"
-      },
-      {
-        "type": "content",
-        "heading": "Quer montar o mix ideal entre Basic, Standard e Premium para sua…",
-        "body": "Nossos consultores ajudam você a combinar os planos no mesmo pedido com faturamento B2B via boleto.",
+        "heading": "Quer migrar seu servidor de arquivos local para o SharePoint com…",
+        "body": "Ajudamos sua empresa a licenciar o Microsoft 365 e estruturar suas bibliotecas departamentais na nuvem com total segurança.",
         "takeaway": "Dica prática para proteger dados e otimizar custos na empresa."
       },
       {
         "type": "cta",
         "heading": "Sua empresa já está protegida contra esse risco?",
-        "body": "Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?"
+        "body": "Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?"
       }
     ],
     "media": [
       {
         "fileName": "slide-01.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-01.jpg",
-        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-01.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-01.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-01.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-01.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-01.jpg"
       },
       {
         "fileName": "slide-02.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-02.jpg",
-        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-02.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-02.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-02.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-02.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-02.jpg"
       },
       {
         "fileName": "slide-03.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-03.jpg",
-        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-03.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-03.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-03.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-03.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-03.jpg"
       },
       {
         "fileName": "slide-04.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-04.jpg",
-        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-04.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-04.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-04.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-04.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-04.jpg"
       },
       {
         "fileName": "slide-05.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-05.jpg",
-        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-05.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-05.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-05.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-05.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-05.jpg"
       },
       {
         "fileName": "slide-06.jpg",
-        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\slide-06.jpg",
-        "relativePath": "media/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-06.jpg",
-        "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/slide-06.jpg"
+        "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\slide-06.jpg",
+        "relativePath": "media/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-06.jpg",
+        "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/slide-06.jpg"
       }
     ],
     "platforms": {
       "facebook": {
-        "text": "⚠️ ALERTA PARA GESTORES E TI:\nMicrosoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?\n\nO erro mais comum — e mais caro — na hora de contratar o Microsoft 365 é achar que toda a empresa precisa exatamente da mesma licença. Se você tem 40 colaboradores, comprar 40 licenças idênticas quase sempre significa pagar por…\n\n▸ Entenda os 3 degraus da linha Microsoft 365 Business\n▸ Comparativo Técnico: O que muda na prática?\n▸ Como montar o \"Mix Inteligente\" por departamento\n▸ Quer montar o mix ideal entre Basic, Standard e Premium para sua…\n\n💬 Na sua empresa, esse tema já está resolvido? Conta pra gente nos comentários! (Guia completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
-        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher"
+        "text": "⚠️ ALERTA PARA GESTORES E TI:\nVale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nToda empresa tradicional conhece o famoso \"Mapeamento de Rede (Unidade Z: ou M:)\" rodando em um servidor físico trancado em uma sala com ar-condicionado ligado 24 horas por dia. O curioso é que milhares dessas empresas já pagam…\n\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n💬 Na sua empresa, esse tema já está resolvido? Conta pra gente nos comentários! (Guia completo no 1º comentário 👇)\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas",
+        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive"
       },
       "instagram": {
-        "caption": "⚠️ ALERTA PARA GESTORES E TI: Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?\n\nDeslize o carrossel 👉 e veja os pontos essenciais:\n▸ Entenda os 3 degraus da linha Microsoft 365 Business\n▸ Comparativo Técnico: O que muda na prática?\n▸ Como montar o \"Mix Inteligente\" por departamento\n▸ Quer montar o mix ideal entre Basic, Standard e Premium para sua…\n\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
+        "caption": "⚠️ ALERTA PARA GESTORES E TI: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nDeslize o carrossel 👉 e veja os pontos essenciais:\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n📌 SALVE este post para revisar com sua TI ou financeiro.\n📤 ENVIE para um sócio ou gestor que precisa ver isso hoje!\n\n🔗 Guia completo no link da bio (@m365empresas) → microsoft365empresas.com.br\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao #Ciberseguranca #LGPD #Compliance"
       },
       "linkedin": {
-        "text": "⚠️ ALERTA PARA GESTORES E TI: Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?\n\nVocê não precisa comprar o mesmo plano para todos os funcionários. Descubra a diferença prática entre Business Basic, Standard e Premium e aprenda a montar o mix perfeito.\n\nNo carrossel de hoje, resumimos o essencial:\n▸ Entenda os 3 degraus da linha Microsoft 365 Business\n▸ Comparativo Técnico: O que muda na prática?\n▸ Como montar o \"Mix Inteligente\" por departamento\n▸ Quer montar o mix ideal entre Basic, Standard e Premium para sua…\n\n👇 Como sua empresa lida com isso hoje? Comente abaixo!\n🔗 Link do artigo completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
-        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher"
+        "text": "⚠️ ALERTA PARA GESTORES E TI: Vale a pena aposentar o Servidor de Arquivos local e migrar as pastas da empresa para o SharePoint e OneDrive?\n\nManutenção cara, conta de energia, VPN que trava no trabalho híbrido e risco de ransomware: veja como empresas estão substituindo o servidor físico pela nuvem já inclusa no Microsoft 365.\n\nNo carrossel de hoje, resumimos o essencial:\n▸ Os 4 custos invisíveis de manter um Servidor de Arquivos Físico\n▸ Qual é a diferença entre OneDrive e SharePoint (e como usar juntos)?\n▸ Histórico de 500 versões contra exclusão e ataques\n▸ Quer migrar seu servidor de arquivos local para o SharePoint com…\n\n👇 Como sua empresa lida com isso hoje? Comente abaixo!\n🔗 Link do artigo completo no 1º comentário.\n\n#Microsoft365 #M365Empresas #GestaoDeTI #Empresas #SegurancaDaInformacao",
+        "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive"
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:31.141Z"
+    "createdAt": "2026-11-30T23:49:10.131Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/aposentar-servidor-de-arquivos-local-migrar-sharepoint-onedrive/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-13-afternoon-quanto-custa-1-hora-empres",
@@ -2663,7 +2897,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:32.354Z"
+    "createdAt": "2026-11-30T23:49:32.354Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\quanto-custa-1-hora-empresa-parada\\reel.mp4",
+      "sizeKB": 275,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/quanto-custa-1-hora-empresa-parada/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\quanto-custa-1-hora-empresa-parada\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/quanto-custa-1-hora-empresa-parada/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-14-morning-microsoft-365-copilot-busi",
@@ -2765,7 +3012,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:33.116Z"
+    "createdAt": "2026-11-30T23:49:33.116Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-copilot-business-como-aumenta-produtividade-na-pratica\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-copilot-business-como-aumenta-produtividade-na-pratica/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-14-afternoon-4-sinais-desperdicio-licen",
@@ -2867,7 +3120,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:34.133Z"
+    "createdAt": "2026-11-30T23:49:34.133Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\4-sinais-desperdicio-licencas-nuvem\\reel.mp4",
+      "sizeKB": 302,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/4-sinais-desperdicio-licencas-nuvem/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\4-sinais-desperdicio-licencas-nuvem\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/4-sinais-desperdicio-licencas-nuvem/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-15-morning-microsoft-365-copilot-vale",
@@ -2969,7 +3235,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:35.210Z"
+    "createdAt": "2026-11-30T23:49:35.210Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-copilot-vale-a-pena-para-quem-funciona\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-copilot-vale-a-pena-para-quem-funciona/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-15-afternoon-power-bi-vs-excel-quando-m",
@@ -3059,7 +3331,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:36.204Z"
+    "createdAt": "2026-11-30T23:49:36.204Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\power-bi-vs-excel-quando-migrar\\reel.mp4",
+      "sizeKB": 266,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/power-bi-vs-excel-quando-migrar/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\power-bi-vs-excel-quando-migrar\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/power-bi-vs-excel-quando-migrar/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-16-morning-microsoft-365-e7-o-que-e-o",
@@ -3161,7 +3446,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:37.035Z"
+    "createdAt": "2026-11-30T23:49:37.035Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-e7-o-que-e-o-novo-plano-substitui-e5\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-e7-o-que-e-o-novo-plano-substitui-e5/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-16-afternoon-microsoft-loop-o-notion-da",
@@ -3251,7 +3542,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:38.111Z"
+    "createdAt": "2026-11-30T23:49:38.111Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-loop-o-notion-da-microsoft\\reel.mp4",
+      "sizeKB": 273,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-loop-o-notion-da-microsoft/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-loop-o-notion-da-microsoft\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-loop-o-notion-da-microsoft/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-17-morning-microsoft-365-para-ong-e-e",
@@ -3353,7 +3657,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:38.999Z"
+    "createdAt": "2026-11-30T23:49:38.999Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-para-ong-e-educacao-quem-tem-direito-como-solicitar\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-para-ong-e-educacao-quem-tem-direito-como-solicitar/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-17-afternoon-lgpd-na-pratica-4-erros-pm",
@@ -3455,7 +3765,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:39.872Z"
+    "createdAt": "2026-11-30T23:49:39.872Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\lgpd-na-pratica-4-erros-pmes\\reel.mp4",
+      "sizeKB": 300,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/lgpd-na-pratica-4-erros-pmes/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\lgpd-na-pratica-4-erros-pmes\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/lgpd-na-pratica-4-erros-pmes/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-18-morning-microsoft-365-vitalicio-ex",
@@ -3557,7 +3880,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:40.705Z"
+    "createdAt": "2026-11-30T23:49:40.705Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-vitalicio-existe-perigos-licenca-barata\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-vitalicio-existe-perigos-licenca-barata/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-18-afternoon-home-office-seguro-4-trava",
@@ -3659,7 +3988,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:41.762Z"
+    "createdAt": "2026-11-30T23:49:41.762Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\home-office-seguro-4-travas-notebook\\reel.mp4",
+      "sizeKB": 299,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/home-office-seguro-4-travas-notebook/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\home-office-seguro-4-travas-notebook\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/home-office-seguro-4-travas-notebook/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-19-morning-notebook-corporativo-rouba",
@@ -3761,7 +4103,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:42.666Z"
+    "createdAt": "2026-11-30T23:49:42.666Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\notebook-corporativo-roubado-como-apagar-dados-distancia-intune-bitlocker\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/notebook-corporativo-roubado-como-apagar-dados-distancia-intune-bitlocker/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-19-afternoon-como-organizar-pastas-empr",
@@ -3851,7 +4199,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:43.629Z"
+    "createdAt": "2026-11-30T23:49:43.629Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-organizar-pastas-empresa-sharepoint\\reel.mp4",
+      "sizeKB": 277,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-organizar-pastas-empresa-sharepoint/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-organizar-pastas-empresa-sharepoint\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-organizar-pastas-empresa-sharepoint/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-20-morning-notebooks-com-windows-home",
@@ -3941,7 +4302,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:44.466Z"
+    "createdAt": "2026-11-30T23:49:44.466Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\notebooks-com-windows-home-na-empresa-por-que-mudar-para-windows-11-pro-ggwa\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/notebooks-com-windows-home-na-empresa-por-que-mudar-para-windows-11-pro-ggwa/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-20-afternoon-chatgpt-gratis-vs-copilot-",
@@ -4031,7 +4398,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:45.513Z"
+    "createdAt": "2026-11-30T23:49:45.513Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\chatgpt-gratis-vs-copilot-comparativo\\reel.mp4",
+      "sizeKB": 262,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/chatgpt-gratis-vs-copilot-comparativo/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\chatgpt-gratis-vs-copilot-comparativo\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/chatgpt-gratis-vs-copilot-comparativo/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-21-morning-novo-microsoft-planner-pro",
@@ -4121,7 +4501,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:46.366Z"
+    "createdAt": "2026-11-30T23:49:46.366Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\novo-microsoft-planner-project-plan-1-plan-3-ou-loop-qual-escolher\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/novo-microsoft-planner-project-plan-1-plan-3-ou-loop-qual-escolher/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-21-afternoon-dica-outlook-agendar-envio",
@@ -4211,7 +4597,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:47.342Z"
+    "createdAt": "2026-11-30T23:49:47.342Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\dica-outlook-agendar-envio-foco\\reel.mp4",
+      "sizeKB": 280,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/dica-outlook-agendar-envio-foco/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\dica-outlook-agendar-envio-foco\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/dica-outlook-agendar-envio-foco/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-22-morning-o-que-mudou-no-microsoft-3",
@@ -4313,7 +4712,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:48.418Z"
+    "createdAt": "2026-11-30T23:49:48.418Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\o-que-mudou-no-microsoft-365-em-2026-revisao-renovacao\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/o-que-mudou-no-microsoft-365-em-2026-revisao-renovacao/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-22-afternoon-auditoria-acessos-externos",
@@ -4403,7 +4808,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:49.484Z"
+    "createdAt": "2026-11-30T23:49:49.484Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\auditoria-acessos-externos-arquivos\\reel.mp4",
+      "sizeKB": 268,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/auditoria-acessos-externos-arquivos/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\auditoria-acessos-externos-arquivos\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/auditoria-acessos-externos-arquivos/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-23-morning-o-que-o-vazamento-do-gta-6",
@@ -4505,7 +4923,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:50.234Z"
+    "createdAt": "2026-11-30T23:49:50.234Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\o-que-o-vazamento-do-gta-6-ensina-sobre-seguranca-corporativa-microsoft-365\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/o-que-o-vazamento-do-gta-6-ensina-sobre-seguranca-corporativa-microsoft-365/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-23-afternoon-microsoft-forms-automatiza",
@@ -4595,7 +5019,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:51.262Z"
+    "createdAt": "2026-11-30T23:49:51.262Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-forms-automatizar-pedidos\\reel.mp4",
+      "sizeKB": 273,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-forms-automatizar-pedidos/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-forms-automatizar-pedidos\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-forms-automatizar-pedidos/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-24-morning-office-2024-ou-microsoft-3",
@@ -4697,7 +5134,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:52.160Z"
+    "createdAt": "2026-11-30T23:49:52.160Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\office-2024-ou-microsoft-365-diferenca-antes-de-comprar\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/office-2024-ou-microsoft-365-diferenca-antes-de-comprar/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-24-afternoon-5-perguntas-antes-renovar-",
@@ -4787,7 +5230,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:53.050Z"
+    "createdAt": "2026-11-30T23:49:53.050Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-perguntas-antes-renovar-m365-nce\\reel.mp4",
+      "sizeKB": 273,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-perguntas-antes-renovar-m365-nce/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\5-perguntas-antes-renovar-m365-nce\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/5-perguntas-antes-renovar-m365-nce/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-25-morning-pagando-licenca-microsoft-",
@@ -4889,7 +5345,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:53.763Z"
+    "createdAt": "2026-11-30T23:49:53.763Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\pagando-licenca-microsoft-365-funcionario-que-ja-saiu-auditoria-15-minutos\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/pagando-licenca-microsoft-365-funcionario-que-ja-saiu-auditoria-15-minutos/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-25-afternoon-excel-procx-adeus-procv",
@@ -4979,7 +5441,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:54.860Z"
+    "createdAt": "2026-11-30T23:49:54.860Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\excel-procx-adeus-procv\\reel.mp4",
+      "sizeKB": 264,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/excel-procx-adeus-procv/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\excel-procx-adeus-procv\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/excel-procx-adeus-procv/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-26-morning-perigo-whatsapp-pessoal-no",
@@ -5081,7 +5556,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:55.713Z"
+    "createdAt": "2026-11-30T23:49:55.713Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\perigo-whatsapp-pessoal-no-trabalho-como-evitar-com-microsoft-teams\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/perigo-whatsapp-pessoal-no-trabalho-como-evitar-com-microsoft-teams/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-26-afternoon-phishing-com-ia-4-sinais-a",
@@ -5171,7 +5652,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:56.644Z"
+    "createdAt": "2026-11-30T23:49:56.644Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\phishing-com-ia-4-sinais-alerta\\reel.mp4",
+      "sizeKB": 267,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/phishing-com-ia-4-sinais-alerta/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\phishing-com-ia-4-sinais-alerta\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/phishing-com-ia-4-sinais-alerta/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-27-morning-por-que-empresas-escolhem-",
@@ -5273,7 +5767,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:57.515Z"
+    "createdAt": "2026-11-30T23:49:57.515Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\por-que-empresas-escolhem-microsoft-365-e-nao-google-workspace\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/por-que-empresas-escolhem-microsoft-365-e-nao-google-workspace/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-27-afternoon-microsoft-bookings-calendl",
@@ -5363,7 +5863,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:58.727Z"
+    "createdAt": "2026-11-30T23:49:58.727Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-bookings-calendly-incluso\\reel.mp4",
+      "sizeKB": 269,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-bookings-calendly-incluso/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-bookings-calendly-incluso\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-bookings-calendly-incluso/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-28-morning-power-bi-gratuito-pro-ou-p",
@@ -5465,7 +5978,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:49:59.475Z"
+    "createdAt": "2026-11-30T23:49:59.475Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\power-bi-gratuito-pro-ou-premium-qual-licenca-escolher\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/power-bi-gratuito-pro-ou-premium-qual-licenca-escolher/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-28-afternoon-regra-3-2-1-backup-pmes",
@@ -5555,7 +6074,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:50:00.450Z"
+    "createdAt": "2026-11-30T23:50:00.450Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\regra-3-2-1-backup-pmes\\reel.mp4",
+      "sizeKB": 263,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/regra-3-2-1-backup-pmes/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\regra-3-2-1-backup-pmes\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/regra-3-2-1-backup-pmes/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-29-morning-sua-empresa-ainda-usa-wind",
@@ -5645,7 +6177,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:50:01.692Z"
+    "createdAt": "2026-11-30T23:50:01.692Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\sua-empresa-ainda-usa-windows-10-risco-fim-do-suporte-como-atualizar-windows-11-pro\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/sua-empresa-ainda-usa-windows-10-risco-fim-do-suporte-como-atualizar-windows-11-pro/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-29-afternoon-onboarding-novo-funcionari",
@@ -5735,7 +6273,20 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:50:02.493Z"
+    "createdAt": "2026-11-30T23:50:02.493Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\onboarding-novo-funcionario-checklist\\reel.mp4",
+      "sizeKB": 270,
+      "durationSeconds": 15,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/onboarding-novo-funcionario-checklist/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\onboarding-novo-funcionario-checklist\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/onboarding-novo-funcionario-checklist/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-30-morning-sua-empresa-pode-estar-em-",
@@ -5837,7 +6388,13 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:50:03.226Z"
+    "createdAt": "2026-11-30T23:50:03.226Z",
+    "instagramFormat": "carousel",
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\sua-empresa-pode-estar-em-um-tenant-que-nao-e-seu-como-descobrir\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/sua-empresa-pode-estar-em-um-tenant-que-nao-e-seu-como-descobrir/story.jpg"
+    }
   },
   {
     "id": "post-2026-12-30-afternoon-checklist-ti-gastar-menos-",
@@ -5939,6 +6496,19 @@
       }
     },
     "publishedResults": {},
-    "createdAt": "2026-11-30T23:50:04.207Z"
+    "createdAt": "2026-11-30T23:50:04.207Z",
+    "instagramFormat": "reel",
+    "reelMedia": {
+      "fileName": "reel.mp4",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\checklist-ti-gastar-menos-dormir-tranquilo\\reel.mp4",
+      "sizeKB": 295,
+      "durationSeconds": 18,
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/checklist-ti-gastar-menos-dormir-tranquilo/reel.mp4"
+    },
+    "storyMedia": {
+      "fileName": "story.jpg",
+      "localPath": "C:\\Rede Social MS365empresas\\data\\media\\checklist-ti-gastar-menos-dormir-tranquilo\\story.jpg",
+      "publicUrl": "https://felipeacross.github.io/m365-social-automation/checklist-ti-gastar-menos-dormir-tranquilo/story.jpg"
+    }
   }
 ]

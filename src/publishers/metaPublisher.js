@@ -88,16 +88,45 @@ export async function publishToFacebook(post, { dryRun = ENV.dryRun } = {}) {
   return { published: true, platform: 'facebook', postId: published.id };
 }
 
-async function waitInstagramContainerReady(containerId, maxAttempts = 12) {
+async function waitInstagramContainerReady(containerId, maxAttempts = 24, delayMs = 3000) {
   for (let i = 0; i < maxAttempts; i++) {
     const status = await metaRequest(containerId, { params: { fields: 'status_code' } });
     if (status.status_code === 'FINISHED') return true;
     if (status.status_code === 'ERROR') {
       throw new Error(`Container Instagram ${containerId} retornou status ERROR`);
     }
-    await new Promise((r) => setTimeout(r, 2500));
+    await new Promise((r) => setTimeout(r, delayMs));
   }
   return true;
+}
+
+export async function publishInstagramStoryByUrl(imageUrl, { dryRun = ENV.dryRun } = {}) {
+  if (!ENV.meta.accessToken || !ENV.meta.instagramAccountId) {
+    return { skipped: true, reason: 'META_ACCESS_TOKEN ou META_INSTAGRAM_ACCOUNT_ID não configurado' };
+  }
+  if (!imageUrl) {
+    return { skipped: true, reason: 'URL pública do Story não informada' };
+  }
+  if (dryRun) {
+    return { dryRun: true, format: 'STORIES', imageUrl };
+  }
+
+  const container = await metaRequest(`${ENV.meta.instagramAccountId}/media`, {
+    method: 'POST',
+    params: {
+      media_type: 'STORIES',
+      image_url: imageUrl,
+    },
+  });
+
+  await waitInstagramContainerReady(container.id, 12, 2000);
+
+  const published = await metaRequest(`${ENV.meta.instagramAccountId}/media_publish`, {
+    method: 'POST',
+    params: { creation_id: container.id },
+  });
+
+  return { published: true, format: 'STORIES', storyId: published.id };
 }
 
 export async function publishToInstagram(post, { dryRun = ENV.dryRun } = {}) {
@@ -105,9 +134,61 @@ export async function publishToInstagram(post, { dryRun = ENV.dryRun } = {}) {
     return { skipped: true, reason: 'META_ACCESS_TOKEN ou META_INSTAGRAM_ACCOUNT_ID não configurado' };
   }
 
+  const useReel = post.instagramFormat === 'reel';
+  const reelUrl =
+    post.reelMedia?.publicUrl ||
+    (useReel && BRAND.publicMediaBaseUrl ? `${BRAND.publicMediaBaseUrl}/${post.slug}/reel.mp4` : null);
+  const storyUrl =
+    post.storyMedia?.publicUrl ||
+    (BRAND.publicMediaBaseUrl ? `${BRAND.publicMediaBaseUrl}/${post.slug}/story.jpg` : null);
+
+  // Mode A: REEL MP4 (9:16 vertical video — maximum reach to non-followers!)
+  if (useReel && reelUrl) {
+    if (dryRun) {
+      return {
+        dryRun: true,
+        platform: 'instagram',
+        format: 'REELS',
+        videoUrl: reelUrl,
+        storyUrl,
+        preview: post.platforms.instagram.caption.slice(0, 120),
+      };
+    }
+
+    const reelContainer = await metaRequest(`${ENV.meta.instagramAccountId}/media`, {
+      method: 'POST',
+      params: {
+        media_type: 'REELS',
+        video_url: reelUrl,
+        caption: post.platforms.instagram.caption,
+        share_to_feed: 'true',
+      },
+    });
+
+    await waitInstagramContainerReady(reelContainer.id, 30, 3000);
+
+    const published = await metaRequest(`${ENV.meta.instagramAccountId}/media_publish`, {
+      method: 'POST',
+      params: { creation_id: reelContainer.id },
+    });
+
+    let storyResult = null;
+    if (storyUrl) {
+      try {
+        storyResult = await publishInstagramStoryByUrl(storyUrl, { dryRun: false });
+      } catch (err) {
+        storyResult = { error: err.message };
+      }
+    }
+
+    return { published: true, platform: 'instagram', format: 'REELS', postId: published.id, story: storyResult };
+  }
+
+  // Mode B: CAROUSEL (4:5 JPEG slides — maximum saves & shares!)
   const publicUrls = post.media
     .map((m) => m.publicUrl || (BRAND.publicMediaBaseUrl ? `${BRAND.publicMediaBaseUrl}/${post.slug}/${m.fileName}` : null))
     .filter(Boolean);
+
   if (publicUrls.length < 2) {
     if (dryRun) {
       return {
@@ -123,12 +204,13 @@ export async function publishToInstagram(post, { dryRun = ENV.dryRun } = {}) {
     return {
       dryRun: true,
       platform: 'instagram',
+      format: 'CAROUSEL',
       slideCount: publicUrls.length,
+      storyUrl,
       preview: post.platforms.instagram.caption.slice(0, 120),
     };
   }
 
-  // Step 1: Create child containers for each carousel slide
   const childIds = [];
   for (const imageUrl of publicUrls.slice(0, 10)) {
     const child = await metaRequest(`${ENV.meta.instagramAccountId}/media`, {
@@ -141,7 +223,6 @@ export async function publishToInstagram(post, { dryRun = ENV.dryRun } = {}) {
     childIds.push(child.id);
   }
 
-  // Step 2: Create parent CAROUSEL container
   const carousel = await metaRequest(`${ENV.meta.instagramAccountId}/media`, {
     method: 'POST',
     params: {
@@ -151,13 +232,21 @@ export async function publishToInstagram(post, { dryRun = ENV.dryRun } = {}) {
     },
   });
 
-  await waitInstagramContainerReady(carousel.id);
+  await waitInstagramContainerReady(carousel.id, 15, 2500);
 
-  // Step 3: Publish carousel
   const published = await metaRequest(`${ENV.meta.instagramAccountId}/media_publish`, {
     method: 'POST',
     params: { creation_id: carousel.id },
   });
 
-  return { published: true, platform: 'instagram', postId: published.id };
+  let storyResult = null;
+  if (storyUrl) {
+    try {
+      storyResult = await publishInstagramStoryByUrl(storyUrl, { dryRun: false });
+    } catch (err) {
+      storyResult = { error: err.message };
+    }
+  }
+
+  return { published: true, platform: 'instagram', format: 'CAROUSEL', postId: published.id, story: storyResult };
 }
