@@ -139,7 +139,7 @@
     "scheduledDate": "2026-12-01",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal",
     "title": "Como comprar Microsoft 365 para empresas no Boleto Bancário e com Nota Fiscal brasileira (sem depender de cartão)",
     "category": "Segurança & Risco",
@@ -232,14 +232,34 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "error": "ENOENT: no such file or directory, open 'C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-01.jpg'"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "CAROUSEL",
+        "postId": "18123639514972031",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "17958175212300272"
+        }
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:14.208Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-01T18:18:57.878Z"
   },
   {
     "id": "post-2026-12-01-afternoon-excel-5-atalhos-economizam",
