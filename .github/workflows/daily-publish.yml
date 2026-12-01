@@ -2,10 +2,10 @@ name: Publicação Automática (2x ao dia — M365 Empresas)
 
 on:
   schedule:
-    # 09:00 horário de Brasília (12:00 UTC) — Post da Manhã
-    - cron: '0 12 * * *'
-    # 17:00 horário de Brasília (20:00 UTC) — Post da Tarde (Viral/Criativo)
-    - cron: '0 20 * * *'
+    # 09:17 horário de Brasília (12:17 UTC) — Post da Manhã (minuto :17 evita fila do GitHub)
+    - cron: '17 12 * * *'
+    # 17:17 horário de Brasília (20:17 UTC) — Post da Tarde (Reel Viral/Criativo)
+    - cron: '17 20 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -50,7 +50,7 @@ jobs:
         run: |
           if [ -n "${{ github.event.inputs.slot }}" ]; then
             echo "slot=${{ github.event.inputs.slot }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "0 20 * * *" ]; then
+          elif [ "${{ github.event.schedule }}" = "17 20 * * *" ]; then
             echo "slot=afternoon" >> "$GITHUB_OUTPUT"
           else
             echo "slot=morning" >> "$GITHUB_OUTPUT"

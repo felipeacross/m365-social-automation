@@ -2,10 +2,10 @@ name: Monitoramento & Alertas de Interações (M365 Empresas)
 
 on:
   schedule:
-    # 3x ao dia (horário de Brasília): 12:30, 16:30 e 20:30 BRT
-    - cron: '30 15 * * *'
-    - cron: '30 19 * * *'
-    - cron: '30 23 * * *'
+    # 3x ao dia (horário de Brasília): 12:23, 16:23 e 20:23 BRT
+    - cron: '23 15 * * *'
+    - cron: '23 19 * * *'
+    - cron: '23 23 * * *'
   workflow_dispatch:
 
 permissions:
