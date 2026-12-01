@@ -234,7 +234,9 @@
     },
     "publishedResults": {
       "facebook": {
-        "error": "ENOENT: no such file or directory, open 'C:\\Rede Social MS365empresas\\data\\media\\como-comprar-microsoft-365-no-boleto-bancario-com-nota-fiscal\\slide-01.jpg'"
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122097793389570556"
       },
       "instagram": {
         "published": true,

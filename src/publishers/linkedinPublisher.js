@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
-import { ENV } from '../config.js';
+import path from 'node:path';
+import { ENV, MEDIA_DIR } from '../config.js';
 
 const LINKEDIN_VERSION = '202502';
 
@@ -58,7 +59,8 @@ export async function publishToLinkedIn(post, { dryRun = ENV.dryRun } = {}) {
   // Upload carousel images (multiImage supports 2..20 images)
   const imageUrns = [];
   for (const media of post.media.slice(0, 10)) {
-    const urn = await uploadImageToLinkedIn(authorUrn, media.localPath);
+    const filePath = path.join(MEDIA_DIR, post.slug, media.fileName);
+    const urn = await uploadImageToLinkedIn(authorUrn, filePath);
     imageUrns.push({ id: urn, altText: post.title.slice(0, 120) });
   }
 

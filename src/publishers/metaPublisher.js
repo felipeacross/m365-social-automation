@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
-import { BRAND, ENV } from '../config.js';
+import path from 'node:path';
+import { BRAND, ENV, MEDIA_DIR } from '../config.js';
 
 function graphUrl(endpoint) {
   return `https://graph.facebook.com/${ENV.meta.graphVersion}/${endpoint.replace(/^\//, '')}`;
@@ -48,7 +49,8 @@ export async function publishToFacebook(post, { dryRun = ENV.dryRun } = {}) {
   // Upload each local JPEG as an unpublished photo to build a clean multi-photo post
   const attachedMedia = [];
   for (const media of post.media.slice(0, 10)) {
-    const buffer = await fs.readFile(media.localPath);
+    const filePath = path.join(MEDIA_DIR, post.slug, media.fileName);
+    const buffer = await fs.readFile(filePath);
     const form = new FormData();
     form.append('published', 'false');
     form.append('source', new Blob([buffer], { type: 'image/jpeg' }), media.fileName);
