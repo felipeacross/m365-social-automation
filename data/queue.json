@@ -406,7 +406,7 @@
     "scheduledDate": "2026-12-02",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher",
     "title": "Microsoft 365 Business Basic, Standard ou Premium: qual plano escolher para cada setor da sua empresa?",
     "category": "Segurança & Risco",
@@ -499,14 +499,28 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/microsoft-365-business-basic-standard-ou-premium-qual-escolher"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122098273785570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (400): Only photo or video can be accepted as media type."
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:31.141Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-business-basic-standard-ou-premium-qual-escolher\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-business-basic-standard-ou-premium-qual-escolher/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-02T12:32:09.053Z"
   },
   {
     "id": "post-2026-12-02-afternoon-mito-vs-verdade-copilot-va",
