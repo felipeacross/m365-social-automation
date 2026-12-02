@@ -1,11 +1,7 @@
 name: Publicação Automática (2x ao dia — M365 Empresas)
 
 on:
-  schedule:
-    # 09:17 horário de Brasília (12:17 UTC) — Post da Manhã (minuto :17 evita fila do GitHub)
-    - cron: '17 12 * * *'
-    # 17:17 horário de Brasília (20:17 UTC) — Post da Tarde (Reel Viral/Criativo)
-    - cron: '17 20 * * *'
+  # Disparado pontualmente 2x/dia (09:00 e 17:00 BRT) pelo cron-job.org via workflow_dispatch
   workflow_dispatch:
     inputs:
       slot:
