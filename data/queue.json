@@ -506,7 +506,15 @@
         "postId": "1497167223474207_122098273785570556"
       },
       "instagram": {
-        "error": "Meta API erro (400): Only photo or video can be accepted as media type."
+        "published": true,
+        "platform": "instagram",
+        "format": "CAROUSEL",
+        "postId": "17918292057602626",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18117457379173285"
+        }
       },
       "linkedin": {
         "skipped": true,

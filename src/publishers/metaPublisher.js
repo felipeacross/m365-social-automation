@@ -6,27 +6,34 @@ function graphUrl(endpoint) {
   return `https://graph.facebook.com/${ENV.meta.graphVersion}/${endpoint.replace(/^\//, '')}`;
 }
 
-async function metaRequest(endpoint, { method = 'GET', params = {}, body = null, token = ENV.meta.accessToken } = {}) {
+async function metaRequest(endpoint, { method = 'GET', params = {}, body = null, token = ENV.meta.accessToken, retries = 2 } = {}) {
   const url = new URL(graphUrl(endpoint));
   url.searchParams.set('access_token', token);
   for (const [k, v] of Object.entries(params)) {
     if (v !== undefined && v !== null) url.searchParams.set(k, String(v));
   }
 
-  const init = { method };
-  if (body instanceof FormData) {
-    init.body = body;
-  } else if (body) {
-    init.headers = { 'Content-Type': 'application/json' };
-    init.body = JSON.stringify(body);
-  }
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    const init = { method };
+    if (body instanceof FormData) {
+      init.body = body;
+    } else if (body) {
+      init.headers = { 'Content-Type': 'application/json' };
+      init.body = JSON.stringify(body);
+    }
 
-  const res = await fetch(url, init);
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok || data.error) {
-    throw new Error(`Meta API erro (${res.status}): ${data?.error?.message || JSON.stringify(data)}`);
+    const res = await fetch(url, init);
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && !data.error) return data;
+
+    const msg = data?.error?.message || JSON.stringify(data);
+    const isTransient = res.status >= 500 || /Only photo or video|media download|timeout|temporarily/i.test(msg);
+    if (attempt < retries && isTransient && !(body instanceof FormData)) {
+      await new Promise((r) => setTimeout(r, 3000 * (attempt + 1)));
+      continue;
+    }
+    throw new Error(`Meta API erro (${res.status}): ${msg}`);
   }
-  return data;
 }
 
 async function resolveFacebookPageToken() {
