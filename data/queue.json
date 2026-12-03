@@ -661,7 +661,7 @@
     "scheduledDate": "2026-12-03",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce",
     "title": "Cancelei minha licença Microsoft 365 e continuei sendo cobrado: entenda como funciona o NCE",
     "category": "Segurança & Risco",
@@ -754,14 +754,36 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122099052801570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "CAROUSEL",
+        "postId": "18399082801224613",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18077781932779447"
+        }
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:11.905Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/cancelei-minha-licenca-microsoft-365-e-continuei-sendo-cobrado-entenda-nce/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-03T12:01:36.568Z"
   },
   {
     "id": "post-2026-12-03-afternoon-checklist-seguranca-mfa-60",
