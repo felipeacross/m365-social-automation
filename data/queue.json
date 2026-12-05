@@ -1325,7 +1325,7 @@
     "scheduledDate": "2026-12-05",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "Caixa de Entrada Zero no Outlook: 4 regras simples para nunca mais perder e-mails",
     "category": "Produtividade & Outlook",
@@ -1418,7 +1418,28 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122101027797570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "18084171764382909",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18137512495664414"
+        }
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:17.817Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -1432,7 +1453,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\outlook-metodo-caixa-entrada-zero\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/outlook-metodo-caixa-entrada-zero/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-05T20:02:10.488Z"
   },
   {
     "id": "post-2026-12-06-morning-desligar-funcionario-dados",
