@@ -1195,7 +1195,7 @@
     "scheduledDate": "2026-12-05",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/como-uma-empresa-de-suporte-pode-ajudar-com-licencas-microsoft-365",
     "title": "Como uma empresa de suporte pode ajudar com suas licenças Microsoft 365? Muito além de vender licença",
     "category": "Segurança & Risco",
@@ -1288,14 +1288,36 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/como-uma-empresa-de-suporte-pode-ajudar-com-licencas-microsoft-365"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122100703521570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "CAROUSEL",
+        "postId": "18057370919811942",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "17916795747481065"
+        }
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:16.860Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\como-uma-empresa-de-suporte-pode-ajudar-com-licencas-microsoft-365\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/como-uma-empresa-de-suporte-pode-ajudar-com-licencas-microsoft-365/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-05T12:01:40.712Z"
   },
   {
     "id": "post-2026-12-05-afternoon-outlook-metodo-caixa-entra",
