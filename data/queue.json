@@ -1580,7 +1580,7 @@
     "scheduledDate": "2026-12-06",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "Polêmica no escritório: 4 sinais de que aquela reunião deveria ser uma mensagem no Teams",
     "category": "Cultura & Gestão",
@@ -1673,7 +1673,28 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122102094867570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "18131163313882638",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18124030552979370"
+        }
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:19.628Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -1687,7 +1708,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\polemica-reuniao-poderia-ser-email\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/polemica-reuniao-poderia-ser-email/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-06T20:02:25.954Z"
   },
   {
     "id": "post-2026-12-07-morning-email-empresa-caindo-no-sp",
