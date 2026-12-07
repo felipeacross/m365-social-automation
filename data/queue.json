@@ -1717,7 +1717,7 @@
     "scheduledDate": "2026-12-07",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/email-empresa-caindo-no-spam-quando-mudar-para-exchange-online",
     "title": "E-mail da sua empresa caindo no Spam ou travando no Outlook? Quando sair do Webmail comum para o Exchange Online",
     "category": "Segurança & Risco",
@@ -1810,14 +1810,36 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/email-empresa-caindo-no-spam-quando-mudar-para-exchange-online"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122102688657570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "CAROUSEL",
+        "postId": "17932174737439941",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18132012208887127"
+        }
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:20.490Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\email-empresa-caindo-no-spam-quando-mudar-para-exchange-online\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/email-empresa-caindo-no-spam-quando-mudar-para-exchange-online/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-07T12:01:33.405Z"
   },
   {
     "id": "post-2026-12-07-afternoon-onedrive-vs-sharepoint-exp",
