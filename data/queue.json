@@ -1972,7 +1972,7 @@
     "scheduledDate": "2026-12-08",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/emails-falsos-usando-nome-da-empresa-blindar-dominio-spf-dkim-dmarc",
     "title": "Estão enviando e-mails falsos usando o nome da sua empresa? Como blindar seu domínio no Microsoft 365 com SPF, DKIM e DMARC",
     "category": "Segurança & Risco",
@@ -2065,14 +2065,36 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/emails-falsos-usando-nome-da-empresa-blindar-dominio-spf-dkim-dmarc"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122103629487570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "CAROUSEL",
+        "postId": "17983294181918354",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18085380065347683"
+        }
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:22.410Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\emails-falsos-usando-nome-da-empresa-blindar-dominio-spf-dkim-dmarc\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/emails-falsos-usando-nome-da-empresa-blindar-dominio-spf-dkim-dmarc/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-08T12:01:39.423Z"
   },
   {
     "id": "post-2026-12-08-afternoon-golpe-boleto-falso-spf-dki",
