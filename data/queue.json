@@ -2482,7 +2482,7 @@
     "scheduledDate": "2026-12-10",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/funcionarios-colando-contratos-planilhas-chatgpt-gratuito-risco-vazamento-empresa",
     "title": "Seus funcionários estão colando contratos e planilhas da empresa no ChatGPT gratuito? O risco de vazamento que a diretoria não vê",
     "category": "Segurança & Risco",
@@ -2563,14 +2563,36 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/funcionarios-colando-contratos-planilhas-chatgpt-gratuito-risco-vazamento-empresa"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122105746623570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "CAROUSEL",
+        "postId": "18133566730863659",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "17978533572190572"
+        }
+      },
+      "linkedin": {
+        "skipped": true,
+        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+      }
+    },
     "createdAt": "2026-11-30T23:49:25.988Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\funcionarios-colando-contratos-planilhas-chatgpt-gratuito-risco-vazamento-empresa\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/funcionarios-colando-contratos-planilhas-chatgpt-gratuito-risco-vazamento-empresa/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-10T12:01:31.554Z"
   },
   {
     "id": "post-2026-12-10-afternoon-adeus-planilha-final-v3-of",
