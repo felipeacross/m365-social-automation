@@ -521,8 +521,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7537245246255079427"
       }
     },
     "createdAt": "2026-11-30T23:49:31.141Z",
@@ -2852,7 +2853,7 @@
     "scheduledDate": "2026-12-11",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "Um funcionário clicou em um link malicioso agora: o que fazer nos primeiros 3 minutos?",
     "category": "Segurança & Risco",
@@ -2933,7 +2934,29 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122107235427570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "18111950140976440",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "17948267094393587"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7537245225992388609"
+      }
+    },
     "createdAt": "2026-11-30T23:49:28.665Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -2947,7 +2970,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\ransomware-primeiros-3-minutos\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/ransomware-primeiros-3-minutos/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-11T20:01:37.663Z"
   },
   {
     "id": "post-2026-12-12-morning-limite-300-licencas-micros",
