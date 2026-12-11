@@ -126,8 +126,10 @@
         "postId": "18091816550299272"
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7533659762362671105",
+        "manual": true
       }
     },
     "createdAt": "2026-11-30T23:03:27.247Z",
@@ -250,8 +252,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7537124970934710272"
       }
     },
     "createdAt": "2026-11-30T23:49:14.208Z",
@@ -380,8 +383,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7537124995324473344"
       }
     },
     "createdAt": "2026-11-30T23:49:09.107Z",
