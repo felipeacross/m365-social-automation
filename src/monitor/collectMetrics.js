@@ -113,7 +113,7 @@ async function collectLinkedInMetrics() {
   const orgUrn = encodeURIComponent(`urn:li:organization:${ENV.linkedin.organizationId}`);
   const headers = {
     Authorization: `Bearer ${ENV.linkedin.accessToken}`,
-    'LinkedIn-Version': '202502',
+    'LinkedIn-Version': '202611',
     'X-Restli-Protocol-Version': '2.0.0',
   };
   const stats = await fetchJson(

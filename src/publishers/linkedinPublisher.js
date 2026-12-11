@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { ENV, MEDIA_DIR } from '../config.js';
 
-const LINKEDIN_VERSION = '202502';
+const LINKEDIN_VERSION = '202611';
 
 function liHeaders(extra = {}) {
   return {
