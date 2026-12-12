@@ -640,8 +640,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7537486818926129152"
       }
     },
     "createdAt": "2026-11-30T23:49:11.109Z",
@@ -2979,7 +2980,7 @@
     "scheduledDate": "2026-12-12",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/limite-300-licencas-microsoft-365-business-segredo-que-economiza",
     "title": "O limite de 300 licenças do Microsoft 365 Business: o que fazer quando sua empresa cresce (e o segredo que economiza muito dinheiro)",
     "category": "Segurança & Risco",
@@ -3060,14 +3061,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/limite-300-licencas-microsoft-365-business-segredo-que-economiza"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122107893639570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (403): Application request limit reached"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7537486804988456960"
+      }
+    },
     "createdAt": "2026-11-30T23:49:29.527Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\limite-300-licencas-microsoft-365-business-segredo-que-economiza\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/limite-300-licencas-microsoft-365-business-segredo-que-economiza/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-12T12:01:34.538Z"
   },
   {
     "id": "post-2026-12-12-afternoon-windows-11-5-atalhos-profi",
