@@ -1316,8 +1316,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7538332514197671937"
       }
     },
     "createdAt": "2026-11-30T23:49:16.860Z",
@@ -3605,7 +3606,7 @@
     "scheduledDate": "2026-12-14",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "4 sinais silenciosos de que sua empresa está pagando caro demais no Microsoft 365",
     "category": "Gestão & Economia",
@@ -3698,7 +3699,29 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122109680511570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "18128990096587610",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "17926346112456088"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7538332495998623744"
+      }
+    },
     "createdAt": "2026-11-30T23:49:34.133Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -3712,7 +3735,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\4-sinais-desperdicio-licencas-nuvem\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/4-sinais-desperdicio-licencas-nuvem/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-14T20:02:02.985Z"
   },
   {
     "id": "post-2026-12-15-morning-microsoft-365-copilot-vale",
