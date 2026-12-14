@@ -1178,8 +1178,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7538211597706715136"
       }
     },
     "createdAt": "2026-11-30T23:49:15.905Z",
@@ -3481,7 +3482,7 @@
     "scheduledDate": "2026-12-14",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/microsoft-365-copilot-business-como-aumenta-produtividade-na-pratica",
     "title": "Microsoft 365 Copilot Business: como ele aumenta a produtividade da sua equipe na prática",
     "category": "Segurança & Risco",
@@ -3574,14 +3575,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/microsoft-365-copilot-business-como-aumenta-produtividade-na-pratica"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122109432123570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (403): Application request limit reached"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7538211578106605569"
+      }
+    },
     "createdAt": "2026-11-30T23:49:33.116Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-copilot-business-como-aumenta-produtividade-na-pratica\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-copilot-business-como-aumenta-produtividade-na-pratica/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-14T12:01:34.153Z"
   },
   {
     "id": "post-2026-12-14-afternoon-4-sinais-desperdicio-licen",
