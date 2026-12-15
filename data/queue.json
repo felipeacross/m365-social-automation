@@ -1447,8 +1447,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7538573975484964864"
       }
     },
     "createdAt": "2026-11-30T23:49:17.817Z",
@@ -3744,7 +3745,7 @@
     "scheduledDate": "2026-12-15",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/microsoft-365-copilot-vale-a-pena-para-quem-funciona",
     "title": "Microsoft 365 Copilot vale a pena? Para quem ele realmente funciona e para quem ele é só um chatbot",
     "category": "Segurança & Risco",
@@ -3837,14 +3838,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/microsoft-365-copilot-vale-a-pena-para-quem-funciona"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122110112439570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (403): Application request limit reached"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7538573959093645312"
+      }
+    },
     "createdAt": "2026-11-30T23:49:35.210Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-365-copilot-vale-a-pena-para-quem-funciona\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-365-copilot-vale-a-pena-para-quem-funciona/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-15T12:01:32.277Z"
   },
   {
     "id": "post-2026-12-15-afternoon-power-bi-vs-excel-quando-m",
