@@ -1842,8 +1842,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7539057149793042432"
       }
     },
     "createdAt": "2026-11-30T23:49:20.490Z",
@@ -4119,7 +4120,7 @@
     "scheduledDate": "2026-12-16",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "Você já paga pelo \"Notion da Microsoft\" e talvez nem saiba: conheça o Microsoft Loop",
     "category": "Produtividade & M365",
@@ -4200,7 +4201,29 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122110910493570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "17959365027036545",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18122852999624443"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7539057132365574144"
+      }
+    },
     "createdAt": "2026-11-30T23:49:38.111Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -4214,7 +4237,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\microsoft-loop-o-notion-da-microsoft\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/microsoft-loop-o-notion-da-microsoft/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-16T20:01:29.793Z"
   },
   {
     "id": "post-2026-12-17-morning-microsoft-365-para-ong-e-e",
