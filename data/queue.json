@@ -2720,8 +2720,9 @@
         }
       },
       "linkedin": {
-        "skipped": true,
-        "reason": "LINKEDIN_ACCESS_TOKEN ou LINKEDIN_ORGANIZATION_ID não configurado"
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7540385893258452992"
       }
     },
     "createdAt": "2026-11-30T23:49:26.871Z",
@@ -5023,7 +5024,7 @@
     "scheduledDate": "2026-12-20",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/notebooks-com-windows-home-na-empresa-por-que-mudar-para-windows-11-pro-ggwa",
     "title": "Comprou notebooks com Windows Home para a empresa? Por que você precisa do Windows 11 Pro (GGWA) para não ficar vulnerável",
     "category": "Segurança & Risco",
@@ -5104,14 +5105,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/notebooks-com-windows-home-na-empresa-por-que-mudar-para-windows-11-pro-ggwa"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122112610335570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (403): Application request limit reached"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7540385880155410432"
+      }
+    },
     "createdAt": "2026-11-30T23:49:44.466Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\notebooks-com-windows-home-na-empresa-por-que-mudar-para-windows-11-pro-ggwa\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/notebooks-com-windows-home-na-empresa-por-que-mudar-para-windows-11-pro-ggwa/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-20T12:01:27.952Z"
   },
   {
     "id": "post-2026-12-20-afternoon-chatgpt-gratis-vs-copilot-",
