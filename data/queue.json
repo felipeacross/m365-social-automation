@@ -5135,7 +5135,7 @@
     "scheduledDate": "2026-12-20",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "ChatGPT gratuito vs. Microsoft 365 Copilot: qual faz sentido para a sua empresa?",
     "category": "IA & Comparativo",
@@ -5216,7 +5216,29 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122112763851570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "18084710561737958",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18084113738419117"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7540506819375390720"
+      }
+    },
     "createdAt": "2026-11-30T23:49:45.513Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -5230,7 +5252,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\chatgpt-gratis-vs-copilot-comparativo\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/chatgpt-gratis-vs-copilot-comparativo/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-20T20:02:02.068Z"
   },
   {
     "id": "post-2026-12-21-morning-novo-microsoft-planner-pro",
