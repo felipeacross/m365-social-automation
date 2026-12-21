@@ -5372,7 +5372,7 @@
     "scheduledDate": "2026-12-21",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "Trabalhou fora do horário? Use \"Agendar Envio\" no Outlook e evite passivos e desgaste",
     "category": "Produtividade & Bem-Estar",
@@ -5453,7 +5453,29 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122113157895570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "18436401964144749",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18059168795593487"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7540869241596502017"
+      }
+    },
     "createdAt": "2026-11-30T23:49:47.342Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -5467,7 +5489,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\dica-outlook-agendar-envio-foco\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/dica-outlook-agendar-envio-foco/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-21T20:02:10.222Z"
   },
   {
     "id": "post-2026-12-22-morning-o-que-mudou-no-microsoft-3",
