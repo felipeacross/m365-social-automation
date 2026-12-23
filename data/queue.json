@@ -5747,7 +5747,7 @@
     "scheduledDate": "2026-12-23",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/o-que-o-vazamento-do-gta-6-ensina-sobre-seguranca-corporativa-microsoft-365",
     "title": "O que o mega vazamento do GTA 6 ensina sobre segurança corporativa (e como blindar sua empresa com o Microsoft 365)",
     "category": "Segurança & Risco",
@@ -5840,14 +5840,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/o-que-o-vazamento-do-gta-6-ensina-sobre-seguranca-corporativa-microsoft-365"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122113714887570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (403): Application request limit reached"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7541473086081093632"
+      }
+    },
     "createdAt": "2026-11-30T23:49:50.234Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\o-que-o-vazamento-do-gta-6-ensina-sobre-seguranca-corporativa-microsoft-365\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/o-que-o-vazamento-do-gta-6-ensina-sobre-seguranca-corporativa-microsoft-365/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-23T12:01:38.035Z"
   },
   {
     "id": "post-2026-12-23-afternoon-microsoft-forms-automatiza",
