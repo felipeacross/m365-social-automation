@@ -16,32 +16,33 @@ function escapeXml(str = '') {
     .replace(/'/g, '&apos;');
 }
 
-function buildStoryFrameSvg({ label = 'NOVO POST NO FEED', footer = 'Toque no perfil @m365empresas para ver completo' }) {
+function buildStoryFrameSvg({ label = 'NOVO POST NO FEED', footer = 'Toque no perfil @m365empresas para ver completo', theme = 'cyber-dark' }) {
+  const palettes = {
+    'editorial-light': { bg1: '#0F172A', bg2: '#1E3A8A', accent: '#38BDF8', btnBg: '#0A64E0', btnTxt: '#FFFFFF' },
+    'cyber-dark': { bg1: '#090D16', bg2: '#111C33', accent: '#06B6D4', btnBg: '#06B6D4', btnTxt: '#090D16' },
+    'emerald-pro': { bg1: '#052E2B', bg2: '#0F766E', accent: '#34D399', btnBg: '#FFFFFF', btnTxt: '#064E3B' },
+  };
+  const p = palettes[theme] || palettes['cyber-dark'];
   return `
 <svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A192F"/>
-      <stop offset="50%" stop-color="#093A8E"/>
-      <stop offset="100%" stop-color="${BRAND.colors.primary}"/>
+      <stop offset="0%" stop-color="${p.bg1}"/>
+      <stop offset="100%" stop-color="${p.bg2}"/>
     </linearGradient>
-    <radialGradient id="g" cx="85%" cy="10%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#0A64E0" stop-opacity="0"/>
-    </radialGradient>
   </defs>
   <rect width="1080" height="1920" fill="url(#bg)"/>
-  <rect width="1080" height="1920" fill="url(#g)"/>
+  <rect x="0" y="0" width="18" height="1920" fill="${p.accent}"/>
 
-  <rect x="290" y="190" width="500" height="62" rx="31" fill="#38BDF8" fill-opacity="0.24" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="2"/>
-  <text x="540" y="231" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF" letter-spacing="2">${escapeXml(label)}</text>
+  <rect x="260" y="185" width="560" height="62" rx="14" fill="${p.accent}" fill-opacity="0.22" stroke="${p.accent}" stroke-opacity="0.7" stroke-width="2"/>
+  <text x="540" y="226" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF" letter-spacing="2">${escapeXml(label)}</text>
 
-  <!-- Soft backdrop card behind slide preview -->
-  <rect x="74" y="302" width="932" height="1162" rx="38" fill="#000000" fill-opacity="0.28"/>
+  <!-- Backdrop card behind slide preview -->
+  <rect x="74" y="302" width="932" height="1162" rx="28" fill="#000000" fill-opacity="0.32"/>
 
   <!-- Bottom CTA pill -->
-  <rect x="80" y="1560" width="920" height="92" rx="46" fill="#FFFFFF"/>
-  <text x="540" y="1616" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="800" fill="${BRAND.colors.primary}">${escapeXml(footer)}</text>
+  <rect x="80" y="1560" width="920" height="92" rx="18" fill="${p.btnBg}"/>
+  <text x="540" y="1616" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="800" fill="${p.btnTxt}">${escapeXml(footer)}</text>
 
   <text x="540" y="1720" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="600" fill="#CBD5E1">${escapeXml(BRAND.shortName)} • microsoft365empresas.com.br</text>
 </svg>`;
@@ -66,7 +67,7 @@ export async function renderPromoStoryForPost(post) {
     .jpeg({ quality: 92 })
     .toBuffer();
 
-  const bgBuf = await sharp(Buffer.from(buildStoryFrameSvg({ label, footer }))).png().toBuffer();
+  const bgBuf = await sharp(Buffer.from(buildStoryFrameSvg({ label, footer, theme: post.theme }))).png().toBuffer();
 
   await sharp(bgBuf)
     .composite([{ input: scaledCover, left: 90, top: 320 }])
@@ -100,6 +101,7 @@ export async function renderReelForPost(post, { secondsPerSlide = 3 } = {}) {
         buildStoryFrameSvg({
           label: post.category.toUpperCase().slice(0, 26),
           footer: `Salve este Reel • Siga ${BRAND.handle}`,
+          theme: post.theme,
         })
       )
     )

@@ -27,7 +27,7 @@ async function metaRequest(endpoint, { method = 'GET', params = {}, body = null,
     if (res.ok && !data.error) return data;
 
     const msg = data?.error?.message || JSON.stringify(data);
-    const isTransient = res.status >= 500 || /Only photo or video|media download|timeout|temporarily|request limit reached/i.test(msg);
+    const isTransient = res.status >= 500 || /Only photo or video|media download|timeout|temporarily|request limit reached|Fatal/i.test(msg);
     if (attempt < retries && isTransient && !(body instanceof FormData)) {
       const waitMs = /request limit reached/i.test(msg) ? 15000 * (attempt + 1) : 3000 * (attempt + 1);
       await new Promise((r) => setTimeout(r, waitMs));
@@ -239,6 +239,9 @@ export async function publishToInstagram(post, { dryRun = ENV.dryRun } = {}) {
     childIds.push(child.id);
     await new Promise((r) => setTimeout(r, 1500));
   }
+
+  // Wait for the final child container to finish downloading before assembling the parent CAROUSEL
+  await new Promise((r) => setTimeout(r, 4000));
 
   const carousel = await metaRequest(`${ENV.meta.instagramAccountId}/media`, {
     method: 'POST',

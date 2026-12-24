@@ -56,12 +56,14 @@ export async function publishToLinkedIn(post, { dryRun = ENV.dryRun } = {}) {
 
   const authorUrn = `urn:li:organization:${ENV.linkedin.organizationId}`;
 
-  // Upload carousel images (multiImage supports 2..20 images)
+  // Support dedicated LinkedIn Imperium I.T. media (post.linkedinMedia) or fallback to post.media
+  const mediaList = (post.linkedinMedia && post.linkedinMedia.length ? post.linkedinMedia : post.media) || [];
   const imageUrns = [];
-  for (const media of post.media.slice(0, 10)) {
-    const filePath = path.join(MEDIA_DIR, post.slug, media.fileName);
+  for (const media of mediaList.slice(0, 10)) {
+    const slugFolder = media.folderSlug || post.linkedinSlug || post.slug;
+    const filePath = path.join(MEDIA_DIR, slugFolder, media.fileName);
     const urn = await uploadImageToLinkedIn(authorUrn, filePath);
-    imageUrns.push({ id: urn, altText: post.title.slice(0, 120) });
+    imageUrns.push({ id: urn, altText: (post.linkedinTitle || post.title).slice(0, 120) });
   }
 
   const payload = {

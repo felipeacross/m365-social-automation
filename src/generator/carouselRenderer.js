@@ -51,159 +51,273 @@ function renderTspans(lines, x, startY, lineHeight) {
     .join('');
 }
 
-function buildCoverSvg({ category, title, subtitle, tone, totalSlides }) {
-  const isAlert = tone === 'alerta';
-  const badgeBg = isAlert ? BRAND.colors.alert : BRAND.colors.amber;
-  const badgeText = isAlert ? '#FFFFFF' : '#18181B';
-  const titleLines = wrapLines(title, 24, 5);
-  const subLines = wrapLines(subtitle, 46, 3);
-  const subStartY = 390 + titleLines.length * 86 + 34;
+function renderProgressDots(currentIdx, total, activeColor, inactiveColor) {
+  const gap = 26;
+  const startX = 1000 - (total - 1) * gap;
+  return Array.from({ length: total }, (_, i) => {
+    const cx = startX + i * gap;
+    const isActive = i === currentIdx;
+    return isActive
+      ? `<rect x="${cx - 14}" y="90" width="28" height="12" rx="6" fill="${activeColor}"/>`
+      : `<circle cx="${cx}" cy="96" r="6" fill="${inactiveColor}"/>`;
+  }).join('');
+}
+
+const THEMES = {
+  // 1. Editorial Clean Light (Janeiro — M365 Empresas: Guias & Licenciamento)
+  'editorial-light': {
+    coverBg1: '#F8FAFC',
+    coverBg2: '#EFF6FF',
+    coverText: '#0F172A',
+    coverSub: '#475569',
+    accent: '#0A64E0',
+    accentSoft: '#DBEAFE',
+    badgeBg: '#0F172A',
+    badgeText: '#FFFFFF',
+    ctaBtnBg: '#0A64E0',
+    ctaBtnText: '#FFFFFF',
+    slideBg: '#FFFFFF',
+    cardBg: '#F8FAFC',
+    cardBorder: '#E2E8F0',
+    slideText: '#0F172A',
+    slideBody: '#334155',
+    takeawayBg: '#0F172A',
+    takeawayText: '#F8FAFC',
+    dotInactive: '#CBD5E1',
+    isDark: false,
+    brandTitle: 'M365 Empresas',
+    brandSub: 'Parceiro Autorizado Microsoft • microsoft365empresas.com.br',
+    brandUrl: 'microsoft365empresas.com.br/blog',
+    handle: BRAND.handle,
+  },
+  // 2. Cyber Dark Tech (Janeiro — M365 Empresas: Segurança, Alertas & Reels)
+  'cyber-dark': {
+    coverBg1: '#090D16',
+    coverBg2: '#111C33',
+    coverText: '#F8FAFC',
+    coverSub: '#94A3B8',
+    accent: '#06B6D4',
+    accentSoft: '#164E63',
+    badgeBg: '#EF4444',
+    badgeText: '#FFFFFF',
+    ctaBtnBg: '#06B6D4',
+    ctaBtnText: '#090D16',
+    slideBg: '#0B1120',
+    cardBg: '#131C31',
+    cardBorder: '#1E293B',
+    slideText: '#F8FAFC',
+    slideBody: '#CBD5E1',
+    takeawayBg: '#0E7490',
+    takeawayText: '#FFFFFF',
+    dotInactive: '#334155',
+    isDark: true,
+    brandTitle: 'M365 Empresas',
+    brandSub: 'Segurança & Nuvem Corporativa • microsoft365empresas.com.br',
+    brandUrl: 'microsoft365empresas.com.br/blog',
+    handle: BRAND.handle,
+  },
+  // 3. Emerald Modern (Janeiro — M365 Empresas: Produtividade, IA, Excel & Economia)
+  'emerald-pro': {
+    coverBg1: '#052E2B',
+    coverBg2: '#0F766E',
+    coverText: '#FFFFFF',
+    coverSub: '#CCFBF1',
+    accent: '#34D399',
+    accentSoft: '#065F46',
+    badgeBg: '#FBBF24',
+    badgeText: '#0F172A',
+    ctaBtnBg: '#FFFFFF',
+    ctaBtnText: '#064E3B',
+    slideBg: '#F0FDF9',
+    cardBg: '#FFFFFF',
+    cardBorder: '#CCFBF1',
+    slideText: '#064E3B',
+    slideBody: '#334155',
+    takeawayBg: '#065F46',
+    takeawayText: '#ECFDF5',
+    dotInactive: '#99F6E4',
+    isDark: false,
+    brandTitle: 'M365 Empresas',
+    brandSub: 'Produtividade, Copilot & Gestão • microsoft365empresas.com.br',
+    brandUrl: 'microsoft365empresas.com.br/blog',
+    handle: BRAND.handle,
+  },
+  // 4. Imperium Executive Obsidian & Gold (EXCLUSIVO LINKEDIN — Portfólio Amplo Imperium I.T.)
+  'imperium-exec': {
+    coverBg1: '#0A0F1C',
+    coverBg2: '#172033',
+    coverText: '#FFFFFF',
+    coverSub: '#CBD5E1',
+    accent: '#F59E0B',
+    accentSoft: '#451A03',
+    badgeBg: '#F59E0B',
+    badgeText: '#0A0F1C',
+    ctaBtnBg: '#F59E0B',
+    ctaBtnText: '#0A0F1C',
+    slideBg: '#0F172A',
+    cardBg: '#1E293B',
+    cardBorder: '#334155',
+    slideText: '#F8FAFC',
+    slideBody: '#E2E8F0',
+    takeawayBg: '#F59E0B',
+    takeawayText: '#0A0F1C',
+    dotInactive: '#475569',
+    isDark: true,
+    brandTitle: 'IMPERIUM I.T.',
+    brandSub: 'TI Gerenciada, Infraestrutura, Segurança & Cloud • imperiumit.com.br',
+    brandUrl: 'imperiumit.com.br',
+    handle: 'Imperium I.T.',
+  },
+};
+
+function buildThemedCoverSvg(themeKey, { category, title, subtitle, totalSlides }) {
+  const t = THEMES[themeKey] || THEMES['editorial-light'];
+  const titleLines = wrapLines(title, 22, 5);
+  const subLines = wrapLines(subtitle, 44, 3);
+  const subStartY = 395 + titleLines.length * 86 + 32;
 
   return `
 <svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0A192F"/>
-      <stop offset="55%" stop-color="#093A8E"/>
-      <stop offset="100%" stop-color="${BRAND.colors.primary}"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${t.coverBg1}"/>
+      <stop offset="100%" stop-color="${t.coverBg2}"/>
     </linearGradient>
-    <radialGradient id="glow" cx="85%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#0A64E0" stop-opacity="0"/>
-    </radialGradient>
   </defs>
 
-  <rect width="${WIDTH}" height="${HEIGHT}" fill="url(#bgGrad)"/>
-  <rect width="${WIDTH}" height="${HEIGHT}" fill="url(#glow)"/>
+  <rect width="${WIDTH}" height="${HEIGHT}" fill="url(#bg)"/>
 
-  <!-- Decorative subtle grid accents -->
-  <circle cx="960" cy="180" r="220" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
-  <circle cx="960" cy="180" r="140" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+  <!-- Modern left vertical accent bar (new 2027 editorial layout!) -->
+  <rect x="0" y="0" width="22" height="${HEIGHT}" fill="${t.accent}"/>
 
-  <!-- Top bar -->
-  <rect x="80" y="76" width="380" height="52" rx="26" fill="${badgeBg}"/>
-  <text x="270" y="110" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="${badgeText}">${escapeXml(category.toUpperCase())}</text>
+  <!-- Subtle architectural geometric lines -->
+  <rect x="760" y="-40" width="380" height="380" rx="56" transform="rotate(15 950 150)" fill="none" stroke="${t.accent}" stroke-opacity="0.18" stroke-width="3"/>
+  <rect x="820" y="20" width="260" height="260" rx="40" transform="rotate(15 950 150)" fill="none" stroke="${t.accent}" stroke-opacity="0.12" stroke-width="2"/>
 
-  <text x="1000" y="110" text-anchor="end" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" fill-opacity="0.8">01 / 0${totalSlides}</text>
+  <!-- Top category pill & progress dots -->
+  <rect x="84" y="70" width="420" height="52" rx="12" fill="${t.badgeBg}"/>
+  <text x="294" y="105" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="800" fill="${t.badgeText}" letter-spacing="1.5">${escapeXml(category.toUpperCase())}</text>
 
-  <!-- Accent vertical bar -->
-  <rect x="80" y="290" width="96" height="10" rx="5" fill="#38BDF8"/>
+  ${renderProgressDots(0, totalSlides, t.accent, t.dotInactive)}
+
+  <!-- Accent line above headline -->
+  <rect x="84" y="285" width="120" height="8" rx="4" fill="${t.accent}"/>
 
   <!-- Main Headline -->
-  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="800" fill="#FFFFFF">
-    ${renderTspans(titleLines, 80, 390, 86)}
+  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="900" fill="${t.coverText}">
+    ${renderTspans(titleLines, 84, 395, 86)}
   </text>
 
   <!-- Subtitle -->
-  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="400" fill="#E2E8F0">
-    ${renderTspans(subLines, 80, subStartY, 48)}
+  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="33" font-weight="400" fill="${t.coverSub}">
+    ${renderTspans(subLines, 84, subStartY, 48)}
   </text>
 
-  <!-- Bottom CTA pill -->
-  <rect x="80" y="1120" width="920" height="2" fill="#FFFFFF" fill-opacity="0.18"/>
-  <text x="80" y="1192" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">${escapeXml(BRAND.shortName)}</text>
-  <text x="80" y="1232" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#CBD5E1">${escapeXml(BRAND.partnerLabel)}</text>
+  <!-- Bottom footer bar -->
+  <rect x="84" y="1108" width="916" height="2" fill="${t.accent}" fill-opacity="0.35"/>
+  <text x="84" y="1178" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="900" fill="${t.coverText}">${escapeXml(t.brandTitle)}</text>
+  <text x="84" y="1218" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="500" fill="${t.coverSub}">${escapeXml(t.brandSub)}</text>
 
-  <rect x="740" y="1162" width="260" height="68" rx="34" fill="#FFFFFF"/>
-  <text x="870" y="1206" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="800" fill="${BRAND.colors.primary}">DESLIZE →</text>
+  <rect x="745" y="1152" width="255" height="66" rx="16" fill="${t.ctaBtnBg}"/>
+  <text x="872" y="1194" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="800" fill="${t.ctaBtnText}">DESLIZE →</text>
 </svg>`;
 }
 
-function buildContentSlideSvg({ slideNumber, totalSlides, category, heading, body, takeaway }) {
-  const headLines = wrapLines(heading, 28, 3);
-  const bodyLines = wrapLines(body, 40, 7);
+function buildThemedContentSvg(themeKey, { slideNumber, totalSlides, category, heading, body, takeaway }) {
+  const t = THEMES[themeKey] || THEMES['editorial-light'];
+  const headLines = wrapLines(heading, 26, 3);
+  const bodyLines = wrapLines(body, 38, 6);
   const takeLines = takeaway ? wrapLines(takeaway, 42, 2) : [];
-
-  const bodyStartY = 310 + headLines.length * 64 + 34;
+  const bodyStartY = 345 + headLines.length * 64 + 28;
+  const numStr = `0${slideNumber - 1}`;
 
   return `
 <svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
-  <rect width="${WIDTH}" height="${HEIGHT}" fill="${BRAND.colors.surface}"/>
-
-  <!-- Top accent stripe -->
-  <rect x="0" y="0" width="${WIDTH}" height="14" fill="${BRAND.colors.primary}"/>
+  <rect width="${WIDTH}" height="${HEIGHT}" fill="${t.slideBg}"/>
+  <rect x="0" y="0" width="22" height="${HEIGHT}" fill="${t.accent}"/>
 
   <!-- Header -->
-  <text x="80" y="106" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="${BRAND.colors.primary}">${escapeXml(category.toUpperCase())}</text>
-  <rect x="890" y="70" width="110" height="48" rx="24" fill="${BRAND.colors.ink}"/>
-  <text x="945" y="103" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">0${slideNumber} / 0${totalSlides}</text>
+  <text x="84" y="104" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="800" fill="${t.accent}" letter-spacing="1.5">${escapeXml(category.toUpperCase())}</text>
+  ${renderProgressDots(slideNumber - 1, totalSlides, t.accent, t.dotInactive)}
 
-  <!-- Main card -->
-  <rect x="64" y="160" width="952" height="940" rx="36" fill="#FFFFFF" stroke="${BRAND.colors.border}" stroke-width="3"/>
+  <!-- Main Card -->
+  <rect x="74" y="160" width="932" height="940" rx="28" fill="${t.cardBg}" stroke="${t.cardBorder}" stroke-width="3"/>
 
-  <!-- Step badge inside card -->
-  <rect x="116" y="210" width="76" height="52" rx="14" fill="#EFF6FF"/>
-  <text x="154" y="246" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="800" fill="${BRAND.colors.primary}">0${slideNumber - 1}</text>
+  <!-- Oversized editorial watermark number (top-right inside card) -->
+  <text x="955" y="315" text-anchor="end" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="180" font-weight="900" fill="${t.accent}" fill-opacity="0.14">${numStr}</text>
+
+  <!-- Step pill -->
+  <rect x="122" y="212" width="128" height="46" rx="10" fill="${t.accent}"/>
+  <text x="186" y="244" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="800" fill="${t.isDark ? '#090D16' : '#FFFFFF'}">PONTO ${numStr}</text>
 
   <!-- Heading -->
-  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="50" font-weight="800" fill="${BRAND.colors.ink}">
-    ${renderTspans(headLines, 116, 326, 64)}
+  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="50" font-weight="800" fill="${t.slideText}">
+    ${renderTspans(headLines, 122, 336, 64)}
   </text>
 
-  <!-- Divider -->
-  <rect x="116" y="${bodyStartY - 24}" width="110" height="6" rx="3" fill="${BRAND.colors.primary}"/>
-
-  <!-- Body text -->
-  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="400" fill="${BRAND.colors.muted}">
-    ${renderTspans(bodyLines, 116, bodyStartY + 34, 52)}
+  <!-- Body -->
+  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="400" fill="${t.slideBody}">
+    ${renderTspans(bodyLines, 122, bodyStartY + 24, 52)}
   </text>
 
   ${takeLines.length ? `
-  <!-- Highlight Box -->
-  <rect x="116" y="920" width="848" height="132" rx="22" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
-  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="700" fill="${BRAND.colors.primaryDark}">
-    ${renderTspans(takeLines, 148, 976, 40)}
+  <!-- High-contrast Takeaway Pill -->
+  <rect x="122" y="920" width="836" height="132" rx="18" fill="${t.takeawayBg}"/>
+  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="${t.takeawayText}">
+    ${renderTspans(takeLines, 154, 976, 40)}
   </text>
   ` : ''}
 
   <!-- Footer -->
-  <text x="80" y="1192" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="700" fill="${BRAND.colors.ink}">${escapeXml(BRAND.handle)}</text>
-  <text x="80" y="1230" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="${BRAND.colors.muted}">microsoft365empresas.com.br</text>
-  <text x="1000" y="1205" text-anchor="end" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="${BRAND.colors.primary}">Próximo →</text>
+  <text x="84" y="1192" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="800" fill="${t.slideText}">${escapeXml(t.handle)}</text>
+  <text x="84" y="1230" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="500" fill="${t.slideBody}">${escapeXml(t.brandUrl)}</text>
+  <text x="1000" y="1205" text-anchor="end" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="800" fill="${t.accent}">Próximo →</text>
 </svg>`;
 }
 
-function buildCtaSlideSvg({ totalSlides, ctaQuestion, shortTitle }) {
-  const qLines = wrapLines(ctaQuestion, 26, 3);
-  const tLines = wrapLines(shortTitle, 46, 2);
+function buildThemedCtaSvg(themeKey, { totalSlides, ctaQuestion, shortTitle }) {
+  const t = THEMES[themeKey] || THEMES['editorial-light'];
+  const qLines = wrapLines(ctaQuestion, 24, 3);
+  const tLines = wrapLines(shortTitle, 44, 2);
 
   return `
 <svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${BRAND.colors.primary}"/>
-      <stop offset="100%" stop-color="#0A192F"/>
+    <linearGradient id="ctabg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${t.coverBg1}"/>
+      <stop offset="100%" stop-color="${t.coverBg2}"/>
     </linearGradient>
   </defs>
-  <rect width="${WIDTH}" height="${HEIGHT}" fill="url(#ctaGrad)"/>
+  <rect width="${WIDTH}" height="${HEIGHT}" fill="url(#ctabg)"/>
+  <rect x="0" y="0" width="22" height="${HEIGHT}" fill="${t.accent}"/>
 
-  <text x="1000" y="110" text-anchor="end" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" fill-opacity="0.8">0${totalSlides} / 0${totalSlides}</text>
+  ${renderProgressDots(totalSlides - 1, totalSlides, t.accent, t.dotInactive)}
 
-  <rect x="80" y="210" width="320" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.16"/>
-  <text x="240" y="244" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">GUIA COMPLETO NO SITE</text>
+  <rect x="84" y="200" width="340" height="50" rx="12" fill="${t.badgeBg}"/>
+  <text x="254" y="233" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="800" fill="${t.badgeText}" letter-spacing="1.5">${escapeXml(t.brandTitle.toUpperCase())}</text>
 
-  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="800" fill="#FFFFFF">
-    ${renderTspans(qLines, 80, 360, 74)}
+  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="900" fill="${t.coverText}">
+    ${renderTspans(qLines, 84, 345, 74)}
   </text>
 
-  <!-- Action box -->
-  <rect x="80" y="640" width="920" height="310" rx="32" fill="#FFFFFF"/>
-  <text x="130" y="718" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="800" fill="${BRAND.colors.ink}">Quer ler o artigo completo?</text>
-  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="400" fill="${BRAND.colors.muted}">
-    ${renderTspans(tLines, 130, 772, 40)}
+  <!-- CTA Card -->
+  <rect x="84" y="635" width="912" height="315" rx="24" fill="${t.isDark ? '#1E293B' : '#FFFFFF'}" stroke="${t.accent}" stroke-width="3"/>
+  <text x="134" y="715" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="800" fill="${t.isDark ? '#FFFFFF' : '#0F172A'}">${themeKey === 'imperium-exec' ? 'Quer estruturar a TI da sua empresa?' : 'Quer aprofundar este tema?'}</text>
+  <text font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="400" fill="${t.isDark ? '#CBD5E1' : '#475569'}">
+    ${renderTspans(tLines, 134, 768, 40)}
   </text>
-  <rect x="130" y="846" width="820" height="68" rx="18" fill="${BRAND.colors.primary}"/>
-  <text x="540" y="891" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">microsoft365empresas.com.br/blog</text>
+  <rect x="134" y="844" width="812" height="68" rx="14" fill="${t.ctaBtnBg}"/>
+  <text x="540" y="889" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="800" fill="${t.ctaBtnText}">${escapeXml(t.brandUrl)}</text>
 
-  <!-- Engagement strip -->
-  <text x="540" y="1065" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="30" font-weight="700" fill="#E2E8F0">Salve este post • Envie para sua TI • Siga ${escapeXml(BRAND.handle)}</text>
-
-  <text x="540" y="1210" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="500" fill="#94A3B8">${escapeXml(BRAND.partnerLabel)}</text>
+  <text x="540" y="1065" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="${t.coverText}">Salve este post • Envie para sua equipe • Siga ${escapeXml(t.handle)}</text>
+  <text x="540" y="1210" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="500" fill="${t.coverSub}">${escapeXml(t.brandSub)}</text>
 </svg>`;
 }
 
-export async function renderCarouselForPost(post) {
-  const outDir = path.join(MEDIA_DIR, post.slug);
+export async function renderCarouselForPost(post, { theme = null, folderSlug = null } = {}) {
+  const chosenTheme = theme || post.theme || 'editorial-light';
+  const targetSlug = folderSlug || post.slug;
+  const outDir = path.join(MEDIA_DIR, targetSlug);
   await fs.mkdir(outDir, { recursive: true });
 
   const slides = post.slides;
@@ -214,21 +328,20 @@ export async function renderCarouselForPost(post) {
     const slide = slides[i];
     let svg;
     if (i === 0) {
-      svg = buildCoverSvg({
+      svg = buildThemedCoverSvg(chosenTheme, {
         category: post.category,
         title: slide.heading,
         subtitle: slide.body,
-        tone: post.tone,
         totalSlides,
       });
     } else if (i === totalSlides - 1) {
-      svg = buildCtaSlideSvg({
+      svg = buildThemedCtaSvg(chosenTheme, {
         totalSlides,
         ctaQuestion: slide.heading,
         shortTitle: post.title,
       });
     } else {
-      svg = buildContentSlideSvg({
+      svg = buildThemedContentSvg(chosenTheme, {
         slideNumber: i + 1,
         totalSlides,
         category: post.category,
@@ -241,17 +354,17 @@ export async function renderCarouselForPost(post) {
     const fileName = `slide-${String(i + 1).padStart(2, '0')}.jpg`;
     const filePath = path.join(outDir, fileName);
 
-    // JPEG 92% is universally supported by Instagram, Facebook, LinkedIn AND TikTok Photo API
     await sharp(Buffer.from(svg))
       .jpeg({ quality: 92, mozjpeg: true })
       .toFile(filePath);
 
     generatedFiles.push({
       fileName,
+      folderSlug: targetSlug,
       localPath: filePath,
-      relativePath: `media/${post.slug}/${fileName}`,
+      relativePath: `media/${targetSlug}/${fileName}`,
       publicUrl: BRAND.publicMediaBaseUrl
-        ? `${BRAND.publicMediaBaseUrl}/${post.slug}/${fileName}`
+        ? `${BRAND.publicMediaBaseUrl}/${targetSlug}/${fileName}`
         : null,
     });
   }
