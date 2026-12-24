@@ -27,9 +27,10 @@ async function metaRequest(endpoint, { method = 'GET', params = {}, body = null,
     if (res.ok && !data.error) return data;
 
     const msg = data?.error?.message || JSON.stringify(data);
-    const isTransient = res.status >= 500 || /Only photo or video|media download|timeout|temporarily/i.test(msg);
+    const isTransient = res.status >= 500 || /Only photo or video|media download|timeout|temporarily|request limit reached/i.test(msg);
     if (attempt < retries && isTransient && !(body instanceof FormData)) {
-      await new Promise((r) => setTimeout(r, 3000 * (attempt + 1)));
+      const waitMs = /request limit reached/i.test(msg) ? 15000 * (attempt + 1) : 3000 * (attempt + 1);
+      await new Promise((r) => setTimeout(r, waitMs));
       continue;
     }
     throw new Error(`Meta API erro (${res.status}): ${msg}`);
@@ -53,9 +54,9 @@ export async function publishToFacebook(post, { dryRun = ENV.dryRun } = {}) {
 
   const pageToken = await resolveFacebookPageToken();
 
-  // Upload each local JPEG as an unpublished photo to build a clean multi-photo post
+  // Upload up to 4 slides (cover + key slides) to stay well within Meta's hourly app request limit
   const attachedMedia = [];
-  for (const media of post.media.slice(0, 10)) {
+  for (const media of post.media.slice(0, 4)) {
     const filePath = path.join(MEDIA_DIR, post.slug, media.fileName);
     const buffer = await fs.readFile(filePath);
     const form = new FormData();
@@ -68,6 +69,7 @@ export async function publishToFacebook(post, { dryRun = ENV.dryRun } = {}) {
       token: pageToken,
     });
     attachedMedia.push({ media_fbid: uploaded.id });
+    await new Promise((r) => setTimeout(r, 1200));
   }
 
   const feedPayload = {
@@ -97,7 +99,9 @@ export async function publishToFacebook(post, { dryRun = ENV.dryRun } = {}) {
   return { published: true, platform: 'facebook', postId: published.id };
 }
 
-async function waitInstagramContainerReady(containerId, maxAttempts = 24, delayMs = 3000) {
+async function waitInstagramContainerReady(containerId, maxAttempts = 12, delayMs = 6000) {
+  // Wait before first poll to save Meta API quota and allow media processing to finish in 1 check
+  await new Promise((r) => setTimeout(r, delayMs));
   for (let i = 0; i < maxAttempts; i++) {
     const status = await metaRequest(containerId, { params: { fields: 'status_code' } });
     if (status.status_code === 'FINISHED') return true;
@@ -220,6 +224,9 @@ export async function publishToInstagram(post, { dryRun = ENV.dryRun } = {}) {
     };
   }
 
+  // Small cooldown after Facebook upload to avoid Meta burst rate limits
+  await new Promise((r) => setTimeout(r, 5000));
+
   const childIds = [];
   for (const imageUrl of publicUrls.slice(0, 10)) {
     const child = await metaRequest(`${ENV.meta.instagramAccountId}/media`, {
@@ -230,6 +237,7 @@ export async function publishToInstagram(post, { dryRun = ENV.dryRun } = {}) {
       },
     });
     childIds.push(child.id);
+    await new Promise((r) => setTimeout(r, 1500));
   }
 
   const carousel = await metaRequest(`${ENV.meta.instagramAccountId}/media`, {
