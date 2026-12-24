@@ -5996,7 +5996,7 @@
     "scheduledDate": "2026-12-24",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/office-2024-ou-microsoft-365-diferenca-antes-de-comprar",
     "title": "Office 2024 ou Microsoft 365? A diferença que ninguém te explica antes de você comprar",
     "category": "Segurança & Risco",
@@ -6089,14 +6089,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/office-2024-ou-microsoft-365-diferenca-antes-de-comprar"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122114087001570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (400): Fatal"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7541835589474541568"
+      }
+    },
     "createdAt": "2026-11-30T23:49:52.160Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\office-2024-ou-microsoft-365-diferenca-antes-de-comprar\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/office-2024-ou-microsoft-365-diferenca-antes-de-comprar/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-24T12:02:05.463Z"
   },
   {
     "id": "post-2026-12-24-afternoon-5-perguntas-antes-renovar-",
