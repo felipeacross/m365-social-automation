@@ -6368,7 +6368,7 @@
     "scheduledDate": "2026-12-25",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "Ainda sofrendo com PROCV no Excel? Conheça o PROCX em 30 segundos!",
     "category": "Produtividade & Excel",
@@ -6449,7 +6449,29 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122114561931570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "17939369751147500",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18293323384295187"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7542318726109589504"
+      }
+    },
     "createdAt": "2026-11-30T23:49:54.860Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -6463,7 +6485,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\excel-procx-adeus-procv\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/excel-procx-adeus-procv/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-25T20:01:54.420Z"
   },
   {
     "id": "post-2026-12-26-morning-perigo-whatsapp-pessoal-no",
