@@ -6494,7 +6494,7 @@
     "scheduledDate": "2026-12-26",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/perigo-whatsapp-pessoal-no-trabalho-como-evitar-com-microsoft-teams",
     "title": "O perigo de usar WhatsApp pessoal no trabalho: como empresas estão evitando processos trabalhistas e perda de clientes com o Microsoft Teams",
     "category": "Segurança & Risco",
@@ -6587,14 +6587,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/perigo-whatsapp-pessoal-no-trabalho-como-evitar-com-microsoft-teams"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122114811057570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (400): Fatal"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7542560413188562944"
+      }
+    },
     "createdAt": "2026-11-30T23:49:55.713Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\perigo-whatsapp-pessoal-no-trabalho-como-evitar-com-microsoft-teams\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/perigo-whatsapp-pessoal-no-trabalho-como-evitar-com-microsoft-teams/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-26T12:02:17.123Z"
   },
   {
     "id": "post-2026-12-26-afternoon-phishing-com-ia-4-sinais-a",
