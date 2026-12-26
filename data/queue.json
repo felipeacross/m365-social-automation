@@ -6617,7 +6617,7 @@
     "scheduledDate": "2026-12-26",
     "slot": "afternoon",
     "sourceType": "original_viral",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "E-mails falsos feitos com IA estão quase perfeitos: 4 sinais para ensinar sua equipe hoje",
     "category": "Segurança & Risco",
@@ -6698,7 +6698,29 @@
         "firstComment": "📖 Mais guias práticos e consultoria de Microsoft 365 para empresas:\nhttps://microsoft365empresas.com.br/blog"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122114980851570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "18158046496558478",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18094357853319433"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7542681007737569280"
+      }
+    },
     "createdAt": "2026-11-30T23:49:56.644Z",
     "instagramFormat": "reel",
     "reelMedia": {
@@ -6712,7 +6734,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\phishing-com-ia-4-sinais-alerta\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/phishing-com-ia-4-sinais-alerta/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-26T20:01:29.038Z"
   },
   {
     "id": "post-2026-12-27-morning-por-que-empresas-escolhem-",
