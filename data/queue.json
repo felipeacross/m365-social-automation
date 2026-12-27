@@ -6743,7 +6743,7 @@
     "scheduledDate": "2026-12-27",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/por-que-empresas-escolhem-microsoft-365-e-nao-google-workspace",
     "title": "Por que empresas escolhem Microsoft 365 e não Google Workspace? 7 vantagens que ninguém te conta",
     "category": "Segurança & Risco",
@@ -6836,14 +6836,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/por-que-empresas-escolhem-microsoft-365-e-nao-google-workspace"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122115169947570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (400): Fatal"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7542922821635629056"
+      }
+    },
     "createdAt": "2026-11-30T23:49:57.515Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\por-que-empresas-escolhem-microsoft-365-e-nao-google-workspace\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/por-que-empresas-escolhem-microsoft-365-e-nao-google-workspace/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-27T12:02:21.988Z"
   },
   {
     "id": "post-2026-12-27-afternoon-microsoft-bookings-calendl",
