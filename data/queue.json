@@ -6992,7 +6992,7 @@
     "scheduledDate": "2026-12-28",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/power-bi-gratuito-pro-ou-premium-qual-licenca-escolher",
     "title": "Power BI Gratuito, Power BI Pro ou Premium Per User: qual licença sua empresa precisa para compartilhar dashboards com segurança?",
     "category": "Segurança & Risco",
@@ -7085,14 +7085,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/power-bi-gratuito-pro-ou-premium-qual-licenca-escolher"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122115507525570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (400): Fatal"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7543285187254644736"
+      }
+    },
     "createdAt": "2026-11-30T23:49:59.475Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\power-bi-gratuito-pro-ou-premium-qual-licenca-escolher\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/power-bi-gratuito-pro-ou-premium-qual-licenca-escolher/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-28T12:02:16.570Z"
   },
   {
     "id": "post-2026-12-28-afternoon-regra-3-2-1-backup-pmes",
