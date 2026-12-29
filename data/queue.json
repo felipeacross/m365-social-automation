@@ -7241,7 +7241,7 @@
     "scheduledDate": "2026-12-29",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/sua-empresa-ainda-usa-windows-10-risco-fim-do-suporte-como-atualizar-windows-11-pro",
     "title": "Sua empresa ainda tem computadores com Windows 10? O risco silencioso após o fim do suporte oficial e como atualizar para o Windows 11 Pro",
     "category": "Segurança & Risco",
@@ -7322,14 +7322,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/sua-empresa-ainda-usa-windows-10-risco-fim-do-suporte-como-atualizar-windows-11-pro"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122115864015570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (400): Fatal"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7543647557244227584"
+      }
+    },
     "createdAt": "2026-11-30T23:50:01.692Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\sua-empresa-ainda-usa-windows-10-risco-fim-do-suporte-como-atualizar-windows-11-pro\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/sua-empresa-ainda-usa-windows-10-risco-fim-do-suporte-como-atualizar-windows-11-pro/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-29T12:02:12.307Z"
   },
   {
     "id": "post-2026-12-29-afternoon-onboarding-novo-funcionari",
