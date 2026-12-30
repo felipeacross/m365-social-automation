@@ -7478,7 +7478,7 @@
     "scheduledDate": "2026-12-30",
     "slot": "morning",
     "sourceType": "site_article",
-    "status": "scheduled",
+    "status": "published",
     "sourceUrl": "https://microsoft365empresas.com.br/blog/sua-empresa-pode-estar-em-um-tenant-que-nao-e-seu-como-descobrir",
     "title": "Sua empresa pode estar em um tenant que não é seu: como descobrir e por que isso é perigoso",
     "category": "Segurança & Risco",
@@ -7571,14 +7571,29 @@
         "firstComment": "📖 Leia o guia completo no nosso portal:\nhttps://microsoft365empresas.com.br/blog/sua-empresa-pode-estar-em-um-tenant-que-nao-e-seu-como-descobrir"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122116240995570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (400): Fatal"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7544009986885091328"
+      }
+    },
     "createdAt": "2026-11-30T23:50:03.226Z",
     "instagramFormat": "carousel",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\sua-empresa-pode-estar-em-um-tenant-que-nao-e-seu-como-descobrir\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/sua-empresa-pode-estar-em-um-tenant-que-nao-e-seu-como-descobrir/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-30T12:02:22.434Z"
   },
   {
     "id": "post-2026-12-30-afternoon-checklist-ti-gastar-menos-",
