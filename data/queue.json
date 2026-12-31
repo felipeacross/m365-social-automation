@@ -7896,7 +7896,7 @@
     "scheduledDate": "2026-12-31",
     "slot": "afternoon",
     "sourceType": "jan27_reel_exec",
-    "status": "scheduled",
+    "status": "published",
     "instagramFormat": "reel",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "Instituições de Ensino e ONGs têm descontos especiais oficiais no Microsoft 365",
@@ -8018,7 +8018,29 @@
         "firstComment": "💼 Conheça o portfólio completo da Imperium I.T. (TI Gerenciada, Infraestrutura, Cibersegurança, Hardware, Backup e Microsoft 365):\nhttps://imperiumit.com.br"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122116669239570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "18164972023504143",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18150578653716733"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7544493092117217280"
+      }
+    },
     "createdAt": "2026-12-24T11:55:17.926Z",
     "reelMedia": {
       "fileName": "reel.mp4",
@@ -8031,7 +8053,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\reel-jan27-microsoft-365-para-ongs-e-escolas\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/reel-jan27-microsoft-365-para-ongs-e-escolas/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-31T20:02:03.515Z"
   },
   {
     "id": "jan27-2027-01-01-morning-jan27-metas-produtividad",
