@@ -7742,7 +7742,7 @@
     "scheduledDate": "2026-12-31",
     "slot": "morning",
     "sourceType": "jan27_dual_track",
-    "status": "scheduled",
+    "status": "published",
     "instagramFormat": "carousel",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "Planejamento de TI 2027: 3 revisões obrigatórias no Microsoft 365 antes de virar o ano",
@@ -7864,13 +7864,28 @@
         "firstComment": "💼 Conheça o portfólio completo da Imperium I.T. (TI Gerenciada, Infraestrutura, Cibersegurança, Hardware, Backup e Microsoft 365):\nhttps://imperiumit.com.br"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122116553163570556"
+      },
+      "instagram": {
+        "error": "Meta API erro (400): Fatal"
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7544372340063727618"
+      }
+    },
     "createdAt": "2026-12-24T11:55:16.160Z",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\jan27-planejamento-licencas-m365-2027\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/jan27-planejamento-licencas-m365-2027/story.jpg"
-    }
+    },
+    "publishedAt": "2026-12-31T12:02:13.956Z"
   },
   {
     "id": "jan27-2026-12-31-afternoon-jan27-microsoft-365-pa",
