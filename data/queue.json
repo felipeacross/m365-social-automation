@@ -8227,7 +8227,7 @@
     "scheduledDate": "2027-01-01",
     "slot": "afternoon",
     "sourceType": "jan27_reel_exec",
-    "status": "scheduled",
+    "status": "published",
     "instagramFormat": "reel",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "4 etiquetas de ouro no Microsoft Teams que acabam com o estresse da equipe",
@@ -8349,7 +8349,29 @@
         "firstComment": "💼 Conheça o portfólio completo da Imperium I.T. (TI Gerenciada, Infraestrutura, Cibersegurança, Hardware, Backup e Microsoft 365):\nhttps://imperiumit.com.br"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122117016435570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "REELS",
+        "postId": "17997262310859426",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18124812478958128"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7544855478401679360"
+      }
+    },
     "createdAt": "2026-12-24T11:55:24.049Z",
     "reelMedia": {
       "fileName": "reel.mp4",
@@ -8362,7 +8384,8 @@
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\reel-jan27-dica-teams-status-foco-produtividade\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/reel-jan27-dica-teams-status-foco-produtividade/story.jpg"
-    }
+    },
+    "publishedAt": "2027-01-01T20:02:03.160Z"
   },
   {
     "id": "jan27-2027-01-02-morning-jan27-volta-ferias-golpe",
