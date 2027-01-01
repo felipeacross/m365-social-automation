@@ -8065,7 +8065,7 @@
     "scheduledDate": "2027-01-01",
     "slot": "morning",
     "sourceType": "jan27_dual_track",
-    "status": "scheduled",
+    "status": "published",
     "instagramFormat": "carousel",
     "sourceUrl": "https://microsoft365empresas.com.br/blog",
     "title": "5 hábitos no Microsoft 365 para trabalhar menos horas e entregar mais em 2027",
@@ -8187,13 +8187,36 @@
         "firstComment": "💼 Conheça o portfólio completo da Imperium I.T. (TI Gerenciada, Infraestrutura, Cibersegurança, Hardware, Backup e Microsoft 365):\nhttps://imperiumit.com.br"
       }
     },
-    "publishedResults": {},
+    "publishedResults": {
+      "facebook": {
+        "published": true,
+        "platform": "facebook",
+        "postId": "1497167223474207_122116888419570556"
+      },
+      "instagram": {
+        "published": true,
+        "platform": "instagram",
+        "format": "CAROUSEL",
+        "postId": "17982436422157531",
+        "story": {
+          "published": true,
+          "format": "STORIES",
+          "storyId": "18123608282023580"
+        }
+      },
+      "linkedin": {
+        "published": true,
+        "platform": "linkedin",
+        "postId": "urn:li:ugcPost:7544734633972809728"
+      }
+    },
     "createdAt": "2026-12-24T11:55:22.389Z",
     "storyMedia": {
       "fileName": "story.jpg",
       "localPath": "C:\\Rede Social MS365empresas\\data\\media\\jan27-metas-produtividade-m365-2027\\story.jpg",
       "publicUrl": "https://felipeacross.github.io/m365-social-automation/jan27-metas-produtividade-m365-2027/story.jpg"
-    }
+    },
+    "publishedAt": "2027-01-01T12:01:51.659Z"
   },
   {
     "id": "jan27-2027-01-01-afternoon-jan27-dica-teams-statu",
